@@ -2110,6 +2110,11 @@
       "statusCode": 308
     },
     {
+      "source": "/blog/seo-agency-in-madurai-first-90-days",
+      "destination": "/blog/seo-agency-in-madurai-first-90-days/",
+      "statusCode": 308
+    },
+    {
       "source": "/blog/rawang-local-seo-google-business-profile",
       "destination": "/blog/rawang-local-seo-google-business-profile/",
       "statusCode": 308
@@ -2618,6 +2623,10 @@
     },
     {
       "source": "/blog/is-seo-worth-it-small-business-madurai/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/seo-agency-in-madurai-first-90-days/",
       "destination": "/index.html"
     },
     {

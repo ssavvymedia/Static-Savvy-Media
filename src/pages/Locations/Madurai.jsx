@@ -31,10 +31,10 @@ import maduraiHeroSm from '../../assets/images/locations/01Madurai-640.webp'
    ============================================================ */
 
 const PAGE_TITLE =
-  'Digital Marketing & SEO Company in Madurai | Static Savvy Media'
+  'Digital Marketing Agency in Madurai | 4.9★ Reviews'
 
 const PAGE_DESCRIPTION =
-  'Digital marketing and SEO company in Madurai since 2021. Local SEO, websites and AI search from our Kamarajar Salai HQ. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.'
+  'Digital marketing agency in Madurai since 2021. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.'
 
 const HERO_EYEBROW = 'Madurai • Static Savvy Media HQ'
 
@@ -188,6 +188,7 @@ const RELATED_SERVICES = [
   { name: 'Website design and development in Madurai', path: '/services/website-design-development/madurai/' },
   { name: 'Digital Marketing Companies in Madurai Compared (guide)', path: '/blog/top-digital-marketing-companies-in-madurai/' },
   { name: 'How to Choose an SEO Agency in Madurai (guide)', path: '/blog/seo-agency-madurai-complete-guide/' },
+  { name: 'SEO agency in Madurai: the first 90 days (guide)', path: '/blog/seo-agency-in-madurai-first-90-days/' },
   { name: 'Digital Marketing Costs in Madurai (2026 guide)', path: '/blog/digital-marketing-service-costs-in-madurai-2026-pricing-guide/' },
   { name: 'AI Business Automation', path: '/services/ai-business-automation/' },
   { name: 'Corporate Photography & Video', path: '/services/corporate-photography-video/' },

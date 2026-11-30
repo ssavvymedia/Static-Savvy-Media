@@ -10,6 +10,86 @@ export const WA = '+91 99440 40345'
 export const newBlogPosts = [
   /* ============================== MADURAI ============================== */
   {
+    slug: 'seo-agency-in-madurai-first-90-days',
+    region: 'madurai',
+    category: 'Madurai',
+    published: '2026-11-30',
+    publishedLabel: '30 November 2026',
+    title: 'SEO Agency in Madurai: What to Expect in 90 Days',
+    h1: 'SEO Agency in Madurai: What to Expect in the First 90 Days',
+    description: 'A 90-day timeline for working with an SEO agency in Madurai: month-by-month deliverables, realistic results, and how to tell if the work is on track.',
+    imageAlt: 'SEO agency in Madurai: what to expect in the first 90 days, month-by-month timeline, Static Savvy Media',
+    intro: 'Short answer: the first 90 days with an SEO agency in Madurai should give you a clear baseline, technical and Google Business Profile fixes, better service pages, enquiry tracking, and a written plan. They should not be sold as a promise of first-page rankings for your most competitive searches. Early movement, when it comes, usually shows up as more impressions, better positions on easier local terms, and sometimes a few extra calls or WhatsApp messages. This guide, written from our Madurai head office, explains what should happen month by month, what is realistic, and how to tell if the work is on track.',
+    body: [
+      { h2: 'What the first 90 days are for, and what they are not', p: [
+        'The first 90 days are a foundation, not the finish line. A good [SEO agency in Madurai](/services/seo/madurai/) spends this window measuring where you stand, fixing what is holding the site and Google Business Profile back, improving the pages that matter, and reporting in a way you can check. Rankings and enquiries can start to move in this period, especially for local and lower-competition searches, but the most competitive city-wide terms usually take longer.',
+        'If you want the longer view, we have a separate guide on [how long SEO takes for a Madurai business](/blog/how-long-does-seo-take-madurai/), covering months four to twelve. This article stays on the first 90 days: the work you should see, the results that are fair to expect, and the warning signs if an agency is stalling.',
+      ] },
+      { h2: 'Before day one: access and goals', p: [
+        'Work should not start in the dark. In the first week the agency should ask for access to Google Search Console, Google Analytics 4, your Google Business Profile, and the website (and Google Tag Manager, if you use it). They should also ask what a useful enquiry looks like for you: a phone call, a WhatsApp message, a form fill or a visit to the shop.',
+        'For a Madurai business, that conversation should include which services you want more of, which areas you serve (for example Anna Nagar, K.K. Nagar, or the whole city), and whether customers search in Tamil, English or both. If nobody asks about enquiries or revenue, the engagement will drift toward vanity rankings.',
+      ], list: [
+        'Google Search Console and Google Analytics 4, with enquiry tracking for calls, WhatsApp and forms',
+        'Google Business Profile access, so categories, services, photos and posts can be fixed properly',
+        'Website access, so technical fixes and page updates are not stuck waiting on a screenshot',
+        'A written note of the goal: which services, which parts of Madurai, and what counts as a lead',
+      ] },
+      { h2: 'Month 1 (days 1–30): audit, tracking and a written plan', p: [
+        'Month one is diagnosis and setup. You should receive an audit of the website, the Google Business Profile and the main local competitors, plus a baseline: current rankings and impressions for the searches that matter, and a starting count of calls, WhatsApp messages, direction requests and form enquiries.',
+        'Serious technical problems should be listed and the urgent ones fixed: pages Google cannot index, slow mobile pages, missing or weak titles, broken contact paths, and basic schema where it is missing. Tracking should be in place before anyone claims a result, because without a baseline nobody can prove later what changed.',
+        'By the end of week four you should have a written 90-day plan, not only a verbal summary. It should name the pages and profile work that come first, and it should be honest about what is unlikely to move yet. Do not expect a flood of new SEO leads in month one. If an agency promises first-page rankings in two weeks, treat that as a red flag, not a selling point.',
+      ] },
+      { h2: 'Month 2 (days 31–60): pages, Google Business Profile and early signals', p: [
+        'The second month is where visible assets should appear. Each important service needs a useful page, not one generic “services” page trying to rank for everything. If you also need map visibility, [local SEO and Google Business Profile work in Madurai](/services/local-seo/madurai/) usually starts in this window: categories, services, photos, a clear description, and a simple review request process, because reviews take time to build.',
+        'Content should match how customers actually search. Some Madurai businesses need Tamil and English; many professional and B2B searches stay in English. The agency should check that first rather than translating everything by default.',
+        'By day 60, the honest numbers are often leading indicators rather than a surge in sales: more impressions in Search Console, early movement on lower-competition or neighbourhood terms, and a Google Business Profile that is clearly more complete and active. Calls and WhatsApp messages may begin to lift, especially for “near me” and “in Madurai” searches, but many businesses will still be looking at early signs rather than a full pipeline.',
+      ] },
+      { h2: 'Month 3 (days 61–90): early movement and a three-month report', p: [
+        'Month three should move from building to improving. Pages that are close to ranking get strengthened. Content that attracts the wrong visitors gets adjusted. The Google Business Profile should be fully in use, with a steady review process rather than a one-off burst of posts.',
+        'The 90-day report is the first comparison that means much: three months of impressions, positions, profile activity, and enquiries against the month-one baseline. You should also get a clear plan for months four to six, with a reason for each priority. This is usually when lower-competition local terms and map results are most likely to show early movement. Competitive city-wide terms are often still in progress, and that is normal.',
+      ] },
+      { h2: 'How to tell if the work is on track', p: [
+        'Rankings are a lagging signal. In the first 90 days, look for work you can see and measurements you can check. A monthly report that only shows traffic, with no enquiries and no change log, is not enough.',
+      ], list: [
+        'A written audit and a 90-day plan you can keep',
+        'Search Console and analytics set up, with calls, WhatsApp and form enquiries counted from the start',
+        'A change log of technical fixes and page updates, not only a promise that “work is ongoing”',
+        'A completed, active Google Business Profile if local searches matter to you',
+        'Rising impressions or improving positions for relevant searches, even if the hardest terms are not yet on page one',
+        'A 90-day report that compares enquiries and leading indicators with the baseline, plus a plan for the next quarter',
+      ] },
+      { h2: 'Red flags in the first 90 days', list: [
+        'No request for Search Console, analytics or Google Business Profile access',
+        'Guarantees of number-one rankings, or “page one in two weeks”',
+        'Reports full of traffic or keyword counts, with no calls, WhatsApp messages or form enquiries',
+        'Work you cannot see: no tickets, no page edits, no profile changes',
+        'Generic content produced in bulk, with no input on your services or Madurai areas',
+        'Vague answers when you ask what was done this month and why',
+      ], after: [
+        'An honest [SEO company in Madurai](/services/seo/madurai/) will tell you what is in progress and what is still too early to judge. If you are still choosing a partner, our [checklist for hiring an SEO agency in Madurai](/blog/seo-agency-madurai-complete-guide/) covers quotes, reporting and account ownership.',
+      ] },
+      { h2: 'What this looks like for a Madurai business', p: [
+        'Madurai searches are often more local than brand-new businesses expect. A clinic, a hotel near the temple area, a textile supplier or a college may get enquiries first from Google Maps and “in Madurai” searches, then from broader website SEO. That is why the first 90 days usually put Google Business Profile work and clear service pages ahead of long national campaigns.',
+        'From our [Madurai headquarters on Kamarajar Salai](/locations/madurai/), that work is planned around how customers here actually get in touch, often by WhatsApp or a phone call, and around Tamil and English where both are needed. If you want a plan for your own site and profile, start with a free review rather than a ranking guarantee.',
+      ], cta: { to: '/services/seo/madurai/', label: 'See SEO services in Madurai' } },
+    ],
+    faqs: [
+      { q: 'What should an SEO agency in Madurai deliver in the first 90 days?', a: 'A written audit and plan, tracking for calls, WhatsApp and forms, technical fixes, improved service pages, Google Business Profile work if local search matters, and a 90-day report against the baseline. First-page rankings for the most competitive terms are not a fair 90-day promise.' },
+      { q: 'Will I get more leads in the first 90 days of SEO?', a: 'Sometimes, especially from Google Business Profile and lower-competition local searches. Many Madurai businesses see leading indicators first (impressions, better positions, a more active profile) and steadier enquiries after the first 90 days. It depends on the site, the competition and how quickly fixes go live.' },
+      { q: 'Is Google Business Profile part of the first 90 days?', a: 'It should be, if customers find you with “near me” or “in Madurai” searches. Categories, services, photos, posts and a review process usually start in the first one to two months, because map results often move earlier than broad website terms.' },
+      { q: 'How are the first 90 days different from a full SEO timeline?', a: 'The first 90 days are for foundations and early local movement. Competitive city-wide or wider Tamil Nadu terms often take four to twelve months. See our guide on how long SEO takes in Madurai for that longer timeline.' },
+      { q: 'What access does an SEO agency in Madurai need?', a: 'Google Search Console, Google Analytics 4, Google Business Profile, and the website (plus Google Tag Manager if you use it). Without those, the agency cannot fix the profile properly, measure enquiries, or show what changed.' },
+      { q: 'What are red flags in the first 90 days with an SEO agency?', a: 'No access requests, ranking guarantees, reports with no enquiry data, work you cannot see, and generic content that ignores your services or Madurai areas. Ask for a change log and a baseline comparison if those are missing.' },
+    ],
+    related: [
+      { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai (HQ)' },
+      { to: '/services/seo/madurai/', label: 'SEO company in Madurai' },
+      { to: '/services/local-seo/madurai/', label: 'Local SEO in Madurai' },
+      { to: '/blog/how-long-does-seo-take-madurai/', label: 'How long does SEO take in Madurai?' },
+      { to: '/blog/seo-agency-madurai-complete-guide/', label: 'How to choose an SEO agency in Madurai' },
+    ],
+  },
+  {
     slug: 'gbp-not-showing-on-google-maps-causes-fixes',
     region: 'madurai',
     category: 'Madurai',
@@ -135,6 +215,7 @@ export const newBlogPosts = [
     related: [
       { to: '/services/seo/madurai/', label: 'SEO services in Madurai' },
       { to: '/services/local-seo/madurai/', label: 'Local SEO in Madurai' },
+      { to: '/blog/seo-agency-in-madurai-first-90-days/', label: 'SEO agency in Madurai: the first 90 days' },
       { to: '/blog/google-business-profile-checklist-madurai/', label: 'Google Business Profile checklist for Madurai' },
       { to: '/blog/is-seo-worth-it-small-business-madurai/', label: 'Is SEO worth it for a small business in Madurai?' },
     ],

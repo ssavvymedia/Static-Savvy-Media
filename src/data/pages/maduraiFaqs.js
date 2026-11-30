@@ -11,6 +11,11 @@ export const MADURAI_FAQS = [
       'There is no single best SEO company for every business, and we do not claim to be number one. Static Savvy Media is a Madurai SEO company rated 4.9★ from 106 Google reviews. Compare written quotes, who owns the accounts, and whether the agency reports calls and enquiries. Our SEO service page is at /services/seo/madurai/.',
   },
   {
+    question: 'Which is the best digital marketing company in Madurai?',
+    answer:
+      'There is no single best digital marketing company for every Madurai business, and we do not claim that title. Static Savvy Media is a digital marketing agency headquartered in Madurai at Kamarajar Salai, rated 4.9★ from 106 Google reviews. From this office we offer SEO, Google Business Profile and local SEO, social media marketing, websites and WhatsApp marketing, in Tamil and English. Compare Google reviews, a written quote, who owns the accounts, and whether the agency reports calls and WhatsApp enquiries, not just traffic.',
+  },
+  {
     question: 'What SEO services do you offer in Madurai?',
     answer:
       'Technical SEO, on-page SEO, content, and local SEO for Google Maps. The SEO company page covers website search. Local SEO and Google Business Profile work has its own page, so the two do not compete. Internet marketing and SEO marketing for a Madurai business start with whichever of those matches how customers find you.',

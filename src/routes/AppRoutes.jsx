@@ -305,6 +305,7 @@ export default function AppRoutes() {
         <Route path="/blog/how-long-does-seo-take-madurai" element={<StaticBlogPost />} />
         <Route path="/blog/gbp-not-showing-on-google-maps-causes-fixes" element={<StaticBlogPost />} />
         <Route path="/blog/is-seo-worth-it-small-business-madurai" element={<StaticBlogPost />} />
+        <Route path="/blog/seo-agency-in-madurai-first-90-days" element={<StaticBlogPost />} />
         <Route path="/blog/rawang-local-seo-google-business-profile" element={<StaticBlogPost />} />
         <Route path="/blog/seo-services-selangor-shah-alam-petaling-jaya" element={<StaticBlogPost />} />
         <Route path="/blog/google-business-profile-optimisation-malaysia" element={<StaticBlogPost />} />

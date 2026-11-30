@@ -671,18 +671,18 @@ export const seoConfig = {
   },
   "/locations/madurai": {
     title:
-      "Digital Marketing & SEO Company in Madurai | Static Savvy Media",
+      "Digital Marketing Agency in Madurai | 4.9★ Reviews",
     slug: "locations/madurai",
     seo: {
       title:
-        "Digital Marketing & SEO Company in Madurai | Static Savvy Media",
+        "Digital Marketing Agency in Madurai | 4.9★ Reviews",
       description:
-        "Digital marketing and SEO company in Madurai since 2021. Local SEO, websites and AI search from our Kamarajar Salai HQ. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
+        "Digital marketing agency in Madurai since 2021. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/locations/madurai`,
-      focusKeyword: "digital marketing company in Madurai",
-      ogTitle: "Digital Marketing & SEO Company in Madurai | Static Savvy Media",
+      focusKeyword: "digital marketing agency madurai",
+      ogTitle: "Digital Marketing Agency in Madurai | 4.9★ Reviews",
       ogDescription:
-        "Headquartered in Madurai, Static Savvy Media delivers full-service SEO, GEO/AEO, and Google Ads.",
+        "Digital marketing agency in Madurai since 2021. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,
       schema: {
         "@context": "https://schema.org",
