@@ -25,7 +25,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /contact,/contact,www.ssm,0,82,live,,,live route today (no redirect needed)
 /blogs/complete-guide-to-digital-marketing-in-madurai,/blogs/complete-guide-to-digital-marketing-in-madurai,www.ssm,0,71,redirect,/locations/madurai/,medium,Madurai digital marketing guide/post -> Madurai location page
 /facebook-marketing-services-in-madurai,/facebook-marketing-services-in-madurai,www.ssm,0,62,redirect,/services/social-media-marketing/madurai/,high,old social / Meta ads / LinkedIn / YouTube marketing page -> Social Media Marketing service
-/googleadsagencyinmadurai,/googleadsagencyinmadurai,www.ssm,1,62,redirect,/services/google-ads/,high,old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
+/googleadsagencyinmadurai,/googleadsagencyinmadurai,www.ssm,1,62,redirect,/services/advertising-agency/madurai/,high,old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
 /post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business,/post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business,www.ssm,0,61,redirect,/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/,high,same topic: choosing a Madurai agency
 /ai-seo-services-madurai,/ai-seo-services-madurai,www (GSC only),0,59,redirect,/services/geo-aeo-ai-search/madurai/,high,old AI SEO / GEO / AEO page -> GEO & AEO Madurai
 /generativeengineoptimizationagencyinmadurai,/generativeengineoptimizationagencyinmadurai,www.ssm,1,53,redirect,/services/geo-aeo-ai-search/madurai/,high,old AI SEO / GEO / AEO page -> GEO & AEO Madurai
@@ -43,8 +43,8 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /linkedin-marketing-madurai,/linkedin-marketing-madurai,www (GSC only),1,35,redirect,/services/social-media-marketing/madurai/,high,old social / Meta ads / LinkedIn / YouTube marketing page -> Social Media Marketing service
 /post/unlocking-growth-with-static-savvy-media-solutions,/post/unlocking-growth-with-static-savvy-media-solutions,www (GSC only),0,31,redirect,/about/,medium,brand post about Static Savvy Media -> About
 /aeo-services-madurai,/aeo-services-madurai,www (GSC only),3,30,redirect,/services/geo-aeo-ai-search/madurai/,high,old AI SEO / GEO / AEO page -> GEO & AEO Madurai
-/google-ads-agency-madurai,/google-ads-agency-madurai,www (GSC only),0,30,redirect,/services/google-ads/,high,old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
-/youtube-ads-services-in-madurai,/youtube-ads-services-in-madurai,www (GSC only),0,30,redirect,/services/google-ads/,high,old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
+/google-ads-agency-madurai,/google-ads-agency-madurai,www (GSC only),0,30,redirect,/services/advertising-agency/madurai/,high,old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
+/youtube-ads-services-in-madurai,/youtube-ads-services-in-madurai,www (GSC only),0,30,redirect,/services/advertising-agency/madurai/,high,old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
 /ecommerce-website-development-madurai,/ecommerce-website-development-madurai,www (GSC only),0,29,redirect,/services/website-design-development/madurai/,high,old website / e-commerce / landing page service -> Website Design & Development
 /industries-we-serve,/industries-we-serve,www.ssm,0,29,redirect,/industries/,high,old industries page -> Industries hub
 /uxresearch,/uxresearch,www (GSC only),0,29,redirect,/services/website-design-development/,medium,UI/UX or e-commerce solution page -> Website Design & Development (no dedicated page)
@@ -109,7 +109,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /post/who-offers-integrated-digital-marketing-solutions-in-tamil-nadu,/post/who-offers-integrated-digital-marketing-solutions-in-tamil-nadu,www.ssm,0,1,redirect,/locations/tamil-nadu/,medium,Tamil Nadu digital marketing post -> new Tamil Nadu page (2026-10-22)
 /services,/services/,ssm,0,1,live,,,live route today (no redirect needed)
 /10-best-ai-agent-tools-for-digital-marketing-in-2025,/10-best-ai-agent-tools-for-digital-marketing-in-2025/,ssm,0,0,redirect,/services/ai-business-automation/,low,AI tools post -> AI Business Automation
-/2025-paid-ad-trends-madurai,/2025-paid-ad-trends-madurai/,ssm,0,0,redirect,/services/google-ads/,medium,paid ads blog post -> Google Ads service
+/2025-paid-ad-trends-madurai,/2025-paid-ad-trends-madurai/,ssm,0,0,redirect,/services/advertising-agency/madurai/,medium,paid ads blog post -> Google Ads / advertising agency Madurai page
 /2025-seo-trends-madurai-companies-cant-ignore,/2025-seo-trends-madurai-companies-cant-ignore/,ssm,0,0,redirect,/services/seo/madurai/,medium,SEO sub-topic -> SEO Madurai (no dedicated page)
 /about-us,/about-us/,ssm,0,0,redirect,/about/,high,old About page
 /ai-content-optimization-eeat-framework-2025,/ai-content-optimization-eeat-framework-2025/,ssm,0,0,redirect,/blog/how-to-rank-in-ai-search/,medium,AI search optimisation post -> current AI search post
@@ -154,7 +154,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /generative-engine-optimization-geo-changing-seo-2025,/generative-engine-optimization-geo-changing-seo-2025/,ssm,0,0,redirect,/blog/what-is-generative-engine-optimization/,high,old GEO explainer post -> current GEO explainer post
 /geo-generative-engine-optimization-the-must-know-seo-revolution-for-2025,/geo-generative-engine-optimization-the-must-know-seo-revolution-for-2025/,ssm,0,0,redirect,/blog/what-is-generative-engine-optimization/,high,old GEO explainer post -> current GEO explainer post
 /geo-the-complete-guide-to-generative-engine-optimization-in-2025,/geo-the-complete-guide-to-generative-engine-optimization-in-2025/,ssm,0,0,redirect,/blog/what-is-generative-engine-optimization/,high,old GEO explainer post -> current GEO explainer post
-/google-ads-management-madurai,/google-ads-management-madurai/,ssm,0,0,redirect,/services/google-ads/,high,old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
+/google-ads-management-madurai,/google-ads-management-madurai/,ssm,0,0,redirect,/services/advertising-agency/madurai/,high,old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
 /google-my-business-optimization-madurai,/google-my-business-optimization-madurai/,ssm,0,0,redirect,/services/local-seo/madurai/,high,old local SEO / GBP page -> Local SEO Madurai
 /hi,/hi,www.ssm,0,0,redirect,/,medium,old Tamil/Hindi homepage (Wix language versions) -> homepage
 /hi/about,/hi/about,www.ssm,0,0,redirect,/about/,high,old /hi language version -> live page
@@ -169,7 +169,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /hi/digital-marketing-service-in-madurai,/hi/digital-marketing-service-in-madurai,www.ssm,0,0,redirect,/locations/madurai/,high,"old /hi language version; old ""digital marketing agency Madurai"" page -> Madurai location page"
 /hi/discover-your-digital-mastery-course-in-madurai,/hi/discover-your-digital-mastery-course-in-madurai,www.ssm,0,0,404,,,old /hi language version; off-topic / not offered / theme demo or shop page: leave 404
 /hi/ecommerce-solutions,/hi/ecommerce-solutions,www.ssm,0,0,redirect,/services/website-design-development/,medium,old /hi language version; UI/UX or e-commerce solution page -> Website Design & Development (no dedicated page)
-/hi/pay-per-click-advertising-in-madurai,/hi/pay-per-click-advertising-in-madurai,www.ssm,0,0,redirect,/services/google-ads/,high,old /hi language version; old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
+/hi/pay-per-click-advertising-in-madurai,/hi/pay-per-click-advertising-in-madurai,www.ssm,0,0,redirect,/services/advertising-agency/madurai/,high,old /hi language version; old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
 /hi/pricing,/hi/pricing,www.ssm,0,0,redirect,/,high,old /hi language version; public pricing pages removed -> home
 /hi/privacy-policy,/hi/privacy-policy,www.ssm,0,0,redirect,/privacy-policy/,high,old /hi language version -> live page
 /hi/product-page/i-m-a-product,/hi/product-page/i-m-a-product,www.ssm,0,0,404,,,old theme demo / shop page: leave 404
@@ -208,7 +208,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /mobileappdevelopment,/mobileappdevelopment,www.ssm,0,0,404,,,off-topic / not offered / theme demo or shop page: leave 404
 /online-reputation-management,/online-reputation-management/,ssm,0,0,404,,,off-topic / not offered / theme demo or shop page: leave 404
 /pay-per-click-advertising,/pay-per-click-advertising/,ssm,0,0,redirect,/services/google-ads/,high,old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
-/pay-per-click-advertising-in-madurai,/pay-per-click-advertising-in-madurai,www.ssm,0,0,redirect,/services/google-ads/,high,old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
+/pay-per-click-advertising-in-madurai,/pay-per-click-advertising-in-madurai,www.ssm,0,0,redirect,/services/advertising-agency/madurai/,high,old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
 /portfolio,/portfolio/,ssm,0,0,redirect,/case-studies/,medium,old case study / portfolio -> Case Studies hub
 /post/ai-overviews-vs-google-search-what-madurai-businesses-need-to-know-in-2026,/post/ai-overviews-vs-google-search-what-madurai-businesses-need-to-know-in-2026,www.ssm,0,0,redirect,/blog/how-to-rank-in-ai-search/,medium,AI search post -> current AI search post
 /post/ai-powered-strategies-for-lead-generation,/post/ai-powered-strategies-for-lead-generation,www.ssm,0,0,redirect,/services/ai-business-automation/,medium,AI for SMEs / AI lead generation post -> AI Business Automation
@@ -326,7 +326,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /ta/digital-marketing-service-in-madurai,/ta/digital-marketing-service-in-madurai,www.ssm,0,0,redirect,/locations/madurai/,high,"old /ta language version; old ""digital marketing agency Madurai"" page -> Madurai location page"
 /ta/discover-your-digital-mastery-course-in-madurai,/ta/discover-your-digital-mastery-course-in-madurai,www.ssm,0,0,404,,,old /ta language version; off-topic / not offered / theme demo or shop page: leave 404
 /ta/ecommerce-solutions,/ta/ecommerce-solutions,www.ssm,0,0,redirect,/services/website-design-development/,medium,old /ta language version; UI/UX or e-commerce solution page -> Website Design & Development (no dedicated page)
-/ta/pay-per-click-advertising-in-madurai,/ta/pay-per-click-advertising-in-madurai,www.ssm,0,0,redirect,/services/google-ads/,high,old /ta language version; old Google Ads / PPC page -> Google Ads service (YouTube ads are run in Google Ads)
+/ta/pay-per-click-advertising-in-madurai,/ta/pay-per-click-advertising-in-madurai,www.ssm,0,0,redirect,/services/advertising-agency/madurai/,high,old /ta language version; old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
 /ta/pricing,/ta/pricing,www.ssm,0,0,redirect,/,high,old /ta language version; public pricing pages removed -> home
 /ta/privacy-policy,/ta/privacy-policy,www.ssm,0,0,redirect,/privacy-policy/,high,old /ta language version -> live page
 /ta/product-page/i-m-a-product,/ta/product-page/i-m-a-product,www.ssm,0,0,404,,,old theme demo / shop page: leave 404
@@ -417,7 +417,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /tag/geo,/tag/geo/,ssm,0,0,redirect,/blog/what-is-generative-engine-optimization/,low,old WordPress tag archive with a clear topical match
 /tag/global-hosting-trends,/tag/global-hosting-trends/,ssm,0,0,404,,,"old WordPress tag archive, no clear match: leave 404"
 /tag/google-ads,/tag/google-ads/,ssm,0,0,redirect,/services/google-ads/,low,old WordPress tag archive with a clear topical match
-/tag/google-ads-madurai,/tag/google-ads-madurai/,ssm,0,0,redirect,/services/google-ads/,low,old WordPress tag archive with a clear topical match
+/tag/google-ads-madurai,/tag/google-ads-madurai/,ssm,0,0,redirect,/services/advertising-agency/madurai/,low,old WordPress tag archive with a clear topical match
 /tag/google-business-profile,/tag/google-business-profile/,ssm,0,0,redirect,/services/local-seo/madurai/,low,old WordPress tag archive with a clear topical match
 /tag/google-my-business,/tag/google-my-business/,ssm,0,0,redirect,/services/local-seo/madurai/,low,old WordPress tag archive with a clear topical match
 /tag/google-sge,/tag/google-sge/,ssm,0,0,redirect,/services/geo-aeo-ai-search/,low,old WordPress tag archive with a clear topical match

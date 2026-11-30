@@ -5,12 +5,12 @@ import { SITE_URL, GOOGLE_TRUST_LINE } from '../../../utils/constants.js'
 
 const PATH = '/services/social-media-marketing/madurai/'
 const DESCRIPTION =
-  'Social media marketing company in Madurai: Facebook, Instagram, YouTube and Meta ads, with content in Tamil and English. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.'
+  'Facebook marketing and social media agency in Madurai: Instagram, YouTube and Meta ads, in Tamil and English. 4.9★ from 106 Google reviews.'
 
 const content = {
   path: PATH,
   ogImage: '/og/services-05socialmediamarketing.jpg',
-  title: 'Social Media Marketing Agency in Madurai | Static Savvy Media',
+  title: 'Facebook Marketing & Social Media Agency in Madurai',
   description: DESCRIPTION,
   eyebrow: 'SOCIAL MEDIA · MADURAI',
   h1: 'Social Media Marketing Company in Madurai, Facebook & Instagram That Bring Enquiries',
@@ -127,6 +127,10 @@ const content = {
     {
       question: 'Who is a social media marketing company in Madurai?',
       answer: 'Static Savvy Media is a social media marketing company in Madurai. We plan Facebook, Instagram, YouTube and Meta ads, and we write in Tamil and English, from our Kamarajar Salai office. Rated 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345. We do not publish prices.',
+    },
+    {
+      question: 'Do you offer Facebook marketing services in Madurai?',
+      answer: 'Yes. Facebook marketing in Madurai is part of this social media marketing page: page setup, regular posts, community replies and Facebook ads aimed at people in Madurai and nearby towns. This is the page for Facebook marketing services in Madurai. Instagram, YouTube and Meta ads sit here too. WhatsApp +91 99440 40345.',
     },
     {
       question: 'Which is better for a Madurai business, Facebook or Instagram?',

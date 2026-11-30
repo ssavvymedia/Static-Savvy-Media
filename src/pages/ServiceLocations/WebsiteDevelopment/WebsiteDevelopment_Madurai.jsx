@@ -5,12 +5,12 @@ import { SITE_URL, GOOGLE_TRUST_LINE } from '../../../utils/constants.js'
 
 const PATH = '/services/website-design-development/madurai/'
 const DESCRIPTION =
-  'Web design and website development company in Madurai since 2021: mobile-first, SEO-ready business, WordPress and e-commerce sites. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.'
+  'Website design company in Madurai and web development for business, WordPress and e-commerce sites, since 2021. 4.9★ from 106 Google reviews.'
 
 const content = {
   path: PATH,
   ogImage: '/og/services-06website.jpg',
-  title: 'Web Design & Development Company in Madurai | Static Savvy Media',
+  title: 'Website Design Company in Madurai | Web Development',
   description: DESCRIPTION,
   eyebrow: 'WEBSITE DESIGN · MADURAI',
   h1: 'Website Design & Development Company in Madurai, Sites That Rank and Bring Enquiries',
@@ -160,7 +160,8 @@ const content = {
   faqTitle: 'Frequently Asked Questions, Website Development Madurai',
   quote: { service: 'a website in Madurai', text: 'Tell us what the site needs to do. After a short discovery call we send a written quote with pages, features, timeline and support, and you own the finished site.', points: ['Written quote after a short call', 'You own the domain and site', 'SEO foundation built in'] },
   faqs: [
-    { question: 'Are you a website development company in Madurai?', answer: 'Yes. Static Savvy Media is a website development company in Madurai, at Kamarajar Salai, building business sites, WordPress sites and online stores since 2021. Rated 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345. We quote after a short call and do not publish prices.' },
+    { question: 'Are you a website design company in Madurai?', answer: 'Yes. Static Savvy Media is a website design company in Madurai, at Kamarajar Salai, designing and building business sites, WordPress sites and online stores since 2021. Rated 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345. We quote after a short call and do not publish prices.' },
+    { question: 'Are you a website development company in Madurai?', answer: 'Yes. Static Savvy Media is a website development company in Madurai, and a web development company in Madurai, at Kamarajar Salai. We build business sites, WordPress sites and online stores. Rated 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345. We quote after a short call and do not publish prices.' },
     { question: 'Are you a web design company in Madurai?', answer: 'Yes. Web design is the layout and content plan. Website development is the build. We do both from the Madurai office, mobile-first, with SEO basics before launch. Website developers in Madurai on our team also set up WhatsApp and enquiry tracking.' },
     { question: 'How much does a website cost in Madurai?', answer: 'It depends on the type of site (a landing page, a business website of up to 20 pages, or an e-commerce store), the number of pages, features and content. We send a written quote after a short discovery call. Message us on WhatsApp at +91 99440 40345 or send an enquiry for a custom quote.' },
     { question: 'What is the best web design company in Madurai for a small business?', answer: 'Choose a Madurai web design company that gives you a clear written quote, builds mobile-first, sets up SEO basics (titles, schema, sitemap, Search Console) before launch, adds WhatsApp and call buttons, and gives you full ownership of your domain and website. Static Savvy Media does all of these from its Madurai office and is rated 4.9★ from 106 Google reviews.' },

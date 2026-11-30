@@ -31,10 +31,10 @@ import maduraiHeroSm from '../../assets/images/locations/01Madurai-640.webp'
    ============================================================ */
 
 const PAGE_TITLE =
-  'Digital Marketing Agency in Madurai | 4.9★ Reviews'
+  'Digital Marketing Agency & Company in Madurai | 4.9★ Reviews'
 
 const PAGE_DESCRIPTION =
-  'Digital marketing agency in Madurai since 2021. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.'
+  'Digital marketing agency and company in Madurai. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.'
 
 const HERO_EYEBROW = 'Madurai • Static Savvy Media HQ'
 
@@ -259,7 +259,7 @@ export default function Madurai() {
           description: PAGE_DESCRIPTION,
           url: `${SITE_URL}/locations/madurai/`,
           areaServed: 'Madurai, Tamil Nadu',
-          provider: { '@id': `${SITE_URL}/#organization` },
+          provider: { '@id': `${SITE_URL}/locations/madurai/#localbusiness` },
         }),
         faqPageSchema(FAQS),
         breadcrumbs,
@@ -278,7 +278,7 @@ export default function Madurai() {
       <HeroSection
         layout="two-column"
         eyebrow={HERO_EYEBROW}
-        title="Static Savvy Media HQ in Madurai – SEO, AI Search & Digital Marketing"
+        title="Digital Marketing Agency in Madurai — Our HQ for SEO, Ads and Websites"
         subtitle={HERO_SUBTITLE}
         actions={
           <>
@@ -368,8 +368,8 @@ export default function Madurai() {
             <span className="section-heading__eyebrow">What We Deliver</span>
             <h2 className="section-heading__title">What digital marketing services do we offer in Madurai?</h2>
             <p className="section-heading__subtitle">
-              This page covers our Madurai office and local team. For an overview of Static Savvy Media as a{' '}
-              <Link to="/">digital marketing company in Madurai</Link>, visit our homepage.
+              This is the Static Savvy Media page for a digital marketing company in Madurai: our head office, local team and services. The{' '}
+              <Link to="/">homepage</Link> is the company overview for all markets.
             </p>
           </div>
           <div className="madurai-services__grid">

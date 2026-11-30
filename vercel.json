@@ -221,7 +221,7 @@
     },
     {
       "source": "/googleadsagencyinmadurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -306,12 +306,12 @@
     },
     {
       "source": "/google-ads-agency-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
       "source": "/youtube-ads-services-in-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -606,7 +606,7 @@
     },
     {
       "source": "/2025-paid-ad-trends-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -771,7 +771,7 @@
     },
     {
       "source": "/google-ads-management-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -821,7 +821,7 @@
     },
     {
       "source": "/hi/pay-per-click-advertising-in-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -906,7 +906,7 @@
     },
     {
       "source": "/pay-per-click-advertising-in-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -1141,7 +1141,7 @@
     },
     {
       "source": "/ta/pay-per-click-advertising-in-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {
@@ -1361,7 +1361,7 @@
     },
     {
       "source": "/tag/google-ads-madurai{/}?",
-      "destination": "/services/google-ads/",
+      "destination": "/services/advertising-agency/madurai/",
       "statusCode": 301
     },
     {

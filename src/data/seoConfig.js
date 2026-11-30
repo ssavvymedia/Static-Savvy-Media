@@ -58,6 +58,20 @@ export const seoConfig = {
       robots: "index,follow",
     },
   },
+  "/free-visibility-checklist": {
+    title: "Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media",
+    slug: "free-visibility-checklist",
+    seo: {
+      title: "Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media",
+      description:
+        "Get the free 2026 Local Business Visibility Checklist: practical steps for Google Search, Google Maps and AI answers (GEO/AEO). Instant value for Madurai, Tamil Nadu & Malaysia businesses.",
+      canonical: `${BASE_URL}/free-visibility-checklist/`,
+      ogTitle: "Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media",
+      ogDescription:
+        "Get the free 2026 Local Business Visibility Checklist: practical steps for Google Search, Google Maps and AI answers (GEO/AEO). Instant value for Madurai, Tamil Nadu & Malaysia businesses.",
+      robots: "index,follow",
+    },
+  },
   "/about": {
     title: "About Static Savvy Media | Madurai Digital Marketing Since 2021",
     slug: "about",
@@ -465,15 +479,15 @@ export const seoConfig = {
     },
   },
   "/services/website-design-development/madurai": {
-    title: "Web Design & Development Company in Madurai | Static Savvy Media",
+    title: "Website Design Company in Madurai | Web Development",
     slug: "services/website-design-development/madurai",
     seo: {
-      title: "Web Design & Development Company in Madurai | Static Savvy Media",
+      title: "Website Design Company in Madurai | Web Development",
       description:
-        "Web design and website development company in Madurai since 2021: mobile-first, SEO-ready business, WordPress and e-commerce sites. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
+        "Website design company in Madurai and web development for business, WordPress and e-commerce sites, since 2021. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/services/website-design-development/madurai`,
       focusKeyword: "website development company in Madurai",
-      ogTitle: "Web Design & Development Company in Madurai | Static Savvy Media",
+      ogTitle: "Website Design Company in Madurai | Web Development",
       ogDescription: "Fast, mobile-first, SEO-ready websites for Madurai businesses.",
       ogImage: `${BASE_URL}/og/services-06website.jpg`,
       schema: {
@@ -488,18 +502,18 @@ export const seoConfig = {
     },
   },
   "/services/local-seo/madurai": {
-    title: "Local SEO Company in Madurai: Google Maps | Static Savvy Media",
+    title: "Local SEO & Google Business Profile in Madurai",
     slug: "services/local-seo/madurai",
     seo: {
-      title: "Local SEO Company in Madurai: Google Maps | Static Savvy Media",
+      title: "Local SEO & Google Business Profile in Madurai",
       description:
-        "Local SEO company in Madurai for Google Maps and near-me searches. GBP, citations and reviews. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
+        "Local SEO in Madurai for Google Business Profile, Google Maps and near-me searches. Citations and reviews. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/services/local-seo/madurai`,
-      focusKeyword: "local SEO services Madurai",
+      focusKeyword: "local SEO Madurai",
       ogTitle:
-        "Local SEO Company in Madurai: Google Maps | Static Savvy Media",
+        "Local SEO & Google Business Profile in Madurai",
       ogDescription:
-        "Local SEO company in Madurai for Google Maps and near-me searches. GBP, citations and reviews. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
+        "Local SEO in Madurai for Google Business Profile, Google Maps and near-me searches. Citations and reviews. 4.9★ from 106 Google reviews.",
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,
       schema: {
         "@context": "https://schema.org",
@@ -671,18 +685,18 @@ export const seoConfig = {
   },
   "/locations/madurai": {
     title:
-      "Digital Marketing Agency in Madurai | 4.9★ Reviews",
+      "Digital Marketing Agency & Company in Madurai | 4.9★ Reviews",
     slug: "locations/madurai",
     seo: {
       title:
-        "Digital Marketing Agency in Madurai | 4.9★ Reviews",
+        "Digital Marketing Agency & Company in Madurai | 4.9★ Reviews",
       description:
-        "Digital marketing agency in Madurai since 2021. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
+        "Digital marketing agency and company in Madurai. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/locations/madurai`,
       focusKeyword: "digital marketing agency madurai",
-      ogTitle: "Digital Marketing Agency in Madurai | 4.9★ Reviews",
+      ogTitle: "Digital Marketing Agency & Company in Madurai | 4.9★ Reviews",
       ogDescription:
-        "Digital marketing agency in Madurai since 2021. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
+        "Digital marketing agency and company in Madurai. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,
       schema: {
         "@context": "https://schema.org",
@@ -1522,12 +1536,12 @@ export const seoConfig = {
     },
   },
   "/services/social-media-marketing/madurai": {
-    title: "Social Media Marketing Agency in Madurai | Static Savvy Media",
+    title: "Facebook Marketing & Social Media Agency in Madurai",
     slug: "services/social-media-marketing/madurai",
     seo: {
-      title: "Social Media Marketing Agency in Madurai | Static Savvy Media",
+      title: "Facebook Marketing & Social Media Agency in Madurai",
       description:
-        "Social media marketing company in Madurai: Facebook, Instagram, YouTube and Meta ads, with content in Tamil and English. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
+        "Facebook marketing and social media agency in Madurai: Instagram, YouTube and Meta ads, in Tamil and English. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/services/social-media-marketing/madurai`,
       ogImage: `${BASE_URL}/og/services-05socialmediamarketing.jpg`,
       robots: "index,follow",
@@ -1539,7 +1553,7 @@ export const seoConfig = {
     seo: {
       title: "Google Ads & Advertising Agency in Madurai | Static Savvy Media",
       description:
-        "Google Ads and advertising agency in Madurai for Search, Meta, YouTube and WhatsApp lead campaigns. Custom quotes. WhatsApp +91 99440 40345.",
+        "Google Ads agency in Madurai for Search, Maps, YouTube, Meta and pay-per-click campaigns. Custom quotes. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/services/advertising-agency/madurai`,
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,
       robots: "index,follow",

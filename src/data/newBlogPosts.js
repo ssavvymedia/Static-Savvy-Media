@@ -324,10 +324,12 @@ export const newBlogPosts = [
       { q: 'Is the WhatsApp Business app free?', a: 'Yes, the WhatsApp Business app is free to download and use. The WhatsApp Business Platform (API) charges per conversation through Meta or a provider.' },
       { q: 'Can I send bulk WhatsApp messages to customers?', a: 'Only to people who have opted in. Broadcast lists in the app reach contacts who saved your number. Bulk messaging without consent breaks WhatsApp policy and can get your number banned.' },
       { q: 'Can WhatsApp replace my website?', a: 'No. WhatsApp is where conversations happen, but customers still find you on Google first. A website and Google Business Profile bring the people who then message you.' },
-      { q: 'Does Static Savvy Media set up WhatsApp marketing in Madurai?', a: 'Yes. From our Madurai office we set up WhatsApp Business profiles, catalogues, click-to-WhatsApp ads and lead tracking as part of our digital marketing services.' },
+      { q: 'Does Static Savvy Media set up WhatsApp marketing in Madurai?', a: 'Yes. From our Madurai office we set up WhatsApp Business profiles, catalogues, click-to-WhatsApp ads and lead tracking as part of our digital marketing services. This guide is our page for WhatsApp marketing in Madurai.' },
+      { q: 'Is there a WhatsApp marketing agency in Madurai?', a: 'Static Savvy Media offers WhatsApp marketing for Madurai businesses from our Kamarajar Salai office: WhatsApp Business setup, catalogues, click-to-WhatsApp ads and lead tracking. We do not promise a fixed number of chats. WhatsApp +91 99440 40345, or use the chat button on this page.' },
     ],
     related: [
       { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai' },
+      { to: '/services/social-media-marketing/madurai/', label: 'Facebook and social media marketing in Madurai' },
       { to: '/services/ai-business-automation/', label: 'AI business automation (chatbots)' },
       { to: '/services/seo/madurai/', label: 'SEO services in Madurai' },
     ],

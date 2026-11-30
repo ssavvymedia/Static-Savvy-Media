@@ -3,6 +3,10 @@
 export const HQ_LINK = { to: '/locations/madurai/', label: 'Static Savvy Media HQ in Madurai' }
 
 export const RELATED_LINKS = {
+  '/services/google-ads/': [
+    { to: '/services/advertising-agency/madurai/', label: 'Google Ads agency in Madurai' },
+    { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai' },
+  ],
   '/services/geo-aeo-ai-search/': [
     { to: '/blog/how-to-rank-in-ai-search/', label: 'Guide: how to rank in AI search' },
     { to: '/blog/what-is-geo-generative-engine-optimization-in-digital-marketing/', label: 'What is GEO in digital marketing?' },

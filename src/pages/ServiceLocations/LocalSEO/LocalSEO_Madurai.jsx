@@ -28,15 +28,15 @@ import { AuditBlock } from '../../../components/v2/V2Blocks.jsx'
    ============================================================ */
 
 const PAGE_TITLE =
-  'Local SEO Company in Madurai: Google Maps | Static Savvy Media'
+  'Local SEO & Google Business Profile in Madurai'
 
 const PAGE_DESCRIPTION =
-  'Local SEO company in Madurai for Google Maps and near-me searches. GBP, citations and reviews. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.'
+  'Local SEO in Madurai for Google Business Profile, Google Maps and near-me searches. Citations and reviews. 4.9★ from 106 Google reviews.'
 
 const HERO_EYEBROW = 'LOCAL SEO · MADURAI'
 
 const HERO_TITLE =
-  'Local SEO Company in Madurai, Rank on Google Maps & Get Found Near Me'
+  'Local SEO in Madurai: Google Business Profile and Google Maps'
 
 const HERO_PARAGRAPH =
   'Static Savvy Media is a local SEO company in Madurai. We work on Google Maps, Google Business Profile, citations and reviews so nearby customers can find a real Madurai premises. Website SEO for broader searches lives on our SEO company page, not here. Rated 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.'
@@ -247,6 +247,16 @@ const LOCATION_PAGES = [
 ]
 
 const FAQS = [
+  {
+    question: 'What is local SEO in Madurai?',
+    answer:
+      'Local SEO in Madurai is the work that helps a business with a real Madurai address show up in Google Maps and near-me searches. It centres on your Google Business Profile, categories, photos, reviews, citations and local pages. Static Savvy Media does that from Kamarajar Salai. WhatsApp +91 99440 40345.',
+  },
+  {
+    question: 'Do you manage Google Business Profile in Madurai?',
+    answer:
+      'Yes. Google Business Profile in Madurai is a core part of our local SEO service: categories, services, photos, posts, Q&A and review replies, with the profile left in your name. This page is the target for Google Business Profile Madurai searches. Broader website SEO is on our SEO company page.',
+  },
   {
     question: 'What are local SEO services in Madurai?',
     answer:
