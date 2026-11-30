@@ -189,6 +189,7 @@ const RELATED_SERVICES = [
   { name: 'Digital Marketing Companies in Madurai Compared (guide)', path: '/blog/top-digital-marketing-companies-in-madurai/' },
   { name: 'How to Choose an SEO Agency in Madurai (guide)', path: '/blog/seo-agency-madurai-complete-guide/' },
   { name: 'SEO agency in Madurai: the first 90 days (guide)', path: '/blog/seo-agency-in-madurai-first-90-days/' },
+  { name: 'WhatsApp marketing for Madurai businesses', path: '/blog/whatsapp-marketing-madurai-businesses/' },
   { name: 'Digital Marketing Costs in Madurai (2026 guide)', path: '/blog/digital-marketing-service-costs-in-madurai-2026-pricing-guide/' },
   { name: 'AI Business Automation', path: '/services/ai-business-automation/' },
   { name: 'Corporate Photography & Video', path: '/services/corporate-photography-video/' },

@@ -3,10 +3,10 @@
  * (src/data/prerenderBodies.js). Plain data only (no JSX): loaded by Node at build time.
  *
  * Positioning (from Search Console, 1–28 Oct 2026): every home-page impression came from India and
- * almost all were Madurai or brand queries (the Madurai Google Business Profile links here and ranks
- * in the top 5 for "digital marketing agency in madurai", "seo company in madurai" etc.). So the
- * home page stays "Digital Marketing Agency in Madurai" for the HQ intent and adds the other markets,
- * while each city/country keeps its own landing page under /locations/.
+ * almost all were Madurai or brand queries (the Madurai Google Business Profile often links here).
+ * /locations/madurai/ is the primary page for "digital marketing agency/company in Madurai" and the
+ * "best" cluster. This home page is the company overview (SEO, ads and websites from Madurai HQ)
+ * and the gateway to other markets. Each city/country keeps its own landing page under /locations/.
  */
 import { HOME_FAQS } from './homeFaqs.js'
 import { ORG_SAME_AS, GBP_MAPS } from '../sameAs.js'
@@ -17,9 +17,8 @@ const PHONE = '+91 99440 40345'
 export const ORG_ID = `${HOST}/#organization`
 export const MADURAI_ID = `${HOST}/locations/madurai/#localbusiness`
 
-/* v2 hero (approved 10 Nov 2026). The H1 keeps the Madurai head term first: the homepage owns
- * "digital marketing agency in Madurai" (gap-audit P0 #2); /locations/madurai/ is the HQ hub and
- * /services/seo/madurai/ owns "SEO company in Madurai". */
+/* v2 hero (approved 10 Nov 2026). The visible H1 stays as approved. /locations/madurai/ owns
+ * "digital marketing agency in Madurai"; /services/seo/madurai/ owns "SEO company in Madurai". */
 // Hero copy approved by the owner on 19 Nov 2026 (exact wording).
 export const HOME_EYEBROW = 'Digital Marketing Agency in Madurai · SEO · AI Search'
 export const HOME_H1 = {
@@ -115,6 +114,7 @@ export const HOME_MADURAI_LINKS = [
   { name: 'Advertising agency in Madurai', path: '/services/advertising-agency/madurai/' },
   { name: 'Social media marketing in Madurai', path: '/services/social-media-marketing/madurai/' },
   { name: 'Website design in Madurai', path: '/services/website-design-development/madurai/' },
+  { name: 'WhatsApp marketing for Madurai businesses', path: '/blog/whatsapp-marketing-madurai-businesses/' },
 ]
 
 export const MADURAI_ADDRESS = {
@@ -170,7 +170,7 @@ export const maduraiBusiness = {
   '@type': 'ProfessionalService',
   '@id': MADURAI_ID,
   name: 'Static Savvy Media',
-  url: `${HOST}/`,
+  url: `${HOST}/locations/madurai/`,
   telephone: PHONE,
   address: MADURAI_ADDRESS,
   hasMap: GBP_MAPS.madurai,

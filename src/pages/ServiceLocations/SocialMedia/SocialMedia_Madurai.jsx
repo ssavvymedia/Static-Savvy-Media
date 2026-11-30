@@ -55,7 +55,7 @@ const content = {
         {
           title: 'WhatsApp-first Lead Handling',
           text: 'Most enquiries here end up on WhatsApp. We connect your ads and profile to WhatsApp Business, set quick replies and can automate first responses so no lead waits overnight.',
-          link: { to: '/services/ai-business-automation/', label: 'WhatsApp & AI automation' },
+          link: { to: '/blog/whatsapp-marketing-madurai-businesses/', label: 'WhatsApp marketing for Madurai businesses' },
         },
         {
           title: 'Reporting You Can Check',
@@ -116,7 +116,8 @@ const content = {
     { name: 'Social Media Marketing (all locations)', path: '/services/social-media-marketing/' },
     { name: 'SEO Company in Madurai', path: '/services/seo/madurai/' },
     { name: 'Local SEO Services in Madurai', path: '/services/local-seo/madurai/' },
-    { name: 'Digital Marketing in Madurai', path: '/locations/madurai/' },
+    { name: 'Digital marketing agency in Madurai', path: '/locations/madurai/' },
+    { name: 'WhatsApp marketing for Madurai businesses', path: '/blog/whatsapp-marketing-madurai-businesses/' },
     { name: 'Contact', path: '/contact/' },
     { name: 'Google Ads', path: '/services/google-ads/' },
   ],

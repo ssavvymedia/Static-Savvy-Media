@@ -30,7 +30,7 @@ import { AnswerFirst, AuditBlock, MarketRangeTable, REVIEW_PROOF } from '../../.
    ============================================================ */
 
 const PAGE_TITLE =
-  'SEO Company in Madurai | SEO Services & Strategy | Static Savvy Media'
+  'SEO Company & Agency in Madurai | Static Savvy Media'
 
 const PAGE_DESCRIPTION =
   'SEO company in Madurai for technical, on-page and content SEO that turns Google searches into enquiries. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.'
@@ -289,7 +289,9 @@ const RELATED_SERVICES = [
   { name: 'Guide: GBP not showing on Google Maps', path: '/blog/gbp-not-showing-on-google-maps-causes-fixes/' },
   { name: 'Guide: How long SEO takes in Madurai', path: '/blog/how-long-does-seo-take-madurai/' },
   { name: 'Guide: Hiring for SEO in Madurai', path: '/blog/seo-agency-madurai-complete-guide/' },
+  { name: 'SEO agency in Madurai: the first 90 days', path: '/blog/seo-agency-in-madurai-first-90-days/' },
 ]
+
 
 const LOCATION_PAGES = [
   {
@@ -362,7 +364,12 @@ const FAQS = [
   {
     question: 'How is an SEO company different from a digital marketing agency?',
     answer:
-      'An SEO company focuses on organic search. A digital marketing agency also runs ads, social media and websites. Static Savvy Media does both. This page is the SEO company page. The digital marketing agency page is /locations/madurai/.',
+      'An SEO company focuses on organic search. A digital marketing agency also runs ads, social media and websites. Static Savvy Media does both. This page is our SEO company, SEO agency and SEO services page for Madurai. The digital marketing agency page is our Madurai headquarters page.',
+  },
+  {
+    question: 'Is this the right page for an SEO agency or SEO services in Madurai?',
+    answer:
+      'Yes. This is Static Savvy Media’s SEO company, SEO agency and SEO services page for Madurai: technical, on-page and content SEO, reported from your own Search Console. Local SEO and Google Maps work is on our Local SEO in Madurai page, so the two URLs stay distinct. WhatsApp +91 99440 40345.',
   },
   {
     question: 'What SEO services are available in Madurai?',

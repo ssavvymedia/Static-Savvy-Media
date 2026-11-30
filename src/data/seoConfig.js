@@ -35,19 +35,19 @@ export const seoConfig = {
   ...Object.fromEntries(newBlogPosts.map((p) => [`/blog/${p.slug}`, { title: p.title, slug: `blog/${p.slug}`, seo: { title: p.title, description: p.description, canonical: `${BASE_URL}/blog/${p.slug}/`, ogTitle: p.title, ogDescription: p.description, ogImage: `${BASE_URL}/og/blog/${p.slug}.jpg`, robots: "index,follow" } }])),
   "/": {
     title:
-      "Digital Marketing Agency in Madurai | 4.9★ from 106 Reviews",
+      "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
     slug: "",
     seo: {
       title:
-        "Digital Marketing Agency in Madurai | 4.9★ from 106 Reviews",
+        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
       description:
-        "Madurai digital marketing agency since 2021: SEO, Google Ads, social and websites. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi. WhatsApp +91 99440 40345.",
+        "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
       canonical: `${BASE_URL}/`,
-      focusKeyword: "digital marketing agency in madurai",
+      focusKeyword: "static savvy media",
       ogTitle:
-        "Digital Marketing Agency in Madurai | 4.9★ from 106 Reviews",
+        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
       ogDescription:
-        "Madurai digital marketing agency since 2021: SEO, Google Ads, social and websites. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi. WhatsApp +91 99440 40345.",
+        "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
       ogImage: `${BASE_URL}/og/heroimage.jpg`,
       schema: {
         "@context": "https://schema.org",
@@ -385,15 +385,15 @@ export const seoConfig = {
 
   // Service Location Pages
   "/services/seo/madurai": {
-    title: "SEO Company in Madurai | SEO Services & Strategy | Static Savvy Media",
+    title: "SEO Company & Agency in Madurai | Static Savvy Media",
     slug: "services/seo/madurai",
     seo: {
-      title: "SEO Company in Madurai | SEO Services & Strategy | Static Savvy Media",
+      title: "SEO Company & Agency in Madurai | Static Savvy Media",
       description:
         "SEO company in Madurai for technical, on-page and content SEO that turns Google searches into enquiries. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
       canonical: `${BASE_URL}/services/seo/madurai`,
       focusKeyword: "SEO company in Madurai",
-      ogTitle: "SEO Company in Madurai | SEO Services & Strategy | Static Savvy Media",
+      ogTitle: "SEO Company & Agency in Madurai | Static Savvy Media",
       ogDescription:
         "SEO company in Madurai for technical, on-page and content SEO that turns Google searches into enquiries. 4.9★ from 106 Google reviews. WhatsApp +91 99440 40345.",
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,

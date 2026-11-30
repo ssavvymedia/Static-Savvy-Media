@@ -144,6 +144,7 @@ const RELATED_SERVICES = [
 
 const RELATED_LOCATIONS = [
   { name: 'SEO Company in Madurai', path: '/services/seo/madurai/' },
+  { name: 'Digital marketing agency in Madurai', path: '/locations/madurai/' },
   { name: 'SEO Company in Chennai', path: '/services/seo/chennai/' },
   { name: 'SEO Services in Thoothukudi', path: '/services/seo/thoothukudi/' },
   { name: 'SEO Company in Malaysia', path: '/services/seo/malaysia/' },

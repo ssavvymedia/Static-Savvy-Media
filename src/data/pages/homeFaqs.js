@@ -13,7 +13,12 @@ export const HOME_FAQS = [
   {
     question: 'Where is Static Savvy Media based?',
     answer:
-      'Static Savvy Media was founded in Madurai, Tamil Nadu in 2021 and is headquartered there (2nd Floor, 4/3, Srinivasa Perumal Koil St, Kamarajar Salai, Madurai 625009). One number for every market: WhatsApp +91 99440 40345.',
+      'Static Savvy Media was founded in Madurai, Tamil Nadu in 2021 and is headquartered there (2nd Floor, 4/3, Srinivasa Perumal Koil St, Kamarajar Salai, Madurai 625009). Our Madurai headquarters page has the agency services, office details and FAQs. One number for every market: WhatsApp +91 99440 40345.',
+  },
+  {
+    question: 'Is this the page for a digital marketing agency in Madurai?',
+    answer:
+      'This homepage is the company overview for Static Savvy Media, a Madurai-headquartered digital marketing agency founded in 2021. The full digital marketing agency in Madurai page — services, office, reviews and FAQs — is our Madurai headquarters page. SEO company and SEO services in Madurai have their own service page.',
   },
   {
     question: 'How do I get started with Static Savvy Media?',

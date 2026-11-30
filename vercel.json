@@ -116,7 +116,7 @@
     },
     {
       "source": "/post/best-digital-marketing-company-in-madurai{/}?",
-      "destination": "/",
+      "destination": "/locations/madurai/",
       "statusCode": 301
     },
     {
@@ -186,7 +186,7 @@
     },
     {
       "source": "/digitalmarketingagencyinmadurai{/}?",
-      "destination": "/",
+      "destination": "/locations/madurai/",
       "statusCode": 301
     },
     {

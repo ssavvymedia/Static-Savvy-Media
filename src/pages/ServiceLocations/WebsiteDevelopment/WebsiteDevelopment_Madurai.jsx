@@ -103,6 +103,22 @@ const content = {
       ],
     },
     {
+      eyebrow: 'Proof',
+      heading: 'What do Madurai clients say about our websites?',
+      kind: 'cards',
+      items: [
+        {
+          title: 'Naze Raffuldeen, Google review',
+          text: '“Very satisfied with Static Savvy Media team. They redesigned our website and optimized it for Local SEO. Now we are getting genuine leads from Madurai customers.” Copied word for word from our Madurai Google Business Profile.',
+        },
+        {
+          title: '4.9★ from 106 Google reviews',
+          text: 'Our Madurai Google Business Profile is rated 4.9★ from 106 reviews (November 2026). We do not invent results or publish case-study numbers we cannot back up.',
+          link: { to: '/about/reviews/', label: 'Read our Google reviews' },
+        },
+      ],
+    },
+    {
       eyebrow: 'Included',
       heading: 'What does every Madurai website include?',
       kind: 'checks',
@@ -133,7 +149,8 @@ const content = {
     { name: 'SEO Company in Madurai', path: '/services/seo/madurai/' },
     { name: 'Local SEO Services in Madurai', path: '/services/local-seo/madurai/' },
     { name: 'Social Media Marketing in Madurai', path: '/services/social-media-marketing/madurai/' },
-    { name: 'Digital Marketing Company in Madurai', path: '/locations/madurai/' },
+    { name: 'Digital marketing agency in Madurai', path: '/locations/madurai/' },
+    { name: 'WhatsApp marketing for Madurai businesses', path: '/blog/whatsapp-marketing-madurai-businesses/' },
     { name: 'Dindigul', path: '/locations/dindigul/' },
     { name: 'Theni', path: '/locations/theni/' },
     { name: 'Tamil Nadu', path: '/locations/tamil-nadu/' },
