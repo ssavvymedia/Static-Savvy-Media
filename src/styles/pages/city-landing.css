@@ -181,3 +181,18 @@
 .city-priorities__link:focus-visible {
   text-decoration: underline;
 }
+
+/* ---------- Townships (Selangor etc.: merged suburb pages) ---------- */
+.city-township { scroll-margin-top: var(--header-height); }
+.city-township__places { margin-top: 0.9rem !important; font-size: var(--fs-small); color: var(--color-text) !important; opacity: 0.75; letter-spacing: 0.01em; }
+
+/* ---------- Remote edge + community (international pages) ---------- */
+.city-edge__item h3 { font-size: 1.1rem; }
+.city-community__grid { display: grid; gap: 1.75rem; align-items: start; }
+.city-community__copy h2 { font-size: var(--fs-h2); margin: 0.35rem 0 0.9rem; }
+.city-community__copy p { color: var(--color-text-muted); line-height: 1.8; margin: 0 0 1rem; }
+.city-community__copy .btn { margin-top: 0.5rem; }
+.city-community__list { margin: 0; }
+@media (min-width: 960px) {
+  .city-community__grid { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 3rem; }
+}

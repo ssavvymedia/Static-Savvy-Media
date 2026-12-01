@@ -1,12 +1,12 @@
 // Content for /services/social-media-marketing/malaysia/. Served from the Madurai HQ. No Malaysian address or number (owner, 24 Nov 2026).
 export const PATH = '/services/social-media-marketing/malaysia/'
 export const DESCRIPTION =
-  'Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok, WhatsApp and Xiaohongshu, in English and Bahasa Malaysia, served from our Madurai team. Chat with us on WhatsApp.'
+  'Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok and WhatsApp campaigns in English and Bahasa Malaysia. Free review on WhatsApp.'
 
 export const content = {
   path: PATH,
   ogImage: '/og/locations-02malaysia.jpg',
-  title: 'Social Media Marketing Malaysia for SMEs | Static Savvy Media',
+  title: 'Social Media Marketing Malaysia for SMEs | Static Savvy',
   description: DESCRIPTION,
   eyebrow: 'SOCIAL MEDIA · MALAYSIA',
   h1: 'Social Media Marketing Malaysia for SMEs',
@@ -50,7 +50,6 @@ export const content = {
     { name: 'social media marketing Malaysia guide', path: '/blog/social-media-marketing-malaysia-smes/' },
     { name: 'Digital marketing agency in Malaysia', path: '/locations/malaysia/' },
     { name: 'Digital marketing in Kuala Lumpur', path: '/locations/kuala-lumpur/' },
-    { name: 'Digital marketing in Rawang', path: '/locations/rawang/' },
     { name: 'SEO company in Malaysia', path: '/services/seo/malaysia/' },
     { name: 'Local SEO in Malaysia', path: '/services/local-seo/malaysia/' },
   ],

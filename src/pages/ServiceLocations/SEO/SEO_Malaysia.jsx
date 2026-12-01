@@ -27,7 +27,7 @@ import '../../../styles/pages/seo-malaysia.css'
    ============================================================ */
 
 const PAGE_TITLE =
-  'SEO Company Malaysia: SEO Services for SMEs | Static Savvy Media'
+  'SEO Company Malaysia: SEO Services for SMEs | Static Savvy'
 
 const PAGE_DESCRIPTION =
   'Nationwide SEO company in Malaysia for SMEs, from KL and Selangor to Penang and Johor Bahru: technical, content and AI-search SEO on google.com.my.'
@@ -168,7 +168,6 @@ const MALAYSIA_LINKS = [
   { name: 'SEO agency in Kuala Lumpur (KL)', path: '/services/seo/kuala-lumpur/' },
   { name: 'Local SEO and Google Maps in Malaysia', path: '/services/local-seo/malaysia/' },
   { name: 'How much SEO costs in Malaysia (guide)', path: '/blog/seo-cost-malaysia-price-guide/' },
-  { name: 'Digital marketing in Rawang', path: '/locations/rawang/' },
   { name: 'Digital marketing in Selangor', path: '/locations/selangor/' },
   { name: 'Our headquarters in Madurai, India', path: '/locations/madurai/' },
 ]

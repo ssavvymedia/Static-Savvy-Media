@@ -144,6 +144,64 @@ export default function CityLandingTemplate({ city }) {
         </div>
       </section>
 
+      {/* ---------------- TOWNSHIPS (merged suburb pages keep their local detail here) ---------------- */}
+      {city.townships?.length > 0 && (
+        <section className="section city-townships">
+          <div className="container">
+            <SectionHeading eyebrow="Townships" title={`Where we work across ${city.name}`} subtitle="Each township is its own market. This is how we plan for each one." />
+            <div className="city-grid city-grid--2">
+              {city.townships.map((t, i) => (
+                <ScrollReveal key={t.id} delay={i * 60}>
+                  <article id={t.id} className="city-card city-township">
+                    <h3>Digital marketing in {t.name}</h3>
+                    <p>{t.text}</p>
+                    {t.places?.length > 0 && <p className="city-township__places">{t.places.join(' · ')}</p>}
+                  </article>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ---------------- REMOTE EDGE (international pages: why a Madurai team works for this market) ---------------- */}
+      {city.remoteEdge && (
+        <section className="section section--alt city-edge">
+          <div className="container">
+            <SectionHeading eyebrow={city.remoteEdge.eyebrow || 'Why us'} title={city.remoteEdge.title} subtitle={city.remoteEdge.subtitle} />
+            <div className="city-grid city-grid--3">
+              {city.remoteEdge.points.map((p, i) => (
+                <ScrollReveal key={p.title} delay={i * 60}>
+                  <article className="city-card city-edge__item">
+                    <h3>{p.title}</h3>
+                    <p>{p.text}</p>
+                  </article>
+                </ScrollReveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ---------------- COMMUNITY (Tamil and Indian-owned businesses abroad) ---------------- */}
+      {city.community && (
+        <section className="section city-community">
+          <div className="container city-community__grid">
+            <div className="city-community__copy">
+              <p className="city-eyebrow">{city.community.eyebrow}</p>
+              <h2>{city.community.title}</h2>
+              {city.community.text.map((p) => <p key={p.slice(0, 24)}>{p}</p>)}
+              <Button href={buildWhatsAppLink(city.whatsapp.number, city.community.waMessage || waMessage)} variant="primary" size="md" target="_blank" rel="noopener noreferrer">
+                {city.community.cta || 'Talk to us in Tamil or English'}
+              </Button>
+            </div>
+            <ul className="city-card city-checklist city-community__list">
+              {city.community.points.map((p) => <li key={p}>{p}</li>)}
+            </ul>
+          </div>
+        </section>
+      )}
+
       {/* ---------------- FIRST PRIORITIES ---------------- */}
       <section className="section city-priorities">
         <div className="container">

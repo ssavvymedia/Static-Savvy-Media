@@ -16,7 +16,7 @@ import { WHATSAPP_NUMBER, WHATSAPP_MESSAGE, SITE_URL } from '../../utils/constan
 
 const PAGE_TITLE = 'What Is Answer Engine Optimization (AEO)? How to Get Your Business into AI Answers'
 
-const SEO_TITLE = 'Answer Engine Optimization (AEO): What It Is and How to Do It'
+const SEO_TITLE = 'What Is Answer Engine Optimization (AEO)? How to Do It'
 
 const PAGE_DESCRIPTION =
   'Answer engine optimization (AEO, or optimisation) gets your business cited in Google AI Overviews, ChatGPT and voice answers. Steps, examples and a checklist.'

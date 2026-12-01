@@ -1,5 +1,6 @@
 import { newBlogPosts } from "./newBlogPosts.js";
 import { cityPages } from "./cityPages.js";
+import { serviceLandings } from "./serviceLandings.js";
 import { PRICING_COUNTRIES, UNLISTED_PRICING_PATHS } from "./pricingLinks.js";
 import { PORTFOLIO_PATH } from "./portfolioLinks.js";
 import { sanityPostOverrides } from "./blogOverrides.js";
@@ -30,22 +31,23 @@ export const seoConfig = {
     const description = "Google Business Profile, SEO and digital marketing clients of Static Savvy Media across Tamil Nadu and Kerala, with real ratings and dated ranking snapshots.";
     return { title, slug: PORTFOLIO_PATH.replace(/^\/|\/$/g, ""), seo: { title, description, canonical: `${BASE_URL}${PORTFOLIO_PATH}`, ogTitle: title, ogDescription: description, robots: "noindex,nofollow" } };
   })(),
+  ...Object.fromEntries(serviceLandings.map((sv) => [`/services/${sv.slug}`, { title: sv.title, slug: `services/${sv.slug}`, seo: { title: sv.title, description: sv.description, canonical: `${BASE_URL}/services/${sv.slug}/`, ogTitle: sv.title, ogDescription: sv.description, robots: "index,follow" } }])),
   ...Object.fromEntries(cityPages.map((c) => [`/locations/${c.slug}`, { title: c.title, slug: `locations/${c.slug}`, seo: { title: c.title, description: c.description, canonical: `${BASE_URL}/locations/${c.slug}/`, ogTitle: c.title, ogDescription: c.description, ...(c.ogImage ? { ogImage: `${BASE_URL}${c.ogImage}` } : {}), robots: "index,follow" } }])),
-  ...Object.fromEntries(Object.entries(sanityPostOverrides).map(([slug, o]) => [`/blog/${slug}`, { title: o.seoTitle, slug: `blog/${slug}`, seo: { title: o.seoTitle, description: o.seoDescription, canonical: `${BASE_URL}/blog/${slug}/`, ogTitle: o.seoTitle, ogDescription: o.seoDescription, robots: "index,follow" } }])),
+  ...Object.fromEntries(Object.entries(sanityPostOverrides).filter(([, o]) => o.seoTitle).map(([slug, o]) => [`/blog/${slug}`, { title: o.seoTitle, slug: `blog/${slug}`, seo: { title: o.seoTitle, description: o.seoDescription, canonical: `${BASE_URL}/blog/${slug}/`, ogTitle: o.seoTitle, ogDescription: o.seoDescription, robots: "index,follow" } }])),
   ...Object.fromEntries(newBlogPosts.map((p) => [`/blog/${p.slug}`, { title: p.title, slug: `blog/${p.slug}`, seo: { title: p.title, description: p.description, canonical: `${BASE_URL}/blog/${p.slug}/`, ogTitle: p.title, ogDescription: p.description, ogImage: `${BASE_URL}/og/blog/${p.slug}.jpg`, robots: "index,follow" } }])),
   "/": {
     title:
-      "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
+      "Static Savvy Media | Digital Marketing Agency, Madurai HQ",
     slug: "",
     seo: {
       title:
-        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
+        "Static Savvy Media | Digital Marketing Agency, Madurai HQ",
       description:
         "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
       canonical: `${BASE_URL}/`,
       focusKeyword: "static savvy media",
       ogTitle:
-        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
+        "Static Savvy Media | Digital Marketing Agency, Madurai HQ",
       ogDescription:
         "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
       ogImage: `${BASE_URL}/og/heroimage.jpg`,
@@ -59,29 +61,29 @@ export const seoConfig = {
     },
   },
   "/free-visibility-checklist": {
-    title: "Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media",
+    title: "Free Local Visibility Checklist: Google, Maps & AI (2026)",
     slug: "free-visibility-checklist",
     seo: {
-      title: "Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media",
+      title: "Free Local Visibility Checklist: Google, Maps & AI (2026)",
       description:
-        "Get the free 2026 Local Business Visibility Checklist: practical steps for Google Search, Google Maps and AI answers (GEO/AEO). Instant value for Madurai, Tamil Nadu & Malaysia businesses.",
+        "Free 2026 checklist to get found on Google Search, Google Maps and AI answers (ChatGPT, Gemini, Perplexity). 22 practical checks for local businesses.",
       canonical: `${BASE_URL}/free-visibility-checklist/`,
-      ogTitle: "Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media",
+      ogTitle: "Free Local Visibility Checklist: Google, Maps & AI (2026)",
       ogDescription:
-        "Get the free 2026 Local Business Visibility Checklist: practical steps for Google Search, Google Maps and AI answers (GEO/AEO). Instant value for Madurai, Tamil Nadu & Malaysia businesses.",
+        "Free 2026 checklist to get found on Google Search, Google Maps and AI answers (ChatGPT, Gemini, Perplexity). 22 practical checks for local businesses.",
       robots: "index,follow",
     },
   },
   "/about": {
-    title: "About Static Savvy Media | Madurai Digital Marketing Since 2021",
+    title: "About Static Savvy Media: Madurai Agency Since 2021",
     slug: "about",
     seo: {
-      title: "About Static Savvy Media | Madurai Digital Marketing Since 2021",
+      title: "About Static Savvy Media: Madurai Agency Since 2021",
       description:
         "Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai and Thoothukudi.",
       canonical: `${BASE_URL}/about`,
       focusKeyword: "about static savvy media",
-      ogTitle: "About Static Savvy Media | Madurai Digital Marketing Since 2021",
+      ogTitle: "About Static Savvy Media: Madurai Agency Since 2021",
       ogDescription:
         "Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai and Thoothukudi.",
       ogImage: `${BASE_URL}/og/about-about.jpg`,
@@ -145,17 +147,17 @@ export const seoConfig = {
   },
   "/services": {
     title:
-      "Digital Marketing Services: SEO, GEO & Ads | Static Savvy Media",
+      "Digital Marketing Services: SEO, GEO & Ads | Static Savvy",
     slug: "services",
     seo: {
       title:
-        "Digital Marketing Services: SEO, GEO & Ads | Static Savvy Media",
+        "Digital Marketing Services: SEO, GEO & Ads | Static Savvy",
       description:
         "Explore our digital marketing services: SEO, Generative Engine Optimization, Local SEO, Google Ads, Social Media, Web Development, and AI Automation.",
       canonical: `${BASE_URL}/services`,
       focusKeyword: "digital marketing services",
       ogTitle:
-        "Digital Marketing Services: SEO, GEO & Ads | Static Savvy Media",
+        "Digital Marketing Services: SEO, GEO & Ads | Static Savvy",
       ogDescription:
         "Explore our digital marketing services: SEO, GEO/AEO, Local SEO, Google Ads, Social Media, Web Development, and AI Automation.",
       ogImage: `${BASE_URL}/og/services-services.jpg`,
@@ -192,16 +194,16 @@ export const seoConfig = {
     },
   },
   "/services/geo-aeo-ai-search": {
-    title: "GEO & AEO Services — AI Search Optimization | Static Savvy Media",
+    title: "GEO & AEO Services: AI Search Optimisation | Static Savvy",
     slug: "services/geo-aeo-ai-search",
     seo: {
-      title: "GEO & AEO Services — AI Search Optimization | Static Savvy Media",
+      title: "GEO & AEO Services: AI Search Optimisation | Static Savvy",
       description:
         "Optimize your business to get cited by ChatGPT, Perplexity, Claude, and Google AI Overviews with Generative & Answer Engine Optimization.",
       canonical: `${BASE_URL}/services/geo-aeo-ai-search`,
       focusKeyword: "GEO AEO services",
       ogTitle:
-        "GEO & AEO Services — AI Search Optimization | Static Savvy Media",
+        "GEO & AEO Services: AI Search Optimisation | Static Savvy",
       ogDescription:
         "Optimize your business to get cited by ChatGPT, Perplexity, Claude, and Google AI Overviews.",
       ogImage: `${BASE_URL}/og/services-02geoaeo.jpg`,
@@ -216,17 +218,17 @@ export const seoConfig = {
   },
   "/services/local-seo": {
     title:
-      "Local SEO Services & Google Business Profile | Static Savvy Media",
+      "Local SEO & Google Business Profile Services | Static Savvy",
     slug: "services/local-seo",
     seo: {
       title:
-        "Local SEO Services & Google Business Profile | Static Savvy Media",
+        "Local SEO & Google Business Profile Services | Static Savvy",
       description:
         "Improve your visibility in Google Maps and high-intent local searches in your city with Local SEO and citation management.",
       canonical: `${BASE_URL}/services/local-seo`,
       focusKeyword: "local SEO services",
       ogTitle:
-        "Local SEO Services & Google Business Profile | Static Savvy Media",
+        "Local SEO & Google Business Profile Services | Static Savvy",
       ogDescription:
         "Improve your visibility in Google Maps and local searches in your city with Local SEO.",
       ogImage: `${BASE_URL}/og/services-03localseo.jpg`,
@@ -331,15 +333,15 @@ export const seoConfig = {
     },
   },
   "/services/corporate-photography-video": {
-    title: "Corporate Photography & Video Production | Static Savvy Media",
+    title: "Corporate Photography & Video Production | Static Savvy",
     slug: "services/corporate-photography-video",
     seo: {
-      title: "Corporate Photography & Video Production | Static Savvy Media",
+      title: "Corporate Photography & Video Production | Static Savvy",
       description:
         "High-quality corporate video production, brand shoots, and commercial photography that build trust and elevate brand positioning.",
       canonical: `${BASE_URL}/services/corporate-photography-video`,
       focusKeyword: "corporate photography and video",
-      ogTitle: "Corporate Photography & Video Production | Static Savvy Media",
+      ogTitle: "Corporate Photography & Video Production | Static Savvy",
       ogDescription:
         "High-quality corporate video production, brand shoots, and commercial photography.",
       ogImage: `${BASE_URL}/og/services-09corporate.jpg`,
@@ -454,17 +456,17 @@ export const seoConfig = {
   },
   "/services/seo/malaysia": {
     title:
-      "SEO Company Malaysia: SEO Services for SMEs | Static Savvy Media",
+      "SEO Company Malaysia: SEO Services for SMEs | Static Savvy",
     slug: "services/seo/malaysia",
     seo: {
       title:
-        "SEO Company Malaysia: SEO Services for SMEs | Static Savvy Media",
+        "SEO Company Malaysia: SEO Services for SMEs | Static Savvy",
       description:
         "Nationwide SEO company in Malaysia for SMEs, from KL and Selangor to Penang and Johor Bahru: technical, content and AI-search SEO on google.com.my.",
       canonical: `${BASE_URL}/services/seo/malaysia`,
       focusKeyword: "SEO Malaysia",
       ogTitle:
-        "SEO Company Malaysia: SEO Services for SMEs | Static Savvy Media",
+        "SEO Company Malaysia: SEO Services for SMEs | Static Savvy",
       ogDescription:
         "SEO services in Malaysia for businesses seeking stronger Google visibility and organic search rankings.",
       ogImage: `${BASE_URL}/og/locations-02malaysia.jpg`,
@@ -554,11 +556,11 @@ export const seoConfig = {
   },
   "/services/local-seo/malaysia": {
     title:
-      "Local SEO Malaysia: Google Maps for SMEs | Static Savvy Media",
+      "Local SEO Malaysia: Google Maps Ranking for SMEs",
     slug: "services/local-seo/malaysia",
     seo: {
       title:
-        "Local SEO Malaysia: Google Maps for SMEs | Static Savvy Media",
+        "Local SEO Malaysia: Google Maps Ranking for SMEs",
       description:
         "Help Malaysian SMEs capture high-intent local buyers across Kuala Lumpur, Rawang, Selangor, and major states with Local SEO.",
       canonical: `${BASE_URL}/services/local-seo/malaysia`,
@@ -579,11 +581,11 @@ export const seoConfig = {
   },
   "/services/geo-aeo-ai-search/madurai": {
     title:
-      "GEO & AEO Services in Madurai: AI Search | Static Savvy Media",
+      "GEO & AEO Services in Madurai: AI Search Optimisation",
     slug: "services/geo-aeo-ai-search/madurai",
     seo: {
       title:
-        "GEO & AEO Services in Madurai: AI Search | Static Savvy Media",
+        "GEO & AEO Services in Madurai: AI Search Optimisation",
       description:
         "Get your Madurai business cited by ChatGPT, Perplexity, and Google AI Overviews with cutting-edge GEO/AEO optimization.",
       canonical: `${BASE_URL}/services/geo-aeo-ai-search/madurai`,
@@ -633,11 +635,11 @@ export const seoConfig = {
   },
   "/services/ai-business-automation/malaysia": {
     title:
-      "AI Business Automation Malaysia for SMEs | Static Savvy Media",
+      "AI Business Automation Malaysia for SMEs | Static Savvy",
     slug: "services/ai-business-automation/malaysia",
     seo: {
       title:
-        "AI Business Automation Malaysia for SMEs | Static Savvy Media",
+        "AI Business Automation Malaysia for SMEs | Static Savvy",
       description:
         "Empower Malaysian SMEs with custom AI workflow automation, lead nurturing, and CRM integration for higher productivity.",
       canonical: `${BASE_URL}/services/ai-business-automation/malaysia`,
@@ -660,17 +662,17 @@ export const seoConfig = {
   // Locations Hub & Pages
   "/locations": {
     title:
-      "Locations: Madurai HQ, Thoothukudi, Malaysia | Static Savvy Media",
+      "Locations We Serve: India, Malaysia, Singapore & UAE",
     slug: "locations",
     seo: {
       title:
-        "Locations: Madurai HQ, Thoothukudi, Malaysia | Static Savvy Media",
+        "Locations We Serve: India, Malaysia, Singapore & UAE",
       description:
         "Discover our service locations in Madurai (India), Thoothukudi (India), and Malaysia serving regional and international clients.",
       canonical: `${BASE_URL}/locations`,
       focusKeyword: "digital marketing locations",
       ogTitle:
-        "Locations: Madurai HQ, Thoothukudi, Malaysia | Static Savvy Media",
+        "Locations We Serve: India, Malaysia, Singapore & UAE",
       ogDescription:
         "Discover our service locations in Madurai, Thoothukudi, and Malaysia.",
       ogImage: `${BASE_URL}/og/locations-locationmain.jpg`,
@@ -860,15 +862,15 @@ export const seoConfig = {
     },
   },
   "/industries/retail-ecommerce": {
-    title: "Digital Marketing for Retail & E-Commerce | Static Savvy Media",
+    title: "Digital Marketing for Retail & E-Commerce | Static Savvy",
     slug: "industries/retail-ecommerce",
     seo: {
-      title: "Digital Marketing for Retail & E-Commerce | Static Savvy Media",
+      title: "Digital Marketing for Retail & E-Commerce | Static Savvy",
       description:
         "Drive online store sales and retail foot traffic with targeted SEO, Google Shopping Ads, social commerce, and conversion optimization.",
       canonical: `${BASE_URL}/industries/retail-ecommerce`,
       focusKeyword: "digital marketing for retail ecommerce",
-      ogTitle: "Digital Marketing for Retail & E-Commerce | Static Savvy Media",
+      ogTitle: "Digital Marketing for Retail & E-Commerce | Static Savvy",
       ogDescription:
         "Drive online store sales and retail foot traffic with targeted SEO and Google Shopping Ads.",
       ogImage: `${BASE_URL}/og/industries-01retail.jpg`,
@@ -882,16 +884,16 @@ export const seoConfig = {
     },
   },
   "/industries/healthcare-clinics": {
-    title: "Digital Marketing for Healthcare & Clinics | Static Savvy Media",
+    title: "Healthcare & Clinic Digital Marketing | Static Savvy Media",
     slug: "industries/healthcare-clinics",
     seo: {
-      title: "Digital Marketing for Healthcare & Clinics | Static Savvy Media",
+      title: "Healthcare & Clinic Digital Marketing | Static Savvy Media",
       description:
         "Attract more patients for clinics, hospitals, and healthcare practices with compliant local SEO, Google Ads, and reputation management.",
       canonical: `${BASE_URL}/industries/healthcare-clinics`,
       focusKeyword: "digital marketing for healthcare clinics",
       ogTitle:
-        "Digital Marketing for Healthcare & Clinics | Static Savvy Media",
+        "Healthcare & Clinic Digital Marketing | Static Savvy Media",
       ogDescription:
         "Attract more patients for clinics, hospitals, and healthcare practices with compliant local SEO.",
       ogImage: `${BASE_URL}/og/industries-02healthcare.jpg`,
@@ -906,17 +908,17 @@ export const seoConfig = {
   },
   "/industries/education-training": {
     title:
-      "Digital Marketing for Schools & Colleges | Static Savvy Media",
+      "Digital Marketing for Schools & Colleges | Static Savvy",
     slug: "industries/education-training",
     seo: {
       title:
-        "Digital Marketing for Schools & Colleges | Static Savvy Media",
+        "Digital Marketing for Schools & Colleges | Static Savvy",
       description:
         "Increase student enrollments for schools, colleges, and coaching centers with high-converting PPC campaigns and content strategy.",
       canonical: `${BASE_URL}/industries/education-training`,
       focusKeyword: "digital marketing for education institutes",
       ogTitle:
-        "Digital Marketing for Schools & Colleges | Static Savvy Media",
+        "Digital Marketing for Schools & Colleges | Static Savvy",
       ogDescription:
         "Increase student enrollments for schools, colleges, and coaching centers.",
       ogImage: `${BASE_URL}/og/industries-03education.jpg`,
@@ -930,16 +932,16 @@ export const seoConfig = {
     },
   },
   "/industries/hospitality-hotels": {
-    title: "Digital Marketing for Hotels & Hospitality | Static Savvy Media",
+    title: "Hotel & Hospitality Digital Marketing | Static Savvy Media",
     slug: "industries/hospitality-hotels",
     seo: {
-      title: "Digital Marketing for Hotels & Hospitality | Static Savvy Media",
+      title: "Hotel & Hospitality Digital Marketing | Static Savvy Media",
       description:
         "Boost direct hotel bookings, restaurant visits, and event inquiries with localized search optimization and visual social campaigns.",
       canonical: `${BASE_URL}/industries/hospitality-hotels`,
       focusKeyword: "digital marketing for hotels hospitality",
       ogTitle:
-        "Digital Marketing for Hotels & Hospitality | Static Savvy Media",
+        "Hotel & Hospitality Digital Marketing | Static Savvy Media",
       ogDescription:
         "Boost direct hotel bookings, restaurant visits, and event inquiries.",
       ogImage: `${BASE_URL}/og/industries-04hospital.jpg`,
@@ -979,11 +981,11 @@ export const seoConfig = {
   },
   "/industries/port-marine-industrial-thoothukudi": {
     title:
-      "Port & Industrial Marketing, Thoothukudi | Static Savvy Media",
+      "Port & Industrial Marketing in Thoothukudi | Static Savvy",
     slug: "industries/port-marine-industrial-thoothukudi",
     seo: {
       title:
-        "Port & Industrial Marketing, Thoothukudi | Static Savvy Media",
+        "Port & Industrial Marketing in Thoothukudi | Static Savvy",
       description:
         "B2B lead generation, search visibility, and corporate branding for maritime, port, and industrial enterprises in Thoothukudi.",
       canonical: `${BASE_URL}/industries/port-marine-industrial-thoothukudi`,
@@ -1028,17 +1030,17 @@ export const seoConfig = {
     },
   },
   "/industries/real-estate-builders": {
-    title: "Digital Marketing for Real Estate & Builders | Static Savvy Media",
+    title: "Real Estate & Builder Digital Marketing | Static Savvy Media",
     slug: "industries/real-estate-builders",
     seo: {
       title:
-        "Digital Marketing for Real Estate & Builders | Static Savvy Media",
+        "Real Estate & Builder Digital Marketing | Static Savvy Media",
       description:
         "Generate high-quality buyer leads for real estate developers, builders, and property agents through search ads and social campaigns.",
       canonical: `${BASE_URL}/industries/real-estate-builders`,
       focusKeyword: "digital marketing for real estate",
       ogTitle:
-        "Digital Marketing for Real Estate & Builders | Static Savvy Media",
+        "Real Estate & Builder Digital Marketing | Static Savvy Media",
       ogDescription:
         "Generate high-quality buyer leads for real estate developers and builders.",
       ogImage: `${BASE_URL}/og/industries-08realestate.jpg`,
@@ -1189,7 +1191,8 @@ export const seoConfig = {
         "@type": "WebPage",
         name: "Diwali Digital Surprise by Static Savvy Media",
       },
-      robots: "index,follow",
+      // Campaign ended 9 Nov 2026: page stays live for shared wish links, but out of the index and sitemap.
+      robots: "noindex,follow",
     },
   },
 
@@ -1224,7 +1227,7 @@ export const seoConfig = {
     seo: {
       title: "Frequently Asked Questions (FAQ) | Static Savvy Media",
       description:
-        "Find answers to common questions about our SEO, GEO/AEO, Google Ads, quotes, timelines, and contract terms.",
+        "Answers to common questions about our SEO, GEO/AEO and Google Ads services: pricing, timelines, reporting, contracts and how we work with clients abroad.",
       canonical: `${BASE_URL}/faq`,
       focusKeyword: "digital marketing FAQ",
       ogTitle: "Frequently Asked Questions (FAQ) | Static Savvy Media",
@@ -1265,7 +1268,7 @@ export const seoConfig = {
     seo: {
       title: "Terms & Conditions | Static Savvy Media",
       description:
-        "Read the Terms & Conditions governing the use of Static Savvy Media's website and digital marketing services.",
+        "The terms and conditions for using the Static Savvy Media website and our digital marketing services, including payments, deliverables and liability.",
       canonical: `${BASE_URL}/terms`,
       focusKeyword: "terms and conditions Static Savvy Media",
       ogTitle: "Terms & Conditions | Static Savvy Media",
@@ -1303,10 +1306,10 @@ export const seoConfig = {
 
   // Blog Pages
   "/blog": {
-    title: "Digital Marketing Blog, Insights & Guides | Static Savvy Media",
+    title: "Digital Marketing Blog: SEO, GEO & AEO Guides | Static Savvy",
     slug: "blog",
     seo: {
-      title: "Digital Marketing Blog, Insights & Guides | Static Savvy Media",
+      title: "Digital Marketing Blog: SEO, GEO & AEO Guides | Static Savvy",
       description:
         "Stay ahead with actionable insights on SEO, Generative Engine Optimization (GEO), Local SEO, AI marketing, and PPC advertising.",
       canonical: `${BASE_URL}/blog`,
@@ -1366,15 +1369,15 @@ export const seoConfig = {
     },
   },
   "/blog/local-marketing": {
-    title: "Local Marketing & Local SEO Insights | Static Savvy Media Blog",
+    title: "Local Marketing & Local SEO Guides | Static Savvy Media",
     slug: "blog/local-marketing",
     seo: {
-      title: "Local Marketing & Local SEO Insights | Static Savvy Media Blog",
+      title: "Local Marketing & Local SEO Guides | Static Savvy Media",
       description:
-        "Practical tips for local search, Google Business Profiles and winning nearby customers.",
+        "Practical guides to local SEO, Google Business Profile and Google Maps ranking for businesses in Tamil Nadu, Malaysia, Singapore and the UAE.",
       canonical: `${BASE_URL}/blog/local-marketing`,
       focusKeyword: "local marketing blog",
-      ogTitle: "Local Marketing & Local SEO Insights | Static Savvy Media Blog",
+      ogTitle: "Local Marketing & Local SEO Guides | Static Savvy Media",
       ogDescription:
         "Practical tips for local search and Google Business Profiles.",
       ogImage: `${BASE_URL}/og/blog-blog.jpg`,
@@ -1412,17 +1415,17 @@ export const seoConfig = {
   },
   "/blog/what-is-answer-engine-optimization": {
     title:
-      "Answer Engine Optimization (AEO): What It Is and How to Do It",
+      "What Is Answer Engine Optimization (AEO)? How to Do It",
     slug: "blog/what-is-answer-engine-optimization",
     seo: {
       title:
-        "Answer Engine Optimization (AEO): What It Is and How to Do It",
+        "What Is Answer Engine Optimization (AEO)? How to Do It",
       description:
         "Answer engine optimization (AEO, or optimisation) gets your business cited in Google AI Overviews, ChatGPT and voice answers. Steps, examples and a checklist.",
       canonical: `${BASE_URL}/blog/what-is-answer-engine-optimization/`,
       focusKeyword: "answer engine optimization",
       ogTitle:
-        "Answer Engine Optimization (AEO): What It Is and How to Do It",
+        "What Is Answer Engine Optimization (AEO)? How to Do It",
       ogDescription:
         "Answer engine optimization (AEO, or optimisation) gets your business cited in Google AI Overviews, ChatGPT and voice answers. Steps, examples and a checklist.",
       ogImage: `${BASE_URL}/og/blog/what-is-answer-engine-optimization.jpg`,
@@ -1524,10 +1527,10 @@ export const seoConfig = {
     },
   },
   "/services/seo/kuala-lumpur": {
-    title: "SEO Agency Kuala Lumpur: SEO Services in KL | Static Savvy Media",
+    title: "SEO Agency Kuala Lumpur: SEO Services for KL SMEs",
     slug: "services/seo/kuala-lumpur",
     seo: {
-      title: "SEO Agency Kuala Lumpur: SEO Services in KL | Static Savvy Media",
+      title: "SEO Agency Kuala Lumpur: SEO Services for KL SMEs",
       description:
         "SEO agency in Kuala Lumpur for SMEs: SEO services that rank you on google.com.my and Google Maps across KL, in English and BM. Free review, no lock-in.",
       canonical: `${BASE_URL}/services/seo/kuala-lumpur`,
@@ -1548,10 +1551,10 @@ export const seoConfig = {
     },
   },
   "/services/advertising-agency/madurai": {
-    title: "Google Ads & Advertising Agency in Madurai | Static Savvy Media",
+    title: "Google Ads & Advertising Agency in Madurai | Static Savvy",
     slug: "services/advertising-agency/madurai",
     seo: {
-      title: "Google Ads & Advertising Agency in Madurai | Static Savvy Media",
+      title: "Google Ads & Advertising Agency in Madurai | Static Savvy",
       description:
         "Google Ads agency in Madurai for Search, Maps, YouTube, Meta and pay-per-click campaigns. Custom quotes. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/services/advertising-agency/madurai`,
@@ -1560,16 +1563,16 @@ export const seoConfig = {
     },
   },
   "/services/social-media-marketing/malaysia": {
-    title: "Social Media Marketing Malaysia for SMEs | Static Savvy Media",
+    title: "Social Media Marketing Malaysia for SMEs | Static Savvy",
     slug: "services/social-media-marketing/malaysia",
     seo: {
-      title: "Social Media Marketing Malaysia for SMEs | Static Savvy Media",
+      title: "Social Media Marketing Malaysia for SMEs | Static Savvy",
       description:
-        "Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok, WhatsApp and Xiaohongshu, in English and Bahasa Malaysia, served from our Madurai team. Chat with us on WhatsApp.",
+        "Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok and WhatsApp campaigns in English and Bahasa Malaysia. Free review on WhatsApp.",
       canonical: `${BASE_URL}/services/social-media-marketing/malaysia`,
-      ogTitle: "Social Media Marketing Malaysia for SMEs | Static Savvy Media",
+      ogTitle: "Social Media Marketing Malaysia for SMEs | Static Savvy",
       ogDescription:
-        "Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok, WhatsApp and Xiaohongshu, in English and Bahasa Malaysia, served from our Madurai team. Chat with us on WhatsApp.",
+        "Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok and WhatsApp campaigns in English and Bahasa Malaysia. Free review on WhatsApp.",
       ogImage: `${BASE_URL}/og/locations-02malaysia.jpg`,
       robots: "index,follow",
     },
@@ -1580,11 +1583,11 @@ export const seoConfig = {
     seo: {
       title: "SEO Company in Chennai | SEO Services | Static Savvy Media",
       description:
-        "SEO company serving Chennai businesses from our Madurai headquarters: technical, on-page and local SEO, with AI search (GEO/AEO). Custom quotes. WhatsApp +91 99440 40345.",
+        "SEO for Chennai businesses from our Madurai HQ: technical, on-page and local SEO plus AI search (GEO/AEO). Free review and custom quote on WhatsApp.",
       canonical: `${BASE_URL}/services/seo/chennai`,
       ogTitle: "SEO Company in Chennai | SEO Services | Static Savvy Media",
       ogDescription:
-        "SEO company serving Chennai businesses from our Madurai headquarters: technical, on-page and local SEO, with AI search (GEO/AEO). Custom quotes. WhatsApp +91 99440 40345.",
+        "SEO for Chennai businesses from our Madurai HQ: technical, on-page and local SEO plus AI search (GEO/AEO). Free review and custom quote on WhatsApp.",
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,
       robots: "index,follow",
     },

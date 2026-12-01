@@ -153,13 +153,13 @@ export async function ssrBodies(root, distAssets) {
     try {
       const { BLOG_POST_FIELDS, blogPostSchema, bodyWordCount } = await vite.ssrLoadModule('/src/utils/blogPostSchema.js')
       const { urlFor } = await vite.ssrLoadModule('/src/utils/sanityClient.js')
-      const { applySanityOverride } = await vite.ssrLoadModule('/src/data/blogOverrides.js')
+      const { applySanityOverride, MERGED_SANITY_SLUGS } = await vite.ssrLoadModule('/src/data/blogOverrides.js')
       const q = `*[_type == "post" && defined(slug.current) && !(_id in path("drafts.**"))]{ ${BLOG_POST_FIELDS} }`
       const res = await fetch(`https://${SANITY_PROJECT}.apicdn.sanity.io/v2024-01-01/data/query/${SANITY_DATASET}?query=${encodeURIComponent(q)}`, { signal: AbortSignal.timeout(20000) })
       if (!res.ok) throw new Error(`Sanity HTTP ${res.status}`)
       for (const raw of (await res.json()).result || []) {
         const slug = String(raw.slug || '').trim().replace(/^\/+|\/+$/g, '')
-        if (!slug || !raw.title) continue
+        if (!slug || !raw.title || MERGED_SANITY_SLUGS.includes(slug)) continue
         const route = `/blog/${slug}/`
         try {
           globalThis.__SSM_POST__ = raw

@@ -52,6 +52,16 @@ export const services = [
       'High-ROI paid search campaigns managed by certified specialists. Every rupee and ringgit tracked back to real business outcomes.',
   },
   {
+    slug: 'meta-ads',
+    name: 'Meta Ads (Facebook & Instagram)',
+    path: '/services/meta-ads/',
+    icon: 'social-media',
+    monogram: 'META',
+    category: 'Search & Visibility',
+    summary:
+      'Facebook and Instagram campaigns built on proper tracking, scroll-stopping creative and click-to-WhatsApp ads, reported as cost per real enquiry.',
+  },
+  {
     slug: 'social-media-marketing',
     name: 'Social Media Marketing',
     path: '/services/social-media-marketing/',
@@ -60,6 +70,16 @@ export const services = [
     category: 'Brand & Growth',
     summary:
       'Instagram, Facebook, and LinkedIn content and ad management that builds brand equity and drives qualified leads.',
+  },
+  {
+    slug: 'whatsapp-marketing',
+    name: 'WhatsApp Marketing & Automation',
+    path: '/services/whatsapp-marketing/',
+    icon: 'ai-automation',
+    monogram: 'WA',
+    category: 'Brand & Growth',
+    summary:
+      'WhatsApp Business setup, catalogues, opt-in broadcasts and API automation so every chat gets a fast reply and a follow-up.',
   },
   {
     slug: 'website-design-development',

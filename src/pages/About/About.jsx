@@ -19,7 +19,7 @@ import aboutHeroSm from '../../assets/images/About/About-640.webp'
    CONTENT, Approved Static Savvy Media About Page Content
    ============================================================ */
 
-const PAGE_TITLE = 'About Static Savvy Media | Madurai Digital Marketing Since 2021'
+const PAGE_TITLE = 'About Static Savvy Media: Madurai Agency Since 2021'
 
 const PAGE_DESCRIPTION =
   'Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai and Thoothukudi.'

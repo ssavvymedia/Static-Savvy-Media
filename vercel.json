@@ -226,7 +226,7 @@
     },
     {
       "source": "/post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business{/}?",
-      "destination": "/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/",
+      "destination": "/blog/top-digital-marketing-companies-in-madurai/",
       "statusCode": 301
     },
     {
@@ -1605,6 +1605,56 @@
       "statusCode": 301
     },
     {
+      "source": "/locations/shah-alam{/}?",
+      "destination": "/locations/selangor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/petaling-jaya{/}?",
+      "destination": "/locations/selangor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations/rawang{/}?",
+      "destination": "/locations/selangor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/seo-services-selangor-shah-alam-petaling-jaya{/}?",
+      "destination": "/locations/selangor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/rawang-local-seo-google-business-profile{/}?",
+      "destination": "/locations/selangor/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/what-is-geo-generative-engine-optimization-in-digital-marketing{/}?",
+      "destination": "/blog/what-is-generative-engine-optimization/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai{/}?",
+      "destination": "/blog/top-digital-marketing-companies-in-madurai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/digital-marketing-agency-chennai-businesses{/}?",
+      "destination": "/locations/chennai/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/digital-marketing-trichy-businesses{/}?",
+      "destination": "/locations/trichy/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/digital-marketing-tirunelveli-businesses{/}?",
+      "destination": "/locations/tirunelveli/",
+      "statusCode": 301
+    },
+    {
       "source": "/p/india-9xajei",
       "destination": "/p/india-9xajei/",
       "statusCode": 308
@@ -1672,6 +1722,16 @@
     {
       "source": "/services/google-ads",
       "destination": "/services/google-ads/",
+      "statusCode": 308
+    },
+    {
+      "source": "/services/meta-ads",
+      "destination": "/services/meta-ads/",
+      "statusCode": 308
+    },
+    {
+      "source": "/services/whatsapp-marketing",
+      "destination": "/services/whatsapp-marketing/",
       "statusCode": 308
     },
     {
@@ -1845,11 +1905,6 @@
       "statusCode": 308
     },
     {
-      "source": "/locations/rawang",
-      "destination": "/locations/rawang/",
-      "statusCode": 308
-    },
-    {
       "source": "/locations/singapore",
       "destination": "/locations/singapore/",
       "statusCode": 308
@@ -1897,16 +1952,6 @@
     {
       "source": "/locations/erode",
       "destination": "/locations/erode/",
-      "statusCode": 308
-    },
-    {
-      "source": "/locations/shah-alam",
-      "destination": "/locations/shah-alam/",
-      "statusCode": 308
-    },
-    {
-      "source": "/locations/petaling-jaya",
-      "destination": "/locations/petaling-jaya/",
       "statusCode": 308
     },
     {
@@ -2120,16 +2165,6 @@
       "statusCode": 308
     },
     {
-      "source": "/blog/rawang-local-seo-google-business-profile",
-      "destination": "/blog/rawang-local-seo-google-business-profile/",
-      "statusCode": 308
-    },
-    {
-      "source": "/blog/seo-services-selangor-shah-alam-petaling-jaya",
-      "destination": "/blog/seo-services-selangor-shah-alam-petaling-jaya/",
-      "statusCode": 308
-    },
-    {
       "source": "/blog/google-business-profile-optimisation-malaysia",
       "destination": "/blog/google-business-profile-optimisation-malaysia/",
       "statusCode": 308
@@ -2140,23 +2175,8 @@
       "statusCode": 308
     },
     {
-      "source": "/blog/digital-marketing-agency-chennai-businesses",
-      "destination": "/blog/digital-marketing-agency-chennai-businesses/",
-      "statusCode": 308
-    },
-    {
       "source": "/blog/digital-marketing-coimbatore-manufacturers-b2b",
       "destination": "/blog/digital-marketing-coimbatore-manufacturers-b2b/",
-      "statusCode": 308
-    },
-    {
-      "source": "/blog/digital-marketing-trichy-businesses",
-      "destination": "/blog/digital-marketing-trichy-businesses/",
-      "statusCode": 308
-    },
-    {
-      "source": "/blog/digital-marketing-tirunelveli-businesses",
-      "destination": "/blog/digital-marketing-tirunelveli-businesses/",
       "statusCode": 308
     },
     {
@@ -2215,13 +2235,8 @@
       "statusCode": 308
     },
     {
-      "source": "/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai",
-      "destination": "/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/",
-      "statusCode": 308
-    },
-    {
-      "source": "/blog/what-is-geo-generative-engine-optimization-in-digital-marketing",
-      "destination": "/blog/what-is-geo-generative-engine-optimization-in-digital-marketing/",
+      "source": "/index.html",
+      "destination": "/",
       "statusCode": 308
     }
   ],
@@ -2280,6 +2295,14 @@
     },
     {
       "source": "/services/google-ads/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/services/meta-ads/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/services/whatsapp-marketing/",
       "destination": "/index.html"
     },
     {
@@ -2419,10 +2442,6 @@
       "destination": "/index.html"
     },
     {
-      "source": "/locations/rawang/",
-      "destination": "/index.html"
-    },
-    {
       "source": "/locations/singapore/",
       "destination": "/index.html"
     },
@@ -2460,14 +2479,6 @@
     },
     {
       "source": "/locations/erode/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/locations/shah-alam/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/locations/petaling-jaya/",
       "destination": "/index.html"
     },
     {
@@ -2639,14 +2650,6 @@
       "destination": "/index.html"
     },
     {
-      "source": "/blog/rawang-local-seo-google-business-profile/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/blog/seo-services-selangor-shah-alam-petaling-jaya/",
-      "destination": "/index.html"
-    },
-    {
       "source": "/blog/google-business-profile-optimisation-malaysia/",
       "destination": "/index.html"
     },
@@ -2655,19 +2658,7 @@
       "destination": "/index.html"
     },
     {
-      "source": "/blog/digital-marketing-agency-chennai-businesses/",
-      "destination": "/index.html"
-    },
-    {
       "source": "/blog/digital-marketing-coimbatore-manufacturers-b2b/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/blog/digital-marketing-trichy-businesses/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/blog/digital-marketing-tirunelveli-businesses/",
       "destination": "/index.html"
     },
     {
@@ -2712,14 +2703,6 @@
     },
     {
       "source": "/blog/digital-marketing-service-costs-in-madurai-2026-pricing-guide/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/blog/what-is-geo-generative-engine-optimization-in-digital-marketing/",
       "destination": "/index.html"
     }
   ]

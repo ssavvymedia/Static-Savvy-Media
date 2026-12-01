@@ -26,7 +26,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /blogs/complete-guide-to-digital-marketing-in-madurai,/blogs/complete-guide-to-digital-marketing-in-madurai,www.ssm,0,71,redirect,/locations/madurai/,medium,Madurai digital marketing guide/post -> Madurai location page
 /facebook-marketing-services-in-madurai,/facebook-marketing-services-in-madurai,www.ssm,0,62,redirect,/services/social-media-marketing/madurai/,high,old social / Meta ads / LinkedIn / YouTube marketing page -> Social Media Marketing service
 /googleadsagencyinmadurai,/googleadsagencyinmadurai,www.ssm,1,62,redirect,/services/advertising-agency/madurai/,high,old Google Ads / PPC page -> Google Ads / advertising agency Madurai page (city-specific ads intent)
-/post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business,/post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business,www.ssm,0,61,redirect,/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/,high,same topic: choosing a Madurai agency
+/post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business,/post/best-digital-marketing-agency-in-madurai-how-to-choose-the-right-one-for-your-business,www.ssm,0,61,redirect,/blog/top-digital-marketing-companies-in-madurai/,high,same topic: choosing a Madurai agency
 /ai-seo-services-madurai,/ai-seo-services-madurai,www (GSC only),0,59,redirect,/services/geo-aeo-ai-search/madurai/,high,old AI SEO / GEO / AEO page -> GEO & AEO Madurai
 /generativeengineoptimizationagencyinmadurai,/generativeengineoptimizationagencyinmadurai,www.ssm,1,53,redirect,/services/geo-aeo-ai-search/madurai/,high,old AI SEO / GEO / AEO page -> GEO & AEO Madurai
 /instagrammarketingagencyinmadurai,/instagrammarketingagencyinmadurai,www.ssm,0,53,redirect,/services/social-media-marketing/madurai/,high,old social / Meta ads / LinkedIn / YouTube marketing page -> Social Media Marketing service
@@ -479,3 +479,13 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /get-in-touch,/get-in-touch,ssm,0,0,redirect,/contact/,high,contact URL variant
 /reach-us,/reach-us,ssm,0,0,redirect,/contact/,high,contact URL variant
 /aboutus,/aboutus,ssm,0,0,redirect,/about/,high,about URL variant
+/locations/shah-alam,/locations/shah-alam,www.ssm,,,redirect,/locations/selangor/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/locations/petaling-jaya,/locations/petaling-jaya,www.ssm,,,redirect,/locations/selangor/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/locations/rawang,/locations/rawang,www.ssm,,,redirect,/locations/selangor/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/seo-services-selangor-shah-alam-petaling-jaya,/blog/seo-services-selangor-shah-alam-petaling-jaya,www.ssm,,,redirect,/locations/selangor/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/rawang-local-seo-google-business-profile,/blog/rawang-local-seo-google-business-profile,www.ssm,,,redirect,/locations/selangor/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/what-is-geo-generative-engine-optimization-in-digital-marketing,/blog/what-is-geo-generative-engine-optimization-in-digital-marketing,www.ssm,,,redirect,/blog/what-is-generative-engine-optimization/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai,/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai,www.ssm,,,redirect,/blog/top-digital-marketing-companies-in-madurai/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/digital-marketing-agency-chennai-businesses,/blog/digital-marketing-agency-chennai-businesses,www.ssm,,,redirect,/locations/chennai/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/digital-marketing-trichy-businesses,/blog/digital-marketing-trichy-businesses,www.ssm,,,redirect,/locations/trichy/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
+/blog/digital-marketing-tirunelveli-businesses,/blog/digital-marketing-tirunelveli-businesses,www.ssm,,,redirect,/locations/tirunelveli/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent

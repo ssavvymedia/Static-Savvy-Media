@@ -155,7 +155,7 @@ export default function Reviews() {
         eyebrow="CLIENT REVIEWS"
         title={
           <>
-            Client Reviews , {' '}
+            What Clients Say About{' '}
             <span className="text-gradient">Static Savvy Media</span>
           </>
         }
@@ -318,7 +318,7 @@ export default function Reviews() {
                           </div>
                         </>
                       ) : (
-                        <div className="reviews-location-card__unavailable">Review data unavailable</div>
+                        <div className="reviews-location-card__unavailable">Newer market: reviews being collected</div>
                       )}
                     </div>
                   </ScrollReveal>

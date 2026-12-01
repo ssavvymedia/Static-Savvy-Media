@@ -13,7 +13,9 @@ export const FOUNDER = {
     'https://www.facebook.com/deepankanz',
     'https://x.com/deepankanz',
   ],
-  knowsAbout: ['Search engine optimization', 'Local SEO', 'Google Business Profile', 'Generative Engine Optimization', 'Answer Engine Optimization', 'Google Ads', 'Digital marketing'],
+  knowsAbout: ['Search engine optimization', 'Local SEO', 'Google Business Profile', 'Generative Engine Optimization', 'Answer Engine Optimization', 'Google Ads', 'Meta Ads', 'WhatsApp marketing', 'Digital marketing'],
+  /* The site states a Tamil and English team at the Madurai HQ. */
+  knowsLanguage: ['English', 'Tamil'],
 }
 
 export const founderId = (host) => `${host}${FOUNDER.path}#person`
@@ -30,4 +32,5 @@ export const founderPerson = (host) => ({
   worksFor: { '@id': `${host}/#organization` },
   sameAs: FOUNDER.sameAs,
   knowsAbout: FOUNDER.knowsAbout,
+  knowsLanguage: FOUNDER.knowsLanguage,
 })

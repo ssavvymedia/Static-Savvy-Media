@@ -149,7 +149,6 @@ export const content = {
     { name: 'Digital marketing services in Madurai (our HQ)', path: '/locations/madurai/' },
     { name: 'SEO company in Madurai', path: '/services/seo/madurai/' },
     { name: 'How to choose an SEO agency in Madurai', path: '/blog/seo-agency-madurai-complete-guide/' },
-    { name: 'How to choose the right digital marketing agency in Madurai', path: '/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/' },
     { name: 'Digital marketing costs in Madurai (2026)', path: '/blog/digital-marketing-service-costs-in-madurai-2026-pricing-guide/' },
     { name: 'Local SEO & Google Maps in Madurai', path: '/services/local-seo/madurai/' },
     { name: 'Advertising Agency in Madurai', path: '/services/advertising-agency/madurai/' },

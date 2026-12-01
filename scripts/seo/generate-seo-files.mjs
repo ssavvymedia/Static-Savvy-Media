@@ -124,7 +124,10 @@ async function loadPosts() {
 
 const posts = await loadPosts()
 const cleanSlug = (s) => String(s || '').trim().replace(/^\/+|\/+$/g, '')
+/* Sanity posts merged into another page (src/data/blogOverrides.js): 301'd via legacy-redirects.csv, not served or listed. */
+const { MERGED_SANITY_SLUGS } = await import('../../src/data/blogOverrides.js')
 const blogPosts = posts
+  .filter((p) => !MERGED_SANITY_SLUGS.includes(cleanSlug(p.slug)))
   .map((p) => ({ path: `/blog/${cleanSlug(p.slug)}`, lastmod: (p._updatedAt || '').slice(0, 10), raw: p.slug }))
   .filter((p) => /^\/blog\/[a-z0-9-]+$/.test(p.path) && !pages.includes(p.path) && !(p.path in ALIASES))
 
@@ -158,11 +161,14 @@ for (const r of redirects) {
 // Unknown no-slash paths are NOT redirected; they 404 directly.
 for (const p of pages) if (p !== '/') redirects.push({ source: p, destination: slash(p), statusCode: 308 })
 for (const b of blogSlugPaths) redirects.push({ source: b, destination: slash(b), statusCode: 308 })
+/* The shell file itself is a duplicate of the homepage when requested directly. */
+redirects.push({ source: '/index.html', destination: '/', statusCode: 308 })
 
 /* Unlisted pages (/p/...): served, but noindex,nofollow via header and never in the sitemap. */
 const UNLISTED = (p) => p.startsWith('/p/')
 /* Placeholder case studies (no verified client data yet): served, noindex via header + meta, not in the sitemap. */
-const NOINDEX = (p) => /^\/case-studies\/client-\d+\/?$/.test(p)
+/* Ended campaigns (Diwali 2026, 3–9 Nov): served for shared links, noindex via meta, not in the sitemap. */
+const NOINDEX = (p) => /^\/case-studies\/client-\d+\/?$/.test(p) || /^\/diwali-2026\/?$/.test(p)
 
 const DIWALI_CSP = [
   "default-src 'self'",
@@ -225,6 +231,8 @@ if (CHECK) {
  * edits count as today). Only real content changes move it, so Google can trust it. */
 const appRoutes = read('src/routes/AppRoutes.jsx')
 const importFile = Object.fromEntries([...appRoutes.matchAll(/import\s+(\w+)\s+from\s+['"](\.\.\/[^'"]+)['"]/g)].map((m) => [m[1], join('src', m[2].replace(/^\.\.\//, ''))]))
+/* Route pages are code-split: `const X = lazyPage('src/pages/...jsx', ...)` (src/routes/lazyPage.js). */
+for (const m of appRoutes.matchAll(/const\s+(\w+)\s*=\s*lazyPage\(\s*['"](src\/[^'"]+)['"]/g)) importFile[m[1]] = m[2]
 const routeFile = Object.fromEntries([...appRoutes.matchAll(/path="([^"]+)"\s+element=\{<(\w+)/g)].map((m) => [m[1], importFile[m[2]]]))
 const git = (args) => { try { return execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim() } catch { return '' } }
 const today = new Date().toISOString().slice(0, 10)
@@ -233,8 +241,10 @@ const lastmodCache = {}
  * city pages use `updated` (src/data/cityPages.js), hard-coded posts use `modified || published`. */
 const { cityPages } = await import('../../src/data/cityPages.js')
 const { newBlogPosts } = await import('../../src/data/newBlogPosts.js')
+const { serviceLandings } = await import('../../src/data/serviceLandings.js')
 const dataLastmod = Object.fromEntries([
   ...cityPages.filter((c) => c.updated).map((c) => [`/locations/${c.slug}`, c.updated]),
+  ...serviceLandings.filter((sv) => sv.updated).map((sv) => [`/services/${sv.slug}`, sv.updated]),
   ...newBlogPosts.filter((b) => b.modified || b.published).map((b) => [`/blog/${b.slug}`, b.modified || b.published]),
 ])
 const routeLastmod = (p) => {

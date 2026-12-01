@@ -1,7 +1,7 @@
 // Content for /services/seo/chennai/. Work is run from the Madurai HQ. No Chennai office or coordinates.
 export const PATH = '/services/seo/chennai/'
 export const DESCRIPTION =
-  'SEO company serving Chennai businesses from our Madurai headquarters: technical, on-page and local SEO, with AI search (GEO/AEO). Custom quotes. WhatsApp +91 99440 40345.'
+  'SEO for Chennai businesses from our Madurai HQ: technical, on-page and local SEO plus AI search (GEO/AEO). Free review and custom quote on WhatsApp.'
 
 export const content = {
   path: PATH,
