@@ -75,6 +75,7 @@ export const BREADCRUMB_LABELS = {
   tiruppur: "Tiruppur",
   selangor: "Selangor",
   singapore: "Singapore",
+  philippines: "Philippines",
   dubai: "Dubai",
   dindigul: "Dindigul",
   theni: "Theni",

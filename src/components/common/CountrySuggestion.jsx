@@ -13,6 +13,7 @@ const SUGGESTIONS = {
   'Asia/Kuala_Lumpur': { country: 'Malaysia', path: '/locations/malaysia/', label: 'See our Malaysia page' },
   'Asia/Kuching': { country: 'Malaysia', path: '/locations/malaysia/', label: 'See our Malaysia page' },
   'Asia/Singapore': { country: 'Singapore', path: '/locations/singapore/', label: 'See our Singapore page' },
+  'Asia/Manila': { country: 'the Philippines', path: '/locations/philippines/', label: 'See our Philippines page' },
   'Asia/Dubai': { country: 'the UAE', path: '/locations/dubai/', label: 'See our Dubai page' },
 }
 const KEY = 'ssm-country-suggest-dismissed'

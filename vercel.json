@@ -1855,6 +1855,11 @@
       "statusCode": 308
     },
     {
+      "source": "/locations/philippines",
+      "destination": "/locations/philippines/",
+      "statusCode": 308
+    },
+    {
       "source": "/locations/dubai",
       "destination": "/locations/dubai/",
       "statusCode": 308
@@ -2419,6 +2424,10 @@
     },
     {
       "source": "/locations/singapore/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/locations/philippines/",
       "destination": "/index.html"
     },
     {

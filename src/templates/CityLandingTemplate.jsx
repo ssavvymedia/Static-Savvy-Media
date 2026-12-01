@@ -42,7 +42,8 @@ export default function CityLandingTemplate({ city }) {
   const reviewsHref = GBP_MAPS.madurai
 
   useEffect(() => {
-    const area = { '@type': city.areaType, name: city.name, ...(city.containedIn ? { containedInPlace: { '@type': city.containedIn === 'Tamil Nadu' ? 'State' : 'Country', name: city.containedIn } } : {}) }
+    const mainArea = { '@type': city.areaType, name: city.name, ...(city.containedIn ? { containedInPlace: { '@type': city.containedIn === 'Tamil Nadu' ? 'State' : 'Country', name: city.containedIn } } : {}) }
+    const area = city.areaServedExtra?.length ? [mainArea, ...city.areaServedExtra] : mainArea
     /* The serving business keeps its real office address. The city is only areaServed, so a
      * Theni or Dubai page never invents a local street address. */
     const officeKey = city.office && city.office !== 'org' ? city.office : 'madurai'
@@ -68,7 +69,7 @@ export default function CityLandingTemplate({ city }) {
       title: city.title,
       description: city.description,
       canonical: pageUrl,
-      ogImage: `${SITE_URL}${networkImg}`,
+      ogImage: `${SITE_URL}${city.ogImage || networkImg}`,
       schema: schemaGraph(service, office, org, founderPerson(SITE_URL), faq, crumbs),
     })
   }, [city, path, pageUrl])

@@ -56,7 +56,8 @@ const SITEMAP_SECTIONS = [
       { label: 'Shah Alam', path: '/locations/shah-alam' },
       { label: 'Petaling Jaya', path: '/locations/petaling-jaya' },
       { label: 'Singapore', path: '/locations/singapore' },
-      { label: 'Dubai', path: '/locations/dubai' },
+      { label: 'Philippines', path: '/locations/philippines' },
+      { label: 'Dubai & UAE', path: '/locations/dubai' },
     ],
   },
   {

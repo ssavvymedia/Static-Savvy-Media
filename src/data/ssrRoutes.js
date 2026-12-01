@@ -114,6 +114,6 @@ export const ssrRoutes = [
     office: c.office && c.office !== 'org' ? c.office : 'madurai',
     service: `Digital marketing in ${c.name}`,
     serviceType: 'Digital marketing',
-    area: { '@type': c.areaType, name: c.name, ...(c.containedIn ? { containedInPlace: { '@type': c.containedIn === 'Tamil Nadu' ? 'State' : 'Country', name: c.containedIn } } : {}) },
+    area: ((main) => (c.areaServedExtra?.length ? [main, ...c.areaServedExtra] : main))({ '@type': c.areaType, name: c.name, ...(c.containedIn ? { containedInPlace: { '@type': c.containedIn === 'Tamil Nadu' ? 'State' : 'Country', name: c.containedIn } } : {}) }),
   })),
 ]

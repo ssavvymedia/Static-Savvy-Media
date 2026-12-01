@@ -39,11 +39,12 @@ export const locationGroups = [
     ],
   },
   {
-    title: '🌏 Singapore & UAE',
+    title: '🌏 Singapore, Philippines & UAE',
     path: '/locations/',
     items: [
       { slug: 'singapore', name: 'Singapore', path: '/locations/singapore/' },
-      { slug: 'dubai', name: 'Dubai', path: '/locations/dubai/' },
+      { slug: 'philippines', name: 'Philippines', path: '/locations/philippines/' },
+      { slug: 'dubai', name: 'Dubai & UAE', path: '/locations/dubai/' },
     ],
   },
 ]

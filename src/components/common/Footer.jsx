@@ -175,7 +175,7 @@ export default function Footer() {
               </a>
             </div>
 
-            <p>Digital marketing, SEO and web design from our Madurai HQ for businesses across India, Malaysia, Singapore and Dubai.</p>
+            <p>Digital marketing, SEO and web design from our Madurai HQ for businesses across India, Malaysia, Singapore, the Philippines and the UAE.</p>
           </div>
 
           <FooterColumn title="Services" links={FOOTER_LINKS.services} />

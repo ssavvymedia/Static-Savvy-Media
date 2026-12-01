@@ -23,7 +23,7 @@ const PAGE_TITLE =
   'Locations: Madurai HQ, Thoothukudi, Malaysia | Static Savvy Media'
 
 const PAGE_DESCRIPTION =
-  'Static Savvy Media offices in Madurai and Thoothukudi, serving Tamil Nadu, Malaysia, Singapore and Dubai. Premium digital marketing, SEO, GEO/AEO, Google Ads, and AI automation.'
+  'Static Savvy Media offices in Madurai and Thoothukudi, serving Tamil Nadu, Malaysia, Singapore, the Philippines and Dubai. Premium digital marketing, SEO, GEO/AEO, Google Ads, and AI automation.'
 
 const HERO_SUBTITLE =
   'We are genuinely local. Tamil-speaking team. Offices in Madurai and Thoothukudi. We understand the markets we serve from the inside.'
@@ -177,16 +177,26 @@ const LOCATIONS = [
   },
   {
     number: '14',
-    name: 'Dubai',
+    name: 'Philippines',
     badge: 'Remote · India',
     description:
-      'Map-pack, SEO and AI-search work for Dubai SMEs, run remotely from India, 1.5 hours ahead of Dubai. Quotes in AED.',
+      'SEO, Google Business Profile, ads and AI-search work for businesses in Manila, Cebu and Davao, run remotely from India, 2.5 hours behind Philippine time.',
+    services: ['GBP & local SEO', 'Google & Meta ads', 'GEO/AEO'],
+    path: '/locations/philippines/',
+    icon: 'malaysia',
+  },
+  {
+    number: '15',
+    name: 'Dubai & UAE',
+    badge: 'Remote · India',
+    description:
+      'Map-pack, SEO and AI-search work for SMEs in Dubai, Abu Dhabi and Sharjah, run remotely from India, 1.5 hours ahead of the UAE. Quotes in AED.',
     services: ['GBP & local SEO', 'GEO/AEO', 'Google Ads'],
     path: '/locations/dubai/',
     icon: 'malaysia',
   },
   {
-    number: '15',
+    number: '16',
     name: 'Dindigul',
     badge: 'Near Madurai HQ',
     description:
@@ -196,7 +206,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '16',
+    number: '17',
     name: 'Sivakasi',
     badge: 'Remote · Madurai HQ',
     description:
@@ -206,7 +216,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '17',
+    number: '18',
     name: 'Shah Alam',
     badge: 'Klang Valley',
     description:
@@ -216,7 +226,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '18',
+    number: '19',
     name: 'Petaling Jaya',
     badge: 'Klang Valley',
     description:
@@ -226,7 +236,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '19',
+    number: '20',
     name: 'Theni',
     badge: 'Near Madurai HQ',
     description: 'Google Maps for Theni town, and pages for cardamom, Cumbum produce and hill-season stays. No Theni office.',
@@ -235,7 +245,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '20',
+    number: '21',
     name: 'Virudhunagar',
     badge: 'Near Madurai HQ',
     description: 'Maps and websites for Virudhunagar traders, mills and schools. Printing stays on the Sivakasi page.',
@@ -244,7 +254,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '21',
+    number: '22',
     name: 'Karaikudi',
     badge: 'Remote · Madurai HQ',
     description: 'Hotels, Chettinad restaurants, Athangudi tiles and colleges. Visits from Madurai by appointment.',
@@ -253,7 +263,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '22',
+    number: '23',
     name: 'Ramanathapuram',
     badge: 'Remote · Madurai HQ',
     description: 'Rameswaram pilgrim hotels and travel pages, plus Maps for Ramanathapuram town. No invented address.',
@@ -262,7 +272,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '23',
+    number: '24',
     name: 'Erode',
     badge: 'Remote · Madurai HQ',
     description: 'Turmeric, powerloom and oil pages, plus town Maps. Knitwear stays on the Tiruppur page.',
@@ -276,7 +286,7 @@ const FAQS = [
   {
     question: 'Which office should I contact?',
     answer:
-      'For businesses in India, contact our Madurai head office on WhatsApp at +91 99440 40345; the same team covers Thoothukudi and the rest of Tamil Nadu. Malaysia, Singapore and Dubai use the same WhatsApp number. You can also send the free Growth Audit form on any page and we route it to the right team.',
+      'For businesses in India, contact our Madurai head office on WhatsApp at +91 99440 40345; the same team covers Thoothukudi and the rest of Tamil Nadu. Malaysia, Singapore, the Philippines and the UAE use the same WhatsApp number. You can also send the free Growth Audit form on any page and we route it to the right team.',
   },
   {
     question: 'Where are Static Savvy Media offices located?',
@@ -286,7 +296,7 @@ const FAQS = [
   {
     question: 'Do you serve clients outside your office locations?',
     answer:
-      'Yes. Besides Madurai and Thoothukudi, we work with businesses across Tamil Nadu, including Chennai, Coimbatore, Trichy, Salem, Erode, Tiruppur, Dindigul, Theni, Karaikudi, Virudhunagar, Sivakasi, Ramanathapuram and Tirunelveli, plus Malaysia (Kuala Lumpur, Selangor, Rawang), Singapore and Dubai. Each city has its own page. We do not publish an office address in a city where we have no office. Most work is by video call and WhatsApp, with in-person meetings by appointment where we have an office.',
+      'Yes. Besides Madurai and Thoothukudi, we work with businesses across Tamil Nadu, including Chennai, Coimbatore, Trichy, Salem, Erode, Tiruppur, Dindigul, Theni, Karaikudi, Virudhunagar, Sivakasi, Ramanathapuram and Tirunelveli, plus Malaysia (Kuala Lumpur, Selangor, Rawang), Singapore, the Philippines and Dubai/UAE. Each city has its own page. We do not publish an office address in a city where we have no office. Most work is by video call and WhatsApp, with in-person meetings by appointment where we have an office.',
   },
 ]
 

@@ -162,6 +162,7 @@ export const organization = {
     city('Kuala Lumpur', 'Malaysia'),
     { '@type': 'State', name: 'Selangor', containedInPlace: { '@type': 'Country', name: 'Malaysia' } },
     city('Dubai', 'United Arab Emirates'),
+    { '@type': 'Country', name: 'Philippines' },
   ],
   sameAs: ORG_SAME_AS,
 }

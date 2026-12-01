@@ -35,6 +35,7 @@ export const AUDIT_CITIES = [
   { value: 'Other Selangor', market: 'MY' },
   { value: 'Other Malaysia', market: 'MY' },
   { value: 'Singapore', market: 'INTL' },
+  { value: 'Philippines', market: 'INTL' },
   { value: 'Dubai / UAE', market: 'INTL' },
   { value: 'Other country', market: 'INTL' },
 ]
