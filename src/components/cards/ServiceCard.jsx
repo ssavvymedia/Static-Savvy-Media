@@ -10,7 +10,7 @@ export default function ServiceCard({ service, number, className = '' }) {
         </span>
         {number != null && (
           <span className="service-card__number" aria-hidden="true">
-            0{number}
+            {String(number).padStart(2, '0')}
           </span>
         )}
       </div>

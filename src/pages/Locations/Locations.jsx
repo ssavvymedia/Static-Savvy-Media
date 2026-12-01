@@ -20,7 +20,7 @@ import '../../styles/pages/locations-hub.css'
 import locationHeroImg from '../../assets/images/locations/Locationmain.webp'
 
 const PAGE_TITLE =
-  'Locations: Madurai HQ, Thoothukudi, Malaysia | Static Savvy Media'
+  'Locations We Serve: India, Malaysia, Singapore & UAE'
 
 const PAGE_DESCRIPTION =
   'Static Savvy Media offices in Madurai and Thoothukudi, serving Tamil Nadu, Malaysia, Singapore, the Philippines and Dubai. Premium digital marketing, SEO, GEO/AEO, Google Ads, and AI automation.'
@@ -77,16 +77,6 @@ const LOCATIONS = [
   },
   {
     number: '04',
-    name: 'Rawang',
-    badge: 'Selangor',
-    description:
-      'Google Maps, local SEO, Google Ads and websites for Rawang, Bandar Country Homes, Bukit Sentosa, Kuang and Serendah businesses.',
-    services: ['Google Maps & Local SEO', 'SEO & AI search', 'Google Ads & Social Media'],
-    path: '/locations/rawang/',
-    icon: 'malaysia',
-  },
-  {
-    number: '05',
     name: 'Kuala Lumpur',
     badge: 'Klang Valley',
     description:
@@ -96,7 +86,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '06',
+    number: '05',
     name: 'Chennai',
     badge: 'Remote · Madurai HQ',
     description:
@@ -106,7 +96,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '07',
+    number: '06',
     name: 'Coimbatore',
     badge: 'Remote · Madurai HQ',
     description:
@@ -116,7 +106,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '08',
+    number: '07',
     name: 'Trichy',
     badge: 'Near Madurai HQ',
     description:
@@ -126,7 +116,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '09',
+    number: '08',
     name: 'Salem',
     badge: 'Remote · Madurai HQ',
     description:
@@ -136,7 +126,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '10',
+    number: '09',
     name: 'Tirunelveli',
     badge: 'Near Thoothukudi office',
     description:
@@ -146,7 +136,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '11',
+    number: '10',
     name: 'Tiruppur',
     badge: 'Remote · Madurai HQ',
     description:
@@ -156,7 +146,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '12',
+    number: '11',
     name: 'Selangor',
     badge: 'Klang Valley',
     description:
@@ -166,7 +156,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '13',
+    number: '12',
     name: 'Singapore',
     badge: 'Remote · India',
     description:
@@ -176,7 +166,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '14',
+    number: '13',
     name: 'Philippines',
     badge: 'Remote · India',
     description:
@@ -186,7 +176,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '15',
+    number: '14',
     name: 'Dubai & UAE',
     badge: 'Remote · India',
     description:
@@ -196,7 +186,7 @@ const LOCATIONS = [
     icon: 'malaysia',
   },
   {
-    number: '16',
+    number: '15',
     name: 'Dindigul',
     badge: 'Near Madurai HQ',
     description:
@@ -206,7 +196,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '17',
+    number: '16',
     name: 'Sivakasi',
     badge: 'Remote · Madurai HQ',
     description:
@@ -216,27 +206,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '18',
-    name: 'Shah Alam',
-    badge: 'Klang Valley',
-    description:
-      'B2B pages for Shah Alam manufacturers and Maps work for neighbourhood clinics, workshops and F&B. Quotes in MYR.',
-    services: ['SEO & GBP', 'B2B lead pages', 'Bahasa Malaysia content'],
-    path: '/locations/shah-alam/',
-    icon: 'malaysia',
-  },
-  {
-    number: '19',
-    name: 'Petaling Jaya',
-    badge: 'Klang Valley',
-    description:
-      'Neighbourhood map-pack, Google Ads and social media for PJ cafes, clinics, offices and home services. Quotes in MYR.',
-    services: ['GBP & local SEO', 'Google Ads', 'Social media'],
-    path: '/locations/petaling-jaya/',
-    icon: 'malaysia',
-  },
-  {
-    number: '20',
+    number: '17',
     name: 'Theni',
     badge: 'Near Madurai HQ',
     description: 'Google Maps for Theni town, and pages for cardamom, Cumbum produce and hill-season stays. No Theni office.',
@@ -245,7 +215,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '21',
+    number: '18',
     name: 'Virudhunagar',
     badge: 'Near Madurai HQ',
     description: 'Maps and websites for Virudhunagar traders, mills and schools. Printing stays on the Sivakasi page.',
@@ -254,7 +224,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '22',
+    number: '19',
     name: 'Karaikudi',
     badge: 'Remote · Madurai HQ',
     description: 'Hotels, Chettinad restaurants, Athangudi tiles and colleges. Visits from Madurai by appointment.',
@@ -263,7 +233,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '23',
+    number: '20',
     name: 'Ramanathapuram',
     badge: 'Remote · Madurai HQ',
     description: 'Rameswaram pilgrim hotels and travel pages, plus Maps for Ramanathapuram town. No invented address.',
@@ -272,7 +242,7 @@ const LOCATIONS = [
     icon: 'pin',
   },
   {
-    number: '24',
+    number: '21',
     name: 'Erode',
     badge: 'Remote · Madurai HQ',
     description: 'Turmeric, powerloom and oil pages, plus town Maps. Knitwear stays on the Tiruppur page.',

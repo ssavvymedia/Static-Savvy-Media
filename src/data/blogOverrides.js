@@ -4,6 +4,16 @@
  * the change in the repo until the post is edited in Sanity. Plain data: also read by seoConfig.js
  * so the prerendered head matches.
  */
+/**
+ * Sanity posts merged into a stronger page on 1 Dec 2026 (they competed for the same query).
+ * vercel.json 301s them (scripts/seo/legacy-redirects.csv); the blog list, sitemap and prerender skip them.
+ * Unpublish them in Sanity Studio when convenient; this list keeps them hidden until then.
+ */
+export const MERGED_SANITY_SLUGS = [
+  'what-is-geo-generative-engine-optimization-in-digital-marketing',
+  'how-to-choose-the-right-digital-marketing-agency-in-madurai',
+]
+
 export const sanityPostOverrides = {
   /* Meta description trimmed to <=158 chars (title/H1 unchanged from the CMS). */
   'social-media-marketing-salons-aesthetics-madurai': {
@@ -13,12 +23,12 @@ export const sanityPostOverrides = {
   },
   'digital-marketing-service-costs-in-madurai-2026-pricing-guide': {
     title: 'Digital Marketing Service Costs in Madurai (2026 Pricing Guide)',
-    seoTitle: 'Digital Marketing Service Costs in Madurai: 2026 Pricing Guide',
+    seoTitle: 'Digital Marketing Costs in Madurai: 2026 Pricing Guide',
     seoDescription: 'Digital marketing service costs in Madurai for 2026: SEO, Google Maps, social media and web design cost tiers to help you plan your marketing budget.',
   },
   'seo-audit-services-madurai': {
-    title: 'SEO Audit in Madurai: What a Website & Local SEO Audit Checks',
-    seoTitle: 'SEO Audit in Madurai: What a Website & Local SEO Audit Checks',
+    title: 'SEO Audit in Madurai: What a Website & Local Audit Checks',
+    seoTitle: 'SEO Audit in Madurai: What a Website & Local Audit Checks',
     seoDescription:
       'What a proper SEO audit for a Madurai business covers: technical, content, local SEO and Google Business Profile, competitors and AI-search visibility.',
     callout: {
@@ -27,33 +37,16 @@ export const sanityPostOverrides = {
       label: 'SEO company in Madurai',
     },
   },
-  'how-to-choose-the-right-digital-marketing-agency-in-madurai': {
-    title: 'How to Choose a Digital Marketing Agency in Madurai: 10 Questions to Ask',
-    seoTitle: 'How to Choose a Digital Marketing Agency in Madurai',
-    seoDescription:
-      'Questions to ask any Madurai digital marketing agency before you sign: services, reporting, ownership of accounts, pricing and proof.',
-    callout: {
-      text: 'Need search engine optimisation specifically? Compare what we include on our',
-      to: '/services/seo/madurai/',
-      label: 'SEO services in Madurai',
-    },
-  },
-  'what-is-geo-generative-engine-optimization-in-digital-marketing': {
-    title: 'What Is GEO in Digital Marketing? Generative Engine Optimization Explained',
-    seoTitle: 'What Is GEO in Digital Marketing? (2026 Guide)',
-    seoDescription:
-      'GEO (generative engine optimization) gets your brand cited in ChatGPT, Gemini, Perplexity and Google AI Overviews.',
-    callout: {
-      text: 'Want a team to do GEO and AEO for your business? See our',
-      to: '/services/geo-aeo-ai-search/',
-      label: 'GEO & AI search optimisation',
-    },
-  },
+  /* Credited to the founder (byline + Person schema) instead of the company: E-E-A-T needs a named expert author. */
+  'social-media-marketing-madurai-small-businesses': { author: 'Deepan Kanz' },
+  'google-business-profile-checklist-madurai': { author: 'Deepan Kanz' },
+  /* No publishedAt in Sanity: date of first publication (first _updatedAt). */
+  'how-to-rank-in-ai-search': { author: 'Deepan Kanz', publishedAt: '2026-09-23' },
 }
 
 export function applySanityOverride(post) {
   if (!post) return post
   const slug = String(post.slug || '').replace(/^\/+|\/+$/g, '')
   const o = sanityPostOverrides[slug]
-  return o ? { ...post, title: o.title || post.title, seoTitle: o.seoTitle || post.seoTitle, seoDescription: o.seoDescription || post.seoDescription, callout: o.callout || post.callout } : post
+  return o ? { ...post, title: o.title || post.title, seoTitle: o.seoTitle || post.seoTitle, seoDescription: o.seoDescription || post.seoDescription, callout: o.callout || post.callout, author: o.author || post.author, publishedAt: post.publishedAt || o.publishedAt } : post
 }

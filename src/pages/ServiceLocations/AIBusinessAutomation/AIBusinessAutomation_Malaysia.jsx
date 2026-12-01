@@ -27,7 +27,7 @@ import { AuditBlock } from '../../../components/v2/V2Blocks.jsx'
    ============================================================ */
 
 const PAGE_TITLE =
-  'AI Business Automation Malaysia for SMEs | Static Savvy Media'
+  'AI Business Automation Malaysia for SMEs | Static Savvy'
 
 const PAGE_DESCRIPTION =
   "AI business automation for Malaysian SMEs, WhatsApp workflows, lead automation, customer service, reporting and document processing."

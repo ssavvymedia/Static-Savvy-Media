@@ -1,4 +1,5 @@
 import { cityPages } from './cityPages.js'
+import { serviceLandings } from './serviceLandings.js'
 import { pricingServiceNodes, PRICING_COUNTRIES, UNLISTED_PRICING_PATHS } from './masterPricing.js'
 import { PORTFOLIO_PATH } from './portfolioLinks.js'
 
@@ -38,14 +39,9 @@ export const ssrRoutes = [
   { route: '/blog/how-to-choose-digital-marketing-agency-malaysia/', module: '/src/pages/Blog/StaticBlogPost.jsx', published: '2026-10-24', modified: '2026-10-29', office: 'malaysia', service: "How to Choose a Digital Marketing Agency in Malaysia: A Buyer\u2019s Checklist for SMEs", serviceType: 'Digital marketing', area: { '@type': 'Country', name: 'Malaysia' } },
   { route: '/blog/small-business-marketing-company-malaysia/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'malaysia', service: 'Digital marketing for small businesses in Malaysia', serviceType: 'Digital marketing', area: { '@type': 'Country', name: 'Malaysia' }, published: '2026-11-09' },
   { route: '/blog/seo-cost-malaysia-price-guide/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'malaysia', service: 'SEO services in Malaysia (Kuala Lumpur and Selangor)', serviceType: 'Search engine optimization', area: { '@type': 'Country', name: 'Malaysia' }, published: '2026-10-25' },
-  { route: '/blog/rawang-local-seo-google-business-profile/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'malaysia', service: "Local SEO in Rawang: How Rawang Businesses Get Found on Google Maps", serviceType: 'Digital marketing', area: { '@type': 'Country', name: 'Malaysia' } },
-  { route: '/blog/seo-services-selangor-shah-alam-petaling-jaya/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'malaysia', service: "SEO Services in Selangor: How Businesses in Shah Alam, Petaling Jaya, Klang and Rawang Win on Google", serviceType: 'Digital marketing', area: { '@type': 'Country', name: 'Malaysia' } },
   { route: '/blog/google-business-profile-optimisation-malaysia/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'malaysia', service: "Google Business Profile Optimisation in Malaysia: A Step-by-Step Guide for SMEs", serviceType: 'Digital marketing', area: { '@type': 'Country', name: 'Malaysia' } },
   { route: '/blog/social-media-marketing-malaysia-smes/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'malaysia', service: "Social Media Marketing in Malaysia: A Practical Plan for SMEs", serviceType: 'Digital marketing', area: { '@type': 'Country', name: 'Malaysia' } },
-  { route: '/blog/digital-marketing-agency-chennai-businesses/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'madurai', service: "Digital Marketing for Chennai Businesses: How to Stand Out in a Crowded Market", serviceType: 'Digital marketing', area: { '@type': 'State', name: 'Tamil Nadu' } },
   { route: '/blog/digital-marketing-coimbatore-manufacturers-b2b/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'madurai', service: "Digital Marketing for Coimbatore Manufacturers: Getting B2B and Export Enquiries Online", serviceType: 'Digital marketing', area: { '@type': 'State', name: 'Tamil Nadu' } },
-  { route: '/blog/digital-marketing-trichy-businesses/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'madurai', service: "Digital Marketing in Trichy: Local SEO and Lead Generation for Hospitals, Colleges and Retail", serviceType: 'Digital marketing', area: { '@type': 'State', name: 'Tamil Nadu' } },
-  { route: '/blog/digital-marketing-tirunelveli-businesses/', module: '/src/pages/Blog/StaticBlogPost.jsx', office: 'madurai', service: "Digital Marketing in Tirunelveli: How Local Brands Can Sell Beyond the District", serviceType: 'Digital marketing', area: { '@type': 'State', name: 'Tamil Nadu' } },
   { route: '/services/advertising-agency/madurai/', module: '/src/pages/ServiceLocations/Advertising/AdvertisingAgency_Madurai.jsx', office: 'madurai', service: 'Digital Advertising in Madurai', serviceType: 'Online advertising', area: { '@type': 'City', name: 'Madurai' } },
   { route: '/locations/tamil-nadu/', module: '/src/pages/Locations/TamilNadu.jsx', office: 'madurai', service: 'Digital Marketing in Tamil Nadu', serviceType: 'Digital marketing', area: { '@type': 'State', name: 'Tamil Nadu' } },
   { route: '/blog/top-digital-marketing-companies-in-madurai/', module: '/src/pages/Blog/TopCompaniesMadurai.jsx', kind: 'article', office: 'madurai', published: '2026-10-22', modified: '2026-11-10' },
@@ -74,6 +70,8 @@ export const ssrRoutes = [
   {'route': '/industries/', 'module': '/src/pages/Industries/Industries.jsx', 'kind': 'page', 'pageType': 'CollectionPage'},
   { route: '/industries/manufacturing-b2b/', module: '/src/pages/Industries/ManufacturingB2B.jsx', office: 'madurai', service: 'Digital marketing for manufacturing and B2B companies', serviceType: 'Digital marketing', area: [{ '@type': 'State', name: 'Tamil Nadu' }, { '@type': 'Country', name: 'India' }, { '@type': 'Country', name: 'Malaysia' }] },
   { route: '/growth-audit/', module: '/src/pages/GrowthAudit/GrowthAudit.jsx', kind: 'page', pageType: 'WebPage', office: 'madurai' },
+  /* Lead magnet: was client-rendered only (no H1/body in raw HTML, CLS 0.28 on mobile). */
+  { route: '/free-visibility-checklist/', module: '/src/pages/LeadMagnet/VisibilityChecklist.jsx', kind: 'page', pageType: 'WebPage', office: 'madurai' },
   { route: '/solutions/', module: '/src/pages/Solutions/Solutions.jsx', kind: 'page', pageType: 'CollectionPage' },
   {'route': '/industries/retail-ecommerce/', 'module': '/src/pages/Industries/RetailEcommerce.jsx', 'kind': 'page', 'pageType': 'WebPage'},
   {'route': '/industries/healthcare-clinics/', 'module': '/src/pages/Industries/HealthcareClinics.jsx', 'kind': 'page', 'pageType': 'WebPage'},
@@ -104,6 +102,8 @@ export const ssrRoutes = [
   { route: PORTFOLIO_PATH, module: '/src/pages/Portfolio/Portfolio.jsx', kind: 'page', pageType: 'WebPage', office: 'org', noCrumbs: true },
   /* Diwali 2026 campaign page: WebPage + Organization, no breadcrumb trail. */
   { route: '/diwali-2026/', module: '/src/pages/Diwali/Diwali2026.jsx', kind: 'page', pageType: 'WebPage', office: 'org', noCrumbs: true },
+  /* Data-driven service pages (src/data/serviceLandings.js): Meta ads, WhatsApp marketing. */
+  ...serviceLandings.map((sv) => ({ route: `/services/${sv.slug}/`, module: '/src/pages/Services/ServiceLanding.jsx', props: { slug: sv.slug }, office: 'madurai', service: sv.name, serviceType: sv.serviceType, area: [{ '@type': 'Country', name: 'India' }, { '@type': 'Country', name: 'Malaysia' }, { '@type': 'Country', name: 'Singapore' }, { '@type': 'Country', name: 'United Arab Emirates' }] })),
   /* City landing pages (src/data/cityPages.js). The LocalBusiness node is always a real office
    * (Madurai HQ, also for Malaysian pages). areaServed is the city. No street address
    * is invented for Theni, Erode, Singapore or Dubai. */

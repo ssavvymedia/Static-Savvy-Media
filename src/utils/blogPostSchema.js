@@ -63,7 +63,7 @@ export function blogPostSchema(post, imageUrl) {
       description: post.seoDescription || post.description || '',
       ...(imageUrl ? { image: imageUrl } : {}),
       author,
-      datePublished: post.publishedAt,
+      datePublished: post.publishedAt || post._updatedAt,
       dateModified: post._updatedAt || post.publishedAt,
       wordCount: bodyWordCount(post.body),
       mainEntityOfPage: url,

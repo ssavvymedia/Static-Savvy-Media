@@ -9,7 +9,6 @@ export const RELATED_LINKS = {
   ],
   '/services/geo-aeo-ai-search/': [
     { to: '/blog/how-to-rank-in-ai-search/', label: 'Guide: how to rank in AI search' },
-    { to: '/blog/what-is-geo-generative-engine-optimization-in-digital-marketing/', label: 'What is GEO in digital marketing?' },
   ],
   '/services/geo-aeo-ai-search/madurai/': [
     { to: '/blog/how-to-rank-in-ai-search/', label: 'Guide: how to rank in AI search' },
@@ -23,13 +22,11 @@ export const RELATED_LINKS = {
     { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai' },
     { to: '/blog/seo-agency-in-madurai-first-90-days/', label: 'What to expect from an SEO agency in 90 days' },
     { to: '/blog/seo-audit-services-madurai/', label: 'What an SEO audit in Madurai checks' },
-    { to: '/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/', label: 'How to choose a digital marketing agency in Madurai' },
   ],
   '/locations/madurai/': [
     { to: '/services/seo/madurai/', label: 'SEO company and SEO services in Madurai' },
     { to: '/services/website-design-development/madurai/', label: 'Website design company in Madurai' },
     { to: '/blog/whatsapp-marketing-madurai-businesses/', label: 'WhatsApp marketing for Madurai businesses' },
-    { to: '/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/', label: 'How to choose a digital marketing agency in Madurai' },
     { to: '/blog/seo-audit-services-madurai/', label: 'What an SEO audit in Madurai checks' },
     { to: '/blog/local-marketing/', label: 'Local marketing guides' },
   ],
@@ -72,10 +69,6 @@ export const RELATED_LINKS = {
   '/blog/top-digital-marketing-companies-in-madurai/': [
     { to: '/locations/madurai/', label: 'Static Savvy Media, digital marketing agency in Madurai' },
     { to: '/services/seo/madurai/', label: 'SEO company in Madurai' },
-  ],
-  '/blog/how-to-choose-the-right-digital-marketing-agency-in-madurai/': [
-    { to: '/locations/madurai/', label: 'Visit our Madurai digital marketing agency page' },
-    { to: '/services/seo/madurai/', label: 'SEO services in Madurai' },
   ],
   '/blog/seo-agency-in-madurai-first-90-days/': [
     { to: '/services/seo/madurai/', label: 'SEO agency in Madurai' },

@@ -12,6 +12,7 @@ import { breadcrumbListSchema } from '../../utils/schema.js'
 import { buildWhatsAppLink, cleanSlug } from '../../utils/helpers.js'
 import { WHATSAPP_NUMBER, WHATSAPP_MESSAGE, SITE_URL } from '../../utils/constants.js'
 import { sanityClient, urlFor } from '../../utils/sanityClient.js'
+import { MERGED_SANITY_SLUGS } from '../../data/blogOverrides.js'
 import { staticBlogCards } from '../../data/blogImages.js'
 import blogHeroImg from '../../assets/images/Blog/Blog.webp'
 
@@ -90,7 +91,7 @@ export default function Blog() {
       .fetch(`*[_type == "post"] | order(publishedAt desc){
         title, "slug": slug.current, category, description, author, featured, mainImage, publishedAt
       }`)
-      .then((data) => setPosts([...staticBlogCards, ...(data || [])].sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')))))
+      .then((data) => setPosts([...staticBlogCards, ...(data || []).filter((p) => !MERGED_SANITY_SLUGS.includes(cleanSlug(p.slug)))].sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')))))
       .catch((err) => { console.error('Sanity fetch failed:', err); setPosts(staticBlogCards) })
   }, [])
 

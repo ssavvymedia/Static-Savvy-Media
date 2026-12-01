@@ -80,8 +80,6 @@ export const HOME_MARKETS = [
     cities: [
       { name: 'Kuala Lumpur', path: '/locations/kuala-lumpur/' },
       { name: 'Selangor', path: '/locations/selangor/' },
-      { name: 'Shah Alam', path: '/locations/shah-alam/' },
-      { name: 'Petaling Jaya', path: '/locations/petaling-jaya/' },
     ],
   },
   {
@@ -133,7 +131,8 @@ export const organization = {
   '@id': ORG_ID,
   name: 'Static Savvy Media',
   url: `${HOST}/`,
-  logo: `${HOST}/og/heroimage.jpg`,
+  logo: { "@type": "ImageObject", url: `${HOST}/favicon.png`, width: 512, height: 512 },
+  image: `${HOST}/og/heroimage.jpg`,
   telephone: PHONE,
   email: 'info@staticsavvymedia.com',
   foundingDate: '2021-10-01',

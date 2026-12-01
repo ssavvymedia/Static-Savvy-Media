@@ -7,8 +7,8 @@ import { SITE_URL } from '../../utils/constants.js'
 import '../../styles/pages/growth-audit.css'
 import '../../styles/pages/visibility-checklist.css'
 
-const PAGE_TITLE = 'Free Local Visibility Checklist | Google + Maps + AI | Static Savvy Media'
-const PAGE_DESCRIPTION = 'Get the free 2026 Local Business Visibility Checklist: practical steps for Google Search, Google Maps and AI answers (GEO/AEO). Instant value for Madurai, Tamil Nadu & Malaysia businesses.'
+const PAGE_TITLE = 'Free Local Visibility Checklist: Google, Maps & AI (2026)'
+const PAGE_DESCRIPTION = 'Free 2026 checklist to get found on Google Search, Google Maps and AI answers (ChatGPT, Gemini, Perplexity). 22 practical checks for local businesses.'
 
 const CHECKLIST = [
   { section: 'Google Business Profile', items: [

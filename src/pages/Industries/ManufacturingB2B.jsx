@@ -23,7 +23,6 @@ const WHO = [
   { title: 'Exporters', text: 'Businesses that need international buyers to find them on Google in English, trust the website, and send a proper enquiry with quantities and destination.' },
   { title: 'Industrial suppliers & distributors', text: 'Machinery dealers, spares, chemicals, electrical and safety-equipment suppliers whose buyers search by product name, part number, brand or application.' },
   { title: 'Port, marine & logistics', text: 'Shipping, clearing and forwarding, marine services and industrial firms around Thoothukudi and other port towns.', link: '/industries/port-marine-industrial-thoothukudi/', linkLabel: 'Port, marine & industrial' },
-  { title: 'Malaysian manufacturers', text: 'Factories and B2B suppliers in Shah Alam, Klang, Rawang and the wider Klang Valley, marketed in English and Bahasa Malaysia from our Madurai HQ.', link: '/locations/shah-alam/', linkLabel: 'Shah Alam page' },
 ]
 
 const CHALLENGES = [
@@ -102,7 +101,7 @@ export default function ManufacturingB2B() {
             <li><Link to="/blog/digital-marketing-coimbatore-manufacturers-b2b/">Guide: digital marketing for Coimbatore manufacturers →</Link></li>
             <li><Link to="/industries/textiles-madurai/">Digital marketing for textile businesses in Madurai →</Link></li>
             <li><Link to="/industries/port-marine-industrial-thoothukudi/">Port, marine & industrial marketing in Thoothukudi →</Link></li>
-            <li><Link to="/blog/seo-services-selangor-shah-alam-petaling-jaya/">SEO for Selangor, Shah Alam & Petaling Jaya →</Link></li>
+            <li><Link to="/locations/selangor/">Digital marketing in Selangor: Shah Alam, PJ, Klang &amp; Rawang →</Link></li>
             <li><Link to="/solutions/">All growth solutions →</Link></li>
             <li><Link to="/industries/">All industries →</Link></li>
           </ul>

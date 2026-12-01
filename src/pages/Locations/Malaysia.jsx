@@ -45,11 +45,8 @@ const MY_ANSWER =
 const MY_FACTS = ['HQ: Madurai, India (since 2021)', 'One line: WhatsApp', 'English & Bahasa Malaysia', 'Quotes in MYR']
 
 const MY_CITIES = [
-  { title: 'Rawang', text: 'Google Maps, local SEO and websites for Rawang, Bandar Country Homes, Bukit Sentosa, Kundang, Kuang and Serendah businesses.', link: '/locations/rawang/', linkLabel: 'Rawang page' },
   { title: 'Kuala Lumpur', text: 'SEO, Google Maps and Google Ads for KL SMEs, planned by area: KLCC, Bangsar, Mont Kiara, Cheras, Kepong and more. Work runs on WhatsApp and video calls.', link: '/locations/kuala-lumpur/', linkLabel: 'Kuala Lumpur page' },
   { title: 'Selangor', text: 'Township-level SEO, Google Business Profiles and ad targeting across Petaling Jaya, Shah Alam, Subang Jaya, Klang and Puchong.', link: '/locations/selangor/', linkLabel: 'Selangor page' },
-  { title: 'Shah Alam', text: 'B2B pages for manufacturers in the industrial zones, plus Bahasa Malaysia-first local SEO for clinics, tuition centres and F&B in the residential sections.', link: '/locations/shah-alam/', linkLabel: 'Shah Alam page' },
-  { title: 'Petaling Jaya', text: 'Dense retail, F&B, clinics and professional services in PJ compete on reviews and map rankings. We plan a profile and page per outlet.', link: '/locations/petaling-jaya/', linkLabel: 'Petaling Jaya page' },
   { title: 'Nationwide (Penang, Johor Bahru, Ipoh and beyond)', text: 'Website SEO, AI search and Google Ads work anywhere in Malaysia. We work by video call and WhatsApp, with the same team and reporting.', link: '/services/seo/malaysia/', linkLabel: 'SEO company in Malaysia' },
 ]
 
@@ -217,11 +214,8 @@ const RELATED_SERVICES = [
 ]
 
 const OTHER_LOCATIONS = [
-  { name: 'Rawang', path: '/locations/rawang/' },
   { name: 'Kuala Lumpur', path: '/locations/kuala-lumpur/' },
   { name: 'Selangor', path: '/locations/selangor/' },
-  { name: 'Shah Alam', path: '/locations/shah-alam/' },
-  { name: 'Petaling Jaya', path: '/locations/petaling-jaya/' },
   { name: 'Madurai HQ (India)', path: '/locations/madurai/' },
   { name: 'Thoothukudi', path: '/locations/thoothukudi/' },
   { name: 'All Locations', path: '/locations/' },

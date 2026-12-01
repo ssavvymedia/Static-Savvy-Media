@@ -26,7 +26,7 @@ import { AuditBlock } from '../../../components/v2/V2Blocks.jsx'
    ============================================================ */
 
 const PAGE_TITLE =
-  'GEO & AEO Services in Madurai: AI Search | Static Savvy Media'
+  'GEO & AEO Services in Madurai: AI Search Optimisation'
 
 const PAGE_DESCRIPTION =
   "Get your Madurai business discovered and cited across ChatGPT, Google AI Overviews, Perplexity and other AI search engines."

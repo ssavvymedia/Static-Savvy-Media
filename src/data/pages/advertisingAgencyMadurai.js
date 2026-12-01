@@ -7,7 +7,7 @@ export const DESCRIPTION =
 export const content = {
   path: PATH,
   ogImage: '/og/locations-01madurai.jpg',
-  title: 'Google Ads & Advertising Agency in Madurai | Static Savvy Media',
+  title: 'Google Ads & Advertising Agency in Madurai | Static Savvy',
   description: DESCRIPTION,
   eyebrow: 'ADVERTISING · MADURAI',
   h1: 'Google Ads Agency in Madurai for Search, Meta and YouTube Campaigns',

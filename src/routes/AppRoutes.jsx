@@ -43,6 +43,7 @@ const Madurai = lazyPage('src/pages/Locations/Madurai.jsx', () => import('../pag
 const Thoothukudi = lazyPage('src/pages/Locations/Thoothukudi.jsx', () => import('../pages/Locations/Thoothukudi.jsx'))
 const Malaysia = lazyPage('src/pages/Locations/Malaysia.jsx', () => import('../pages/Locations/Malaysia.jsx'))
 const CityLanding = lazyPage('src/pages/Locations/CityLanding.jsx', () => import('../pages/Locations/CityLanding.jsx'))
+const ServiceLanding = lazyPage('src/pages/Services/ServiceLanding.jsx', () => import('../pages/Services/ServiceLanding.jsx'))
 
 const Industries = lazyPage('src/pages/Industries/Industries.jsx', () => import('../pages/Industries/Industries.jsx'))
 const ManufacturingB2B = lazyPage('src/pages/Industries/ManufacturingB2B.jsx', () => import('../pages/Industries/ManufacturingB2B.jsx'))
@@ -120,6 +121,8 @@ export default function AppRoutes() {
         <Route path="/services/geo-aeo-ai-search" element={<GEOAEO />} />
         <Route path="/services/local-seo" element={<LocalSEO />} />
         <Route path="/services/google-ads" element={<GoogleAds />} />
+        <Route path="/services/meta-ads" element={<ServiceLanding slug="meta-ads" />} />
+        <Route path="/services/whatsapp-marketing" element={<ServiceLanding slug="whatsapp-marketing" />} />
         <Route
           path="/services/social-media-marketing"
           element={<SocialMediaMarketing />}
@@ -201,7 +204,6 @@ export default function AppRoutes() {
         <Route path="/locations/tirunelveli" element={<CityLanding slug="tirunelveli" />} />
         <Route path="/locations/tiruppur" element={<CityLanding slug="tiruppur" />} />
         <Route path="/locations/selangor" element={<CityLanding slug="selangor" />} />
-        <Route path="/locations/rawang" element={<CityLanding slug="rawang" />} />
         <Route path="/locations/singapore" element={<CityLanding slug="singapore" />} />
         <Route path="/locations/philippines" element={<CityLanding slug="philippines" />} />
         <Route path="/locations/dubai" element={<CityLanding slug="dubai" />} />
@@ -212,8 +214,6 @@ export default function AppRoutes() {
         <Route path="/locations/karaikudi" element={<CityLanding slug="karaikudi" />} />
         <Route path="/locations/ramanathapuram" element={<CityLanding slug="ramanathapuram" />} />
         <Route path="/locations/erode" element={<CityLanding slug="erode" />} />
-        <Route path="/locations/shah-alam" element={<CityLanding slug="shah-alam" />} />
-        <Route path="/locations/petaling-jaya" element={<CityLanding slug="petaling-jaya" />} />
         <Route path="/services/advertising-agency/madurai" element={<AdvertisingAgency_Madurai />} />
 
         <Route path="/industries" element={<Industries />} />
@@ -307,14 +307,9 @@ export default function AppRoutes() {
         <Route path="/blog/gbp-not-showing-on-google-maps-causes-fixes" element={<StaticBlogPost />} />
         <Route path="/blog/is-seo-worth-it-small-business-madurai" element={<StaticBlogPost />} />
         <Route path="/blog/seo-agency-in-madurai-first-90-days" element={<StaticBlogPost />} />
-        <Route path="/blog/rawang-local-seo-google-business-profile" element={<StaticBlogPost />} />
-        <Route path="/blog/seo-services-selangor-shah-alam-petaling-jaya" element={<StaticBlogPost />} />
         <Route path="/blog/google-business-profile-optimisation-malaysia" element={<StaticBlogPost />} />
         <Route path="/blog/social-media-marketing-malaysia-smes" element={<StaticBlogPost />} />
-        <Route path="/blog/digital-marketing-agency-chennai-businesses" element={<StaticBlogPost />} />
         <Route path="/blog/digital-marketing-coimbatore-manufacturers-b2b" element={<StaticBlogPost />} />
-        <Route path="/blog/digital-marketing-trichy-businesses" element={<StaticBlogPost />} />
-        <Route path="/blog/digital-marketing-tirunelveli-businesses" element={<StaticBlogPost />} />
         <Route path="/blog/best-web-hosting-india-malaysia-small-business" element={<StaticBlogPost />} />
         <Route path="/blog/agentic-ai-tools-small-business-marketing" element={<StaticBlogPost />} />
         <Route
