@@ -37,17 +37,17 @@ export const seoConfig = {
   ...Object.fromEntries(newBlogPosts.map((p) => [`/blog/${p.slug}`, { title: p.title, slug: `blog/${p.slug}`, seo: { title: p.title, description: p.description, canonical: `${BASE_URL}/blog/${p.slug}/`, ogTitle: p.title, ogDescription: p.description, ogImage: `${BASE_URL}/og/blog/${p.slug}.jpg`, robots: "index,follow" } }])),
   "/": {
     title:
-      "Static Savvy Media | Digital Marketing Agency, Madurai HQ",
+      "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
     slug: "",
     seo: {
       title:
-        "Static Savvy Media | Digital Marketing Agency, Madurai HQ",
+        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
       description:
         "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
       canonical: `${BASE_URL}/`,
       focusKeyword: "static savvy media",
       ogTitle:
-        "Static Savvy Media | Digital Marketing Agency, Madurai HQ",
+        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
       ogDescription:
         "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
       ogImage: `${BASE_URL}/og/heroimage.jpg`,
