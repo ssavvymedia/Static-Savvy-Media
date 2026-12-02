@@ -135,7 +135,7 @@ export default function HomeV2({ whatsappHref }) {
       <section className="hv2-section" data-section="industries">
         <div className="hv2-wrap">
           <div className="hv2-head">
-            <div><span className="hv2-eyebrow">Industries we serve</span><h2 className="hv2-h2">Industry-focused growth solutions.</h2></div>
+            <div><span className="hv2-eyebrow">Industries we serve</span><h2 className="hv2-h2">Industry-focused <span className="vh-em">growth solutions.</span></h2></div>
             <p className="hv2-lead">Tailored digital strategies for high-growth business sectors. <Link className="hv2-link" to="/industries/">Explore all industries <span className="hv2-arrow" aria-hidden="true">→</span></Link></p>
           </div>
           <div className="hv2-ind">
@@ -157,7 +157,7 @@ export default function HomeV2({ whatsappHref }) {
               <div className="hv2-band-head">
                 <div>
                   <span className="hv2-eyebrow">Our growth solutions</span>
-                  <h2 className="hv2-h2">Integrated digital growth solutions.</h2>
+                  <h2 className="hv2-h2">Integrated digital <span className="vh-em">growth solutions.</span></h2>
                   <p className="hv2-lead">A results-driven approach to improve visibility, generate qualified leads and grow your business.</p>
                 </div>
                 <Link className="hv2-link" to="/solutions/">Explore all solutions <span className="hv2-arrow" aria-hidden="true">→</span></Link>
@@ -183,7 +183,7 @@ export default function HomeV2({ whatsappHref }) {
       <section className="hv2-section" data-section="process">
         <div className="hv2-wrap">
           <div className="hv2-head" style={{ marginBottom: 0 }}>
-            <div><span className="hv2-eyebrow">Our process</span><h2 className="hv2-h2">A clear &amp; proven growth process.</h2></div>
+            <div><span className="hv2-eyebrow">Our process</span><h2 className="hv2-h2">A clear &amp; proven <span className="vh-em">growth process.</span></h2></div>
             <p className="hv2-lead">A transparent, strategic and measurable approach, from first audit to scale.</p>
           </div>
           <ol className="hv2-steps">
@@ -199,7 +199,7 @@ export default function HomeV2({ whatsappHref }) {
         <div className="hv2-wrap hv2-tx">
           <div>
             <span className="hv2-eyebrow">Transparency</span>
-            <h2 className="hv2-h2">You always know what we did, and what&apos;s next.</h2>
+            <h2 className="hv2-h2">You always know what we did, <span className="vh-em">and what&apos;s next.</span></h2>
             <p className="hv2-lead" style={{ marginTop: 14 }}>Honest reporting from your own accounts. No vanity dashboards, no guaranteed-ranking promises.</p>
             <ul className="hv2-tx-list">
               {TX.map((t) => <li key={t.b}><Ico d={t.d} /><b>{t.b}</b><span>{t.s}</span></li>)}
@@ -234,7 +234,7 @@ export default function HomeV2({ whatsappHref }) {
       <section className="hv2-section" data-section="where-we-work" id="where-we-work">
         <div className="hv2-wrap">
           <div className="hv2-head">
-            <div><span className="hv2-eyebrow">Where we work</span><h2 className="hv2-h2">Madurai HQ, with an office in Thoothukudi.</h2></div>
+            <div><span className="hv2-eyebrow">Where we work</span><h2 className="hv2-h2">Madurai HQ, with an office in <span className="vh-em">Thoothukudi.</span></h2></div>
             <p className="hv2-lead">Headquartered in Madurai since 2021. Pick your city for local services and contact details.</p>
           </div>
           <div className="hv2-where">
@@ -263,7 +263,7 @@ export default function HomeV2({ whatsappHref }) {
       {/* FAQ: same questions as the FAQPage schema */}
       <section className="hv2-section hv2-section--flush" data-section="faq">
         <div className="hv2-wrap">
-          <div style={{ textAlign: 'center' }}><span className="hv2-eyebrow">FAQ</span><h2 className="hv2-h2">Frequently asked questions.</h2></div>
+          <div style={{ textAlign: 'center' }}><span className="hv2-eyebrow">FAQ</span><h2 className="hv2-h2">Frequently asked <span className="vh-em">questions.</span></h2></div>
           <div className="hv2-faq-grid">
             {faqCols.map((col, ci) => (
               <div className="hv2-faq-col" key={ci}>
@@ -284,7 +284,7 @@ export default function HomeV2({ whatsappHref }) {
         <div className="hv2-wrap">
           <div className="hv2-final dark-zone">
             <svg className="hv2-wave" viewBox="0 0 1200 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="hv2wv" x1="0" x2="1"><stop offset="0" stopColor="#c084fc" /><stop offset="1" stopColor="#22d3ee" /></linearGradient></defs><path d="M0 220 C200 140 380 280 600 200 S1000 120 1200 160" stroke="url(#hv2wv)" strokeWidth="2" fill="none" opacity=".8" /><path d="M0 250 C220 180 420 300 640 230 S1020 160 1200 200" stroke="url(#hv2wv)" strokeWidth="1.5" fill="none" opacity=".5" /></svg>
-            <div><h2>Ready to accelerate your business growth?</h2><p>Let&apos;s discuss your goals and create a customised growth plan for your business.</p></div>
+            <div><h2>Ready to accelerate your <span className="vh-gold">business growth?</span></h2><p>Let&apos;s discuss your goals and create a customised growth plan for your business.</p></div>
             <div className="hv2-cta-row">
               <a className="hv2-btn hv2-btn--ghost" href={whatsappHref} target="_blank" rel="noopener noreferrer" data-track="consultation">Book a Consultation</a>
               <a className="hv2-btn hv2-btn--white" href="#audit" data-cta="final_growth_audit">Get Your Free Growth Audit <span className="hv2-arrow" aria-hidden="true">→</span></a>
