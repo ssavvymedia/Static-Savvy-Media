@@ -1,12 +1,11 @@
 import { Link } from 'react-router-dom'
 import { AuditBlock, ReviewsCarousel, FounderBlock, Ico, REVIEW_PROOF } from '../components/v2/V2Blocks.jsx'
 import ClientWork from '../components/v2/ClientWork.jsx'
-import { HOME_EYEBROW, HOME_H1, HOME_SUB, HOME_PROOF_STRIP, HOME_INTRO, HOME_MARKETS, HOME_MADURAI_LINKS } from '../data/pages/homeContent.js'
+import { HOME_EYEBROW, HOME_H1, HOME_SUB, HOME_INTRO, HOME_MARKETS, HOME_MADURAI_LINKS } from '../data/pages/homeContent.js'
 import { HOME_FAQS } from '../data/pages/homeFaqs.js'
 import { WHATSAPP_HREF } from '../utils/constants.js'
 import { GBP_REVIEW_SUMMARY } from '../data/googleReviews.js'
-import HeroLaptop from '../assets/images/home/hero-laptop.webp'
-import HeroLaptopSm from '../assets/images/home/hero-laptop-640.webp'
+import FounderImg from '../assets/images/About/DeepanFounder.webp'
 import IndHealthcare from '../assets/images/home/ind-healthcare.webp'
 import IndHealthcareSm from '../assets/images/home/ind-healthcare-400.webp'
 import IndRealEstate from '../assets/images/home/ind-realestate.webp'
@@ -51,6 +50,8 @@ const MORE_SERVICES = [
   { name: 'Product photography & design', to: '/services/product-photography-creative-design/' },
 ]
 
+const TICKER = ['Madurai', 'Kuala Lumpur', 'Singapore', 'Dubai', 'Manila', 'Chennai', 'Selangor', 'Abu Dhabi', 'Coimbatore', 'Thoothukudi']
+
 const STEPS = [
   { t: 'Audit & Discover', p: 'Understand your business, market and opportunities.', d: P.search },
   { t: 'Strategy & Plan', p: 'A customised growth roadmap with clear goals.', d: 'M12 3a9 9 0 100 18 9 9 0 000-18zM12 7a5 5 0 100 10 5 5 0 000-10zM12 11.5v1' },
@@ -71,59 +72,64 @@ export default function HomeV2({ whatsappHref }) {
   const faqCols = [HOME_FAQS.slice(0, half), HOME_FAQS.slice(half)]
   return (
     <div className="hv2 home-v2">
-      {/* Hero */}
-      <section className="hv2-hero" data-section="hero">
-        <div className="hv2-wrap">
-          <div>
-            <span className="hv2-eyebrow">{HOME_EYEBROW}</span>
-            <h1>
-              <span className="hv2-big">
-                {HOME_H1.lead} <span className="hv2-grad">{HOME_H1.grad}</span> {HOME_H1.tail}
-              </span>
-            </h1>
-            <p className="hv2-lead">{HOME_SUB}</p>
-            <div className="hv2-cta-row">
-              <a className="hv2-btn hv2-btn--primary" href="#audit" data-cta="hero_growth_audit">Get Your Free Growth Audit <span className="hv2-arrow" aria-hidden="true">→</span></a>
-              <a className="hv2-btn hv2-btn--ghost" href={whatsappHref} target="_blank" rel="noopener noreferrer" data-track="consultation">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d={P.cal} /></svg>
-                Book a Consultation
-              </a>
-            </div>
-            <p className="hv2-proofstrip">
-              <a href={GBP_REVIEW_SUMMARY.url} target="_blank" rel="noopener noreferrer" data-track="hero_reviews">
-                <span className="hv2-stars" aria-hidden="true">★★★★★</span> {HOME_PROOF_STRIP[0]}
-              </a>
-              {HOME_PROOF_STRIP.slice(1).map((c) => <span key={c}><span aria-hidden="true">•</span> {c}</span>)}
-            </p>
-            <p className="hv2-intro-sm">{HOME_INTRO}</p>
+      {/* Hero: Velvet Showcase (approved concept H, 2 Dec 2026). Centred H1, then a bento showcase of verified proof. */}
+      <section className="hv2-hero vh-hero" data-section="hero">
+        <div className="hv2-wrap vh-center">
+          <span className="hv2-eyebrow">{HOME_EYEBROW}</span>
+          <h1>
+            <span className="hv2-big">
+              {HOME_H1.lead} <span className="hv2-grad">{HOME_H1.grad}</span> {HOME_H1.tail}
+            </span>
+          </h1>
+          <p className="hv2-lead">{HOME_SUB}</p>
+          <div className="hv2-cta-row">
+            <a className="hv2-btn hv2-btn--primary" href="#audit" data-cta="hero_growth_audit">Get Your Free Growth Audit <span className="hv2-arrow" aria-hidden="true">→</span></a>
+            <a className="hv2-btn hv2-btn--ghost" href={whatsappHref} target="_blank" rel="noopener noreferrer" data-track="consultation">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true"><path d={P.cal} /></svg>
+              Book a Consultation
+            </a>
           </div>
-          <div className="hv2-visual">
-            <div className="hv2-frame">
-              <img src={HeroLaptop} srcSet={`${HeroLaptopSm} 640w, ${HeroLaptop} 1280w`} sizes="(max-width: 900px) 92vw, 600px" width={1280} height={720} fetchPriority="high" decoding="async" alt="Laptop showing a glowing growth dashboard on a dark desk (illustrative)" />
+
+          <div className="vh-show">
+            <a className="vh-tile vh-tile--gold vh-rating" href={GBP_REVIEW_SUMMARY.url} target="_blank" rel="noopener noreferrer" data-track="hero_reviews">
+              <span className="vh-k">Google rating</span>
+              <span className="vh-num">{GBP_REVIEW_SUMMARY.rating}<span aria-hidden="true">★</span></span>
+              <span className="vh-lbl">{GBP_REVIEW_SUMMARY.count} Google reviews · Madurai</span>
+            </a>
+            <figure className="vh-tile vh-arch">
+              <img src={FounderImg} width={740} height={941} fetchPriority="high" decoding="async" alt="Deepan Kanz, founder of Static Savvy Media" />
+              <figcaption>Deepan Kanz<small>Founder &amp; AI Search Specialist</small></figcaption>
+            </figure>
+            <Link className="vh-tile vh-tile--purple vh-ai" to="/services/geo-aeo-ai-search/">
+              <span className="vh-k">Built for AI answers</span>
+              <span className="vh-h">Get cited where buyers now ask.</span>
+              <span className="vh-pills"><span>ChatGPT</span><span>Gemini</span><span>Perplexity</span></span>
+            </Link>
+            <div className="vh-tile vh-since">
+              <span className="vh-k">Since</span>
+              <span className="vh-num vh-num--sm">2021</span>
+              <span className="vh-lbl">Madurai HQ · Thoothukudi office · 5 markets</span>
             </div>
-            <span className="hv2-tag">Illustrative</span>
-            <div className="hv2-chip hv2-chip--1"><Ico d={P.trend} /><span>Organic visibility<small>Tracked monthly</small></span></div>
-            <div className="hv2-chip hv2-chip--2"><Ico d={P.chat} /><span>Qualified enquiries<small>Calls · forms · WhatsApp</small></span></div>
+            <a className="vh-tile vh-review" href={GBP_REVIEW_SUMMARY.url} target="_blank" rel="noopener noreferrer" data-track="hero_review_quote">
+              <span className="vh-k">Real Google review</span>
+              <span className="vh-quote">“…now we are prioritizing on the <b>first page</b>. Thanks Deepan sir, he explained everything evidently.”</span>
+              <span className="vh-lbl"><span className="hv2-stars" aria-hidden="true">★★★★★</span> Anish Fathima</span>
+            </a>
           </div>
+          <p className="hv2-intro-sm vh-intro">{HOME_INTRO}</p>
         </div>
       </section>
 
-      {/* Trust strip: verified facts only */}
-      <section className="hv2-trust" aria-label="Verified facts">
-        <div className="hv2-wrap">
-          <ul>
-            <li>
-              <span className="hv2-glogo" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 48 48"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-8l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>
-              </span>
-              <a href={GBP_REVIEW_SUMMARY.url} target="_blank" rel="noopener noreferrer"><strong>{GBP_REVIEW_SUMMARY.rating} <span className="hv2-stars" aria-hidden="true">★★★★★</span></strong><small>{GBP_REVIEW_SUMMARY.count} Google reviews · Madurai</small></a>
-            </li>
-            <li><Ico d={P.cal} /><span><strong>Est. 2021</strong><small>Founded in Madurai</small></span></li>
-            <li><Ico d={P.pin} /><span><strong>2 Offices</strong><small>Madurai (HQ) · Thoothukudi</small></span></li>
-            <li><Ico d={P.globe} /><span><strong>Serving businesses in</strong><small>India · Malaysia · Singapore · UAE</small></span></li>
-          </ul>
+      {/* City ticker (decorative; the market links live in "Where we work" below) */}
+      <div className="vh-ticker" aria-hidden="true">
+        <div className="vh-ticker__track">
+          {[0, 1].map((n) => (
+            <span key={n} className="vh-ticker__set">
+              {TICKER.map((c) => <span key={c}>{c}</span>)}
+            </span>
+          ))}
         </div>
-      </section>
+      </div>
 
       {/* Industries */}
       <section className="hv2-section" data-section="industries">
