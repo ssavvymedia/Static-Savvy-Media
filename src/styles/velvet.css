@@ -1,12 +1,12 @@
 /* ============================================================
    Velvet Showcase theme (approved concept H, 2 Dec 2026). Loaded last (index.css).
 
-   Colour system 70 / 20 / 10:
-     70%  plum velvet surfaces + ivory text (calm base)
-     20%  SSM brand gradient from the logo: purple -> royal blue -> cyan
-          (eyebrows, links, icons, numbers, accent words, dividers, hover glows)
-     10%  champagne gold, reserved for value: primary buttons, star ratings,
-          the hero's key words, rating tiles and "recommended" badges
+   Colour system (owner feedback, 2 Dec 2026):
+     ~75%  plum velvet surfaces + ivory text (calm base)
+     ~20%  champagne gold: accent phrases in headings, eyebrows, links, numbers,
+           icons, buttons, stars and rating tiles (the concept H look)
+      ~5%  SSM brand purple/blue/cyan as moments only: the header's top line, purple
+           glows in panels, the "Built for AI answers" tile and the footer icons
    Typography: light display headlines with one bold accent phrase.
    Motion is CSS-only (transform/background) and off under prefers-reduced-motion.
    Selectors carry an `html` prefix so they win over page stylesheets loaded later.
@@ -21,11 +21,11 @@
   --color-heading: #f7f1e8;
   --color-text: #ece4f0;
   --color-text-muted: #b3a7bf;
-  --color-accent-ink: #c9b8ff;
+  --color-accent-ink: #e2c285;
   --color-cyan: #5fe0f3;
   --color-star: #e2c285;
-  --color-border: rgba(196, 181, 253, 0.14);
-  --color-border-strong: rgba(196, 181, 253, 0.26);
+  --color-border: rgba(226, 194, 133, 0.14);
+  --color-border-strong: rgba(226, 194, 133, 0.26);
   --base-rgb: 13, 7, 22;
   --shadow-rgb: 0, 0, 0;
 
@@ -35,7 +35,7 @@
   --brand-3: #38d6f0;
   --gradient-brand: linear-gradient(100deg, var(--brand-1) 0%, var(--brand-2) 50%, var(--brand-3) 100%);
   --gradient-brand-soft: linear-gradient(135deg, rgba(176, 124, 255, 0.24), rgba(56, 214, 240, 0.12));
-  --gradient-neon: var(--gradient-brand);
+  --gradient-neon: var(--gradient-gold-text);
   --gradient-primary: linear-gradient(100deg, #8b3cf7 0%, #5b4cf0 55%, #2f6bf2 100%);
 
   /* 10%: gold */
@@ -50,11 +50,16 @@
   --gradient-wash: radial-gradient(55% 45% at 50% 80%, rgba(139, 60, 247, 0.38), transparent 70%), radial-gradient(40% 35% at 10% 0%, rgba(56, 214, 240, 0.07), transparent 70%);
   --velvet-panel: radial-gradient(70% 60% at 100% 0%, rgba(139, 60, 247, 0.16), transparent 70%), radial-gradient(60% 60% at 0% 100%, rgba(56, 214, 240, 0.06), transparent 70%), #110a1e;
   --tile-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.015));
-  --hairline: linear-gradient(90deg, transparent, rgba(176, 124, 255, 0.5) 30%, rgba(56, 214, 240, 0.45) 70%, transparent);
+  --hairline: linear-gradient(90deg, transparent, rgba(226, 194, 133, 0.4) 25%, rgba(139, 60, 247, 0.5) 50%, rgba(226, 194, 133, 0.4) 75%, transparent);
+  /* Theme-aware panels (dark velvet in dark mode, ivory with a soft glow in light mode). */
+  --panel-feature: radial-gradient(90% 80% at 85% 0%, rgba(139, 60, 247, 0.55), transparent 70%), #1a0f2e;
+  --panel-cta: radial-gradient(60% 120% at 20% 100%, rgba(139, 60, 247, 0.5), transparent 65%), radial-gradient(50% 100% at 100% 0%, rgba(226, 194, 133, 0.12), transparent 60%), #160c28;
+  --icon-bg: linear-gradient(135deg, rgba(226, 194, 133, 0.16), rgba(139, 60, 247, 0.14));
+  --icon-solid: linear-gradient(135deg, #2c1852, #1a0f2e);
 
   --shadow-glow: 0 0 0 1px rgba(176, 124, 255, 0.14), 0 30px 80px -30px rgba(139, 60, 247, 0.55);
   --shadow-card: inset 0 1px 0 rgba(255, 255, 255, 0.05), 0 18px 40px -24px rgba(0, 0, 0, 0.8);
-  --shadow-lift: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 30px 60px -28px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(176, 124, 255, 0.22);
+  --shadow-lift: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 30px 60px -28px rgba(0, 0, 0, 0.9), 0 0 0 1px rgba(226, 194, 133, 0.22);
   --radius-lg: 24px;
   --radius-xl: 30px;
   --header-height: 88px;
@@ -71,11 +76,11 @@
   --color-heading: #1a0f2e;
   --color-text: #2f2440;
   --color-text-muted: #5f5470;
-  --color-accent-ink: #5b21b6;
+  --color-accent-ink: #8a6420;
   --color-cyan: #0e7490;
   --color-star: #a27b2c;
-  --color-border: rgba(60, 30, 110, 0.12);
-  --color-border-strong: rgba(60, 30, 110, 0.2);
+  --color-border: rgba(110, 80, 30, 0.14);
+  --color-border-strong: rgba(110, 80, 30, 0.24);
   --base-rgb: 250, 246, 239;
   --brand-1: #7c3aed;
   --brand-2: #3b4fd8;
@@ -86,6 +91,22 @@
   --tile-bg: #ffffff;
   --velvet-panel: radial-gradient(70% 60% at 100% 0%, rgba(124, 58, 237, 0.08), transparent 70%), #f5efe5;
   --gradient-wash: radial-gradient(55% 45% at 50% 80%, rgba(139, 60, 247, 0.14), transparent 70%);
+  --panel-feature: radial-gradient(90% 80% at 85% 0%, rgba(139, 60, 247, 0.12), transparent 70%), #fbf6ee;
+  --panel-cta: radial-gradient(60% 120% at 20% 100%, rgba(139, 60, 247, 0.14), transparent 65%), radial-gradient(50% 100% at 100% 0%, rgba(201, 164, 92, 0.18), transparent 60%), #f7efe2;
+  --icon-bg: linear-gradient(135deg, rgba(201, 164, 92, 0.18), rgba(124, 58, 237, 0.08));
+  --icon-solid: linear-gradient(135deg, #2c1852, #1a0f2e);
+  --shadow-card: 0 1px 2px rgba(60, 40, 20, 0.05), 0 16px 36px -22px rgba(60, 40, 20, 0.22);
+  --shadow-lift: 0 2px 4px rgba(60, 40, 20, 0.06), 0 26px 50px -24px rgba(60, 40, 20, 0.3), 0 0 0 1px rgba(162, 123, 44, 0.25);
+}
+
+/* Dark zones stay dark in both themes: reset the tile and line tokens inside them. */
+html .dark-zone {
+  --tile-bg: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+  --color-border: rgba(226, 194, 133, 0.16);
+  --color-accent-ink: #e2c285;
+  --color-gold: #e2c285;
+  --gradient-gold-text: linear-gradient(100deg, #f1dcaa 0%, #c9a45c 55%, #e9c98d 100%);
+  --icon-bg: linear-gradient(135deg, rgba(226, 194, 133, 0.16), rgba(139, 60, 247, 0.14));
 }
 
 /* ============================================================
@@ -105,38 +126,31 @@ html .hv2-h2, html .section-heading__title, html .city-founder h2, html .city-co
 }
 html .hv2-h2, html .section-heading__title { font-size: clamp(30px, 3.6vw, 52px) !important; }
 
-/* 20%: brand accent words. */
-html .vh-em, html .hv2-grad, html .text-gradient, html .hero__title-gradient {
+/* Accent phrases: bold champagne gold everywhere (concept H). */
+html .vh-em, html .hv2-grad, html .text-gradient, html .hero__title-gradient, html .vh-hero .hv2-grad, html .vh-gold,
+html h1 [class*="gradient"], html h2 [class*="gradient"], html h1 [class*="highlight"], html h2 [class*="highlight"],
+html .hero__title .text-gradient, html .hero__title .hero__title-gradient {
   font-weight: 700;
-  background: var(--gradient-brand);
-  -webkit-background-clip: text; background-clip: text;
-  -webkit-text-fill-color: transparent; color: transparent;
-}
-/* 10%: gold accent words (hero key phrase, closing CTA). */
-html .vh-hero .hv2-grad, html .vh-gold {
-  font-weight: 700;
-  background: var(--gradient-gold-text);
-  -webkit-background-clip: text; background-clip: text;
-  -webkit-text-fill-color: transparent; color: transparent;
+  background: var(--gradient-gold-text) !important;
+  -webkit-background-clip: text !important; background-clip: text !important;
+  -webkit-text-fill-color: transparent !important; color: transparent !important;
 }
 html .city-hero__title { background: none; -webkit-text-fill-color: currentColor; color: var(--color-heading); }
 
 /* Eyebrows: brand lilac with a brand hairline; the homepage hero keeps a gold one. */
 html .hv2-eyebrow, html .city-eyebrow, html .section-heading__eyebrow { color: var(--color-accent-ink) !important; }
 html .hv2-eyebrow, html .section-heading__eyebrow { letter-spacing: 0.2em; }
-html .hv2-eyebrow::before { width: 30px; height: 1px; background: var(--gradient-brand); }
-html .vh-hero .hv2-eyebrow { color: var(--color-gold) !important; }
-html .vh-hero .hv2-eyebrow::before { background: var(--color-gold); }
+html .hv2-eyebrow::before { width: 30px; height: 1px; background: var(--color-gold); }
 
 /* Stars stay gold everywhere. */
 html .hv2-stars, html .city-reviews__stars, html .stars, html .greviews__stars { color: var(--color-gold) !important; }
 
-/* Links and small accents: brand. */
+/* Links and small accents: gold. */
 html .service-card__link, html .hv2-link, html .city-related__list a::after, html .city-priorities__link,
 html .hv2-where__markets a, html .city-note a, html .city-link { color: var(--color-accent-ink) !important; }
-html .city-checklist li::before { color: var(--color-cyan); }
+html .city-checklist li::before { color: var(--color-gold); }
 html .city-num, html .hv2-num, html .service-card__number {
-  background: var(--gradient-brand); -webkit-background-clip: text; background-clip: text;
+  background: var(--gradient-gold-text); -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; color: transparent; font-weight: 800;
 }
 
@@ -145,7 +159,7 @@ html .city-num, html .hv2-num, html .service-card__number {
    ============================================================ */
 html .btn--primary, html .hv2-btn--primary, html .hv2 .hv2-btn--primary,
 html .cta-section .btn--primary, html .cta-section__panel .btn--primary,
-html .site-header__actions .btn--primary, html .site-header__cta--primary, html .cf2-submit {
+html .site-header__actions .btn--primary, html .site-header__cta--primary, html .cf2-submit, html .contact-form-submit-btn {
   background: var(--gradient-gold);
   color: var(--gold-ink) !important;
   box-shadow: 0 14px 40px -14px rgba(226, 194, 133, 0.55);
@@ -160,8 +174,8 @@ html .btn--primary::after, html .hv2-btn--primary::after, html .site-header__cta
 html .btn--primary:hover::after, html .hv2-btn--primary:hover::after, html .site-header__cta--primary:hover::after { transform: translateX(120%); }
 html .btn, html .hv2-btn, html .site-header__cta { border-radius: 999px; }
 html .btn--ghost, html .hv2-btn--ghost, html .site-header__cta--ghost { border-color: var(--color-border-strong); background: rgba(255, 255, 255, 0.02); }
-html .btn--ghost:hover, html .hv2-btn--ghost:hover, html .site-header__cta--ghost:hover { border-color: var(--brand-1); background: rgba(176, 124, 255, 0.08); }
-html .btn:focus-visible, html .hv2-btn:focus-visible, html .site-header__cta:focus-visible { outline: 2px solid var(--brand-3); outline-offset: 3px; }
+html .btn--ghost:hover, html .hv2-btn--ghost:hover, html .site-header__cta--ghost:hover { border-color: var(--color-gold); background: rgba(226, 194, 133, 0.08); }
+html .btn:focus-visible, html .hv2-btn:focus-visible, html .site-header__cta:focus-visible { outline: 2px solid var(--color-gold); outline-offset: 3px; }
 
 /* ============================================================
    Header: taller, glass, brand line on top, nav in a pill
@@ -183,9 +197,9 @@ html .desktop-nav__list {
 :root[data-theme='light'] .desktop-nav__list { background: rgba(255, 255, 255, 0.7); }
 html .desktop-nav__link { border-radius: 999px; }
 html .desktop-nav__link.is-active, html .desktop-nav__item.is-active > .desktop-nav__link {
-  background: var(--gradient-brand-soft);
+  background: rgba(226, 194, 133, 0.12);
   color: var(--color-heading);
-  box-shadow: inset 0 0 0 1px rgba(176, 124, 255, 0.3);
+  box-shadow: inset 0 0 0 1px rgba(226, 194, 133, 0.35);
 }
 html .desktop-nav__link.is-active::after { display: none; }
 html .site-header__cta { min-height: 44px; font-weight: 700; }
@@ -218,27 +232,24 @@ html .hv2-tx-list li, html .hv2-where__box, html .hv2-steps li {
 }
 html .city-card:hover, html .service-card:hover, html .hv2-card:hover, html .hv2-tile:hover, html .hv2-tx-list li:hover, html .hv2-steps li:hover {
   transform: translateY(-4px);
-  border-color: rgba(176, 124, 255, 0.35);
+  border-color: var(--color-border-strong);
   box-shadow: var(--shadow-lift);
 }
 html .service-card { position: relative; }
 
-/* Icons: one family, the brand gradient (replaces the old rainbow of per-page colours). */
-html .hv2-ico {
-  background: var(--gradient-brand-soft);
-  border: 1px solid rgba(176, 124, 255, 0.28);
-  color: var(--color-accent-ink);
+/* Icons: one family, velvet badges with gold glyphs (replaces the old rainbow of per-page colours). */
+html .hv2-ico, html .service-card__badge {
+  background: var(--icon-bg);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-gold);
 }
-html .service-card__badge {
-  background: var(--gradient-brand-soft);
-  border: 1px solid rgba(176, 124, 255, 0.28);
-  color: var(--color-heading);
-}
-html [class*="feature-card__badge"], html [class*="card__icon"], html [class*="strip__icon"], html [class*="node__icon"] {
-  background: linear-gradient(135deg, #8b3cf7, #5b6cf9 55%, #22b8d8) !important;
-  color: #fff !important;
-  border-color: transparent !important;
-  box-shadow: 0 10px 24px -12px rgba(139, 60, 247, 0.7);
+/* Match the class token only (ends with __icon), not wrappers such as "lh-card__icon-row". */
+html [class$="lh-card__icon"], html [class*="lh-card__icon "], html [class$="cards__icon"], html [class*="cards__icon "], html [class$="journey__icon"], html [class*="journey__icon "], html [class$="three-col__icon"], html [class*="three-col__icon "], html [class$="presence__icon"], html [class*="presence__icon "], html [class$="lp-sol__icon"], html [class*="lp-sol__icon "], html [class$="lp-pain__icon"], html [class*="lp-pain__icon "], html [class$="audiences__icon"], html [class*="audiences__icon "], html [class$="question__icon"], html [class*="question__icon "],
+html [class$="feature-card__badge"], html [class*="feature-card__badge "], html [class$="card__icon"], html [class*="card__icon "], html [class$="strip__icon"], html [class*="strip__icon "], html [class$="node__icon"], html [class*="node__icon "] {
+  background: var(--icon-solid) !important;
+  color: #e2c285 !important;
+  border: 1px solid rgba(226, 194, 133, 0.35) !important;
+  box-shadow: 0 10px 24px -14px rgba(0, 0, 0, 0.6);
 }
 
 /* Gold, used sparingly. */
@@ -261,35 +272,39 @@ html .section + .section::before, html .hv2-section + .hv2-section::before {
 
 /* Process: numbered brand orbs on a glowing line, each step a tile. */
 html .hv2-steps { gap: 16px; }
-html .hv2-steps::before { opacity: 0.9; height: 1px; top: 52px; background: var(--gradient-brand); }
+html .hv2-steps::before { opacity: 0.9; height: 1px; top: 52px; background: var(--hairline); }
 html .hv2-steps li { padding: 22px 18px 24px; }
 html .hv2-steps .hv2-ico {
-  background: linear-gradient(135deg, #8b3cf7, #5b6cf9 55%, #22b8d8);
-  color: #fff; border: 0; box-shadow: 0 14px 30px -12px rgba(139, 60, 247, 0.8);
+  background: var(--icon-solid);
+  color: #e2c285; border: 1px solid rgba(226, 194, 133, 0.4);
+  box-shadow: 0 0 0 6px rgba(139, 60, 247, 0.12), 0 14px 30px -12px rgba(139, 60, 247, 0.6);
 }
 
 /* Transparency dashboard: brand data colours. */
-html .hv2-dash { background: var(--gradient-plum); border-color: var(--color-border); }
-html .hv2-bars span, html .hv2-bars i, html .hv2-bars b { background: var(--gradient-brand) !important; }
+html .hv2-dash { background: var(--panel-feature); border-color: var(--color-border); }
+html .hv2-bars span, html .hv2-bars i, html .hv2-bars b { background: var(--gradient-gold) !important; }
 
-/* Where we work: HQ box in velvet glow, city chips in brand. */
-html .hv2-where__box--hq { background: var(--gradient-plum); border-color: rgba(176, 124, 255, 0.35); }
-html .hv2-where__links a:hover { border-color: var(--brand-1); background: rgba(176, 124, 255, 0.08); }
+/* Where we work: HQ box in velvet glow, city chips with gold hover. */
+html .hv2-where__box--hq { background: var(--panel-feature); border-color: var(--color-border-strong); }
+html .hv2-where__links a:hover { border-color: var(--color-gold); background: rgba(226, 194, 133, 0.08); }
 
 /* Feature panels and the closing CTA: velvet with a purple and cyan glow. */
-html .hv2-final, html .cta-section__panel, html .dark-zone.cta-section {
-  background: radial-gradient(60% 120% at 20% 100%, rgba(139, 60, 247, 0.5), transparent 65%), radial-gradient(50% 100% at 100% 0%, rgba(56, 214, 240, 0.16), transparent 60%), #160c28 !important;
-  border: 1px solid rgba(176, 124, 255, 0.22);
+/* The homepage band and closing panel are dark zones (dark in both themes); the shared
+ * CTA panel follows the theme. */
+html .hv2-final {
+  background: radial-gradient(60% 120% at 20% 100%, rgba(139, 60, 247, 0.5), transparent 65%), radial-gradient(50% 100% at 100% 0%, rgba(226, 194, 133, 0.12), transparent 60%), #160c28 !important;
+  border: 1px solid rgba(226, 194, 133, 0.22);
 }
+html .cta-section__panel { background: var(--panel-cta) !important; border: 1px solid var(--color-border-strong); }
 html .hv2-final .hv2-btn--white { background: var(--gradient-gold); color: var(--gold-ink) !important; }
-html .hv2-band { background: var(--gradient-plum) !important; border-color: rgba(176, 124, 255, 0.2); }
+html .hv2-band { background: radial-gradient(90% 80% at 85% 0%, rgba(139, 60, 247, 0.55), transparent 70%), #1a0f2e !important; border-color: rgba(226, 194, 133, 0.2); }
 
 /* Footer: velvet glow and brand hairline on top. */
 html .site-footer { position: relative; background: radial-gradient(60% 80% at 50% 0%, rgba(139, 60, 247, 0.14), transparent 70%), var(--color-bg-secondary); }
 html .site-footer::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 1px; background: var(--hairline); }
 
 /* Blog filters. */
-html .blog-categories__btn--active { background: var(--gradient-brand) !important; color: #fff !important; border-color: transparent !important; }
+html .blog-categories__btn--active { background: var(--gradient-gold) !important; color: var(--gold-ink) !important; border-color: transparent !important; }
 
 /* ============================================================
    Homepage hero: Velvet Showcase
@@ -326,7 +341,7 @@ html .vh-tile--gold .vh-k, html .vh-tile--gold .vh-lbl { color: #4a3510; }
 html .vh-tile--purple .vh-k { color: #a5f3fc; }
 html .vh-num { font: 300 clamp(48px, 5vw, 76px)/0.95 var(--font-display); letter-spacing: -0.05em; margin-top: 8px; }
 html .vh-num span { font-size: 0.48em; vertical-align: top; }
-html .vh-num--sm { font-size: clamp(38px, 3.6vw, 48px); background: var(--gradient-brand); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+html .vh-num--sm { font-size: clamp(38px, 3.6vw, 48px); background: var(--gradient-gold-text); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
 html .vh-lbl { color: var(--color-text-muted); font-size: 14px; }
 html .vh-h { font: 700 24px/1.15 var(--font-display); letter-spacing: -0.02em; margin-top: 4px; }
 html .vh-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; }
@@ -335,7 +350,7 @@ html .vh-quote { font: 300 19px/1.42 var(--font-display); letter-spacing: -0.01e
 html .vh-quote b { font-weight: 700; color: var(--color-gold); }
 html .vh-review .vh-lbl { margin-top: auto; }
 
-html .vh-arch { grid-column: 2; grid-row: 1 / span 2; padding: 0; border-radius: 240px 240px 26px 26px; background: linear-gradient(180deg, #2a1650, #0d0716); border-color: rgba(176, 124, 255, 0.3); }
+html .vh-arch { grid-column: 2; grid-row: 1 / span 2; padding: 0; border-radius: 240px 240px 26px 26px; background: linear-gradient(180deg, #2a1650, #0d0716); border-color: rgba(226, 194, 133, 0.3); }
 html .vh-arch img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 8%; }
 html .vh-arch::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 60%, rgba(13, 7, 22, 0.92)); }
 html .vh-arch figcaption { position: absolute; left: 0; right: 0; bottom: 22px; z-index: 2; text-align: center; font: 600 15px var(--font-sans); color: #fff; }
@@ -350,7 +365,7 @@ html .vh-intro { margin: 34px auto 0 !important; max-width: 78ch; text-align: ce
 html .vh-ticker { overflow: hidden; border-block: 1px solid var(--color-border); padding: 20px 0; mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
 html .vh-ticker__track { display: flex; width: max-content; }
 html .vh-ticker__set { display: flex; gap: 56px; padding-right: 56px; font: 300 26px var(--font-display); letter-spacing: -0.02em; color: var(--color-text-muted); white-space: nowrap; }
-html .vh-ticker__set span::after { content: "✦"; margin-left: 56px; font-size: 14px; color: var(--brand-2); vertical-align: middle; }
+html .vh-ticker__set span::after { content: "✦"; margin-left: 56px; font-size: 14px; color: var(--color-gold); vertical-align: middle; }
 
 @media (max-width: 900px) {
   html .vh-show { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
@@ -399,4 +414,24 @@ html .vh-ticker__set span::after { content: "✦"; margin-left: 56px; font-size:
 @media (prefers-reduced-motion: reduce) {
   html .btn--primary::after, html .hv2-btn--primary::after, html .site-header__cta--primary::after { display: none; }
   html .city-card:hover, html .service-card:hover, html .hv2-card:hover, html .hv2-tile:hover, html a.vh-tile:hover, html .hv2-tx-list li:hover, html .hv2-steps li:hover { transform: none; }
+}
+
+/* Disabled submit (before the form is valid): dimmed gold instead of slate grey. */
+html .contact-form-submit-btn:disabled, html .cf2-submit:disabled { background: var(--gradient-gold) !important; color: var(--gold-ink) !important; opacity: 0.55; box-shadow: none; }
+
+/* Hero badges and eyebrow pills on inner pages: gold outline pills (concept H). */
+html [class$="-hero__badge"], html [class*="-hero__badge "], html .chip, html .lh-card__badge, html [class$="-card__badge"]:not([class*="feature-card__badge"]) {
+  background: rgba(226, 194, 133, 0.1) !important;
+  color: var(--color-accent-ink) !important;
+  border: 1px solid var(--color-border-strong) !important;
+}
+
+/* Links, eyebrows and badges defined in page stylesheets: gold, not blue. */
+html main .eyebrow, html .cta-section__eyebrow { color: var(--color-accent-ink) !important; }
+html main [class$="__link"]:not(.btn), html main [class*="__link "]:not(.btn), html main .cw-visit, html main [class*="-cta__link"],
+html main [class*="office__meta-value"] { color: var(--color-accent-ink) !important; }
+html .cf2-badge, html [class*="-cta__badge"], html .blog-featured-card__badge, html [class*="card__badge--"] {
+  background: rgba(226, 194, 133, 0.1) !important;
+  color: var(--color-accent-ink) !important;
+  border: 1px solid var(--color-border-strong) !important;
 }
