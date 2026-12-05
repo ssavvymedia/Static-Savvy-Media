@@ -167,8 +167,9 @@ export async function ssrBodies(root, distAssets) {
           const h1 = app.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)
           if (!h1 || /not found/i.test(h1[1])) throw new Error('no post <h1> rendered')
           const post = applySanityOverride(raw)
-          const schema = blogPostSchema(post, post.mainImage ? urlFor(post.mainImage).width(1200).url() : undefined)
-          out.set(route, { app, pages: lastPages, html: '', schema, preload: raw, h1: decode(h1[1]), words: bodyWordCount(raw.body) })
+          const ogImage = post.cover ? `${HOST}${post.cover.jpg}` : post.mainImage ? urlFor(post.mainImage).width(1200).height(630).fit('crop').url() : undefined
+          const schema = blogPostSchema(post, post.cover ? ogImage : post.mainImage ? urlFor(post.mainImage).width(1200).url() : undefined)
+          out.set(route, { app, pages: lastPages, html: '', schema, ogImage, preload: raw, h1: decode(h1[1]), words: bodyWordCount(raw.body) })
         } catch (e) {
           console.warn(`ssr-bodies: Sanity post ${route} skipped (ships as plain shell): ${String(e?.message || e).slice(0, 200)}`)
         } finally {

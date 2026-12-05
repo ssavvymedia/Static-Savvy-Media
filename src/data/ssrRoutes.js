@@ -48,6 +48,7 @@ export const ssrRoutes = [
   { route: '/blog/top-digital-marketing-companies-in-madurai/', module: '/src/pages/Blog/TopCompaniesMadurai.jsx', kind: 'article', office: 'madurai', published: '2026-10-22', modified: '2026-11-10' },
   { route: '/blog/best-web-hosting-india-malaysia-small-business/', module: '/src/pages/Blog/StaticBlogPost.jsx', kind: 'article', office: 'madurai', published: '2026-10-28' },
   { route: '/blog/agentic-ai-tools-small-business-marketing/', module: '/src/pages/Blog/StaticBlogPost.jsx', kind: 'article', office: 'malaysia', published: '2026-10-28' },
+  { route: '/blog/geo-agency-what-it-does-how-to-choose/', module: '/src/pages/Blog/StaticBlogPost.jsx', kind: 'article', office: 'madurai', published: '2026-12-05' },
 
   /* ---- Batch 2 (28 Oct 2026): every remaining real route (hubs, generic services, pricing, industries, case studies, utility, legacy guides) ---- */
   {'route': '/about/deepan-kanz/', 'module': '/src/pages/About/Founder.jsx', 'kind': 'page', 'pageType': 'ProfilePage'},

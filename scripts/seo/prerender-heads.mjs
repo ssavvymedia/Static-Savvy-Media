@@ -165,6 +165,11 @@ for (const route of routes) {
     withBody++
     html = setTag(html, /<div id="root"><\/div>/, rootHtml(ssrBody, route), 'root', route)
     if (ssrBody.app && ssrBody.pages?.length) html = html.replace('</head>', `${chunkPreloads(ssrBody.pages)}  </head>`)
+    if (ssrBody.ogImage) {
+      const oi = esc(ssrBody.ogImage)
+      html = html.replace(/<meta property="og:image" content="[^"]*"\s*\/?>/, `<meta property="og:image" content="${oi}" />`)
+      html = html.replace(/<meta name="twitter:image" content="[^"]*"\s*\/?>/, `<meta name="twitter:image" content="${oi}" />`)
+    }
     const ld = JSON.stringify(ssrBody.schema).replace(/</g, '\\u003c')
     html = html.replace('</head>', `  <script type="application/ld+json" id="json-ld-schema">${ld}</script>\n  </head>`)
     /* Sanity posts: the post data the server render used, so BlogPost.jsx hydrates without refetching. */

@@ -135,9 +135,9 @@ export default function BlogPost() {
       description: post.seoDescription || post.description || '',
       canonical: `${pageUrl}/`,
       ogType: 'article',
-      ogImage: post.mainImage ? urlFor(post.mainImage).width(1200).height(630).fit('crop').url() : undefined,
+      ogImage: post.cover ? `${SITE_URL}${post.cover.jpg}` : post.mainImage ? urlFor(post.mainImage).width(1200).height(630).fit('crop').url() : undefined,
       // Same graph the build prerenders into the raw HTML (BlogPosting + Breadcrumb + FAQPage).
-      schema: blogPostSchema(post, post.mainImage ? urlFor(post.mainImage).width(1200).url() : undefined),
+      schema: blogPostSchema(post, post.cover ? `${SITE_URL}${post.cover.jpg}` : post.mainImage ? urlFor(post.mainImage).width(1200).url() : undefined),
     })
     return undefined
   }, [post, pageUrl])
@@ -241,7 +241,16 @@ export default function BlogPost() {
             </header>
           </ScrollReveal>
 
-          {post.mainImage && (
+          {post.cover ? (
+            <ScrollReveal delay={80}>
+              <div className="blog-post-cover">
+                <picture>
+                  <source srcSet={post.cover.src} type="image/webp" />
+                  <img src={post.cover.jpg} alt={post.cover.alt} width={1200} height={630} fetchPriority="high" decoding="async" />
+                </picture>
+              </div>
+            </ScrollReveal>
+          ) : post.mainImage && (
             <ScrollReveal delay={80}>
               <div className="blog-post-cover">
                 <img src={urlFor(post.mainImage).width(1200).auto('format').quality(72).url()} srcSet={`${urlFor(post.mainImage).width(480).auto('format').quality(65).url()} 480w, ${urlFor(post.mainImage).width(800).auto('format').quality(70).url()} 800w, ${urlFor(post.mainImage).width(1200).auto('format').quality(72).url()} 1200w`} sizes="(max-width: 900px) 92vw, 900px" alt={post.title} fetchPriority="high" decoding="async" />

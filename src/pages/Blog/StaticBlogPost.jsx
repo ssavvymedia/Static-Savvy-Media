@@ -42,14 +42,14 @@ function Table({ t }) {
   )
 }
 
-/* Renders [label](/path/) as internal links. */
+/* Renders [label](/path/) as internal links and [label](https://...) as external links. */
 function Rich({ text }) {
   const parts = []
   const re = /\[([^\]]+)\]\(([^)]+)\)/g
   let last = 0, m, i = 0
   while ((m = re.exec(text))) {
     if (m.index > last) parts.push(text.slice(last, m.index))
-    parts.push(<Link key={i++} to={m[2]}>{m[1]}</Link>)
+    parts.push(/^https?:\/\//.test(m[2]) ? <a key={i++} href={m[2]} target="_blank" rel="noopener noreferrer">{m[1]}</a> : <Link key={i++} to={m[2]}>{m[1]}</Link>)
     last = re.lastIndex
   }
   parts.push(text.slice(last))

@@ -993,6 +993,86 @@ export const newBlogPosts = [
       { to: '/services/geo-aeo-ai-search/', label: 'GEO & AEO for AI search' },
     ],
   },
+  /* ============================== AI SEARCH GUIDE (5 Dec 2026) ============================== */
+  {
+    slug: 'geo-agency-what-it-does-how-to-choose',
+    kind: 'article',
+    region: 'madurai',
+    locationLabel: 'Madurai, Tamil Nadu (HQ)',
+    category: 'GEO',
+    published: '2026-12-05',
+    publishedLabel: '5 December 2026',
+    title: 'GEO Agency: What It Does & How to Choose One (2026)',
+    h1: 'GEO Agency: What a Generative Engine Optimization Agency Does and How to Choose One',
+    description: 'What a GEO agency should actually deliver, what Google says about GEO and AEO, red flags to avoid, and 8 questions to ask before you hire one.',
+    imageAlt: 'GEO agency guide: what a generative engine optimization agency does and how to choose one, Static Savvy Media',
+    intro: 'Short answer: a GEO agency works to get your business found, understood and cited in AI answers such as ChatGPT, Gemini, Perplexity and Google AI Overviews. Google itself says optimising for generative AI search is still SEO, so a good GEO agency fixes your SEO foundations, entity and Google Business Profile details, and answer-ready content, then checks what the AI tools actually say about you. For the basics first, read [what GEO is](/blog/what-is-generative-engine-optimization/).',
+    body: [
+      { h2: 'What is a GEO agency?', p: [
+        'GEO stands for generative engine optimization. A GEO agency is a marketing or SEO team that focuses on visibility inside AI-generated answers, not only in the ten blue links. Some agencies call the same work AEO (answer engine optimization) or “AI search optimisation”. If you want the definitions, we explain them in [what AEO is](/blog/what-is-answer-engine-optimization/) and [what GEO is](/blog/what-is-generative-engine-optimization/). This guide is for the next question: if you are going to pay someone, what should you get?',
+        'Buyers are already asking AI tools who to hire. In December 2026 we ran five of those buyer questions through ChatGPT, Gemini and Perplexity ourselves, 15 answers in total. Static Savvy Media was named in 3 of the 15: in Madurai answers (ChatGPT and Perplexity) and in one Kuala Lumpur answer (Perplexity). We were not named in the Singapore, Dubai or India GEO questions. That is a small sample and answers change daily, but it shows the point: being cited is measurable, and it is not the same as ranking number one on Google.',
+      ] },
+      { h2: 'What Google says about GEO and AEO', p: [
+        'Google Search Central has a page on optimizing for generative AI features on Google Search. It says best practices for SEO continue to be relevant, because the AI features are rooted in Google’s core ranking and quality systems. It also says that “AEO” and “GEO” are terms for work aimed at AI search, and that from Google’s perspective, optimizing for generative AI search is still SEO. It tells site owners to review its guidance on evaluating third-party SEO advice before buying “AEO” or “GEO” services (source: [Google Search Central, last updated 2 December 2026](https://developers.google.com/search/docs/appearance/ai-features)).',
+        'The same page warns against creating separate pages for every variation of a query mainly to manipulate AI responses, which falls under Google’s scaled content abuse policy. It also points site owners to the generative AI reporting in Search Console. So a GEO agency that sells “hundreds of AI pages” or a secret trick is going against what Google says. Other AI tools have their own systems, so treat Google’s guidance as the baseline and check each tool yourself.',
+      ] },
+      { h2: 'What a good GEO agency should deliver', p: [
+        'Here is a realistic scope. None of it needs magic, and most of it is visible work you can check.',
+      ], list: [
+        'An AI visibility baseline: a fixed list of buyer questions, run in ChatGPT, Gemini, Perplexity and Google, with a record of who is named and which sources are cited',
+        'SEO foundations: pages that can be crawled and indexed, clear titles, fast mobile pages, and no blocking of the crawlers you want to be cited by',
+        'Answer-ready pages: a short direct answer near the top, then detail, FAQs written from real customer questions, and schema markup that matches what is on the page',
+        'Entity and NAP consistency: the same business name, address and phone number on your site, Google Business Profile and directories, so AI tools and Google can tell who you are',
+        'Google Business Profile work for local businesses: categories, services, photos and review replies, because in our own check Gemini’s local answers cited Google Maps data',
+        'Third-party mentions: genuine listings, reviews and articles on sites AI tools already cite for your category. Not paid link schemes',
+        'Monthly measurement: the same questions re-run, plus Search Console and enquiry data, with a plain note on what changed',
+      ] },
+      { h2: 'Red flags when hiring a GEO agency', list: [
+        'Guarantees that ChatGPT or Google AI will name you, or a promised ranking in AI answers. Nobody controls those answers',
+        'No baseline. If they cannot show where you are named today, they cannot show progress later',
+        'Mass-produced pages for every possible question, which Google’s guidance warns against',
+        'A new “secret” file or trick that replaces SEO. Google says SEO fundamentals still apply',
+        'Reports that count “AI traffic” or impressions but not calls, WhatsApp messages and form enquiries',
+        'No access request for Search Console, Google Analytics 4 and your Google Business Profile',
+        'Paid backlinks, fake reviews or invented statistics',
+      ], after: [
+        'If an agency does not mention SEO at all, be careful. For most small businesses, an experienced [SEO company in Madurai](/services/seo/madurai/) or Malaysia that also tracks AI answers will do more than a new “GEO-only” label.',
+      ] },
+      { h2: '8 questions to ask before you hire', list: [
+        'Which AI tools and which buyer questions will you track for us, and how often?',
+        'Can you show me one real example where you measured a client’s AI mentions, with the date and the prompt?',
+        'How do you handle SEO, Google Business Profile and AI visibility together?',
+        'What exactly will you change on my website in the first 30 days?',
+        'How will you tell a real mention from a one-off answer that changed the next day?',
+        'Which sources would you try to get us mentioned on, and how, without paid links?',
+        'How do you report enquiries, not only traffic?',
+        'What do you not do or not promise?',
+      ] },
+      { h2: 'Is a GEO agency worth it for a local business?', p: [
+        'For a clinic, shop or service business in Madurai, Thoothukudi or Rawang, the biggest first step is usually not “AI tricks”. It is a complete Google Business Profile, a clear page for each service and area, honest reviews, and consistent business details. Those help in Google Maps, in Google Search and, when AI tools pull local information, in AI answers too. GEO work then adds the answer-ready content and the measurement on top.',
+        'For a business that sells to other businesses or across borders, the AI-visibility check matters earlier, because buyers often ask AI tools for shortlists before they visit any site. Our own December 2026 check showed how far apart the markets can be: named in some Madurai and Kuala Lumpur answers, not named for Singapore or Dubai. We work with Singapore and UAE clients remotely, and we say so, rather than pretending to have offices there.',
+      ] },
+      { h2: 'How Static Savvy Media approaches GEO', p: [
+        'We are an SEO and AI-search team with offices in Madurai (HQ), Thoothukudi and Rawang, Selangor. Our [GEO and AEO service](/services/geo-aeo-ai-search/) starts with the baseline above, then the SEO and entity fixes, then answer-ready content. If you are in Tamil Nadu, see the [GEO and AEO service in Madurai](/services/geo-aeo-ai-search/madurai/) or our [Madurai digital marketing team](/locations/madurai/). If you are in Malaysia, start with [SEO services in Malaysia](/services/seo/malaysia/). For a wider walk-through of the steps, read [how to rank in AI search](/blog/how-to-rank-in-ai-search/).',
+      ], cta: { to: '/services/geo-aeo-ai-search/', label: 'See our GEO and AEO service' } },
+    ],
+    faqs: [
+      { q: 'What is a GEO agency?', a: 'A GEO (generative engine optimization) agency helps your business get found and cited in AI answers from tools such as ChatGPT, Gemini, Perplexity and Google AI Overviews. In practice it combines SEO foundations, entity and Google Business Profile consistency, answer-ready content and ongoing measurement of what AI tools say about you.' },
+      { q: 'Is GEO different from SEO?', a: 'Google says that, from its perspective, optimizing for generative AI search is still SEO, and that SEO best practices remain relevant. GEO adds a focus on how AI tools describe and cite you, and on measuring that, but it is built on the same foundations.' },
+      { q: 'What is the difference between GEO and AEO?', a: 'They overlap. AEO (answer engine optimization) is about being the answer in search features and assistants. GEO (generative engine optimization) is about being cited in AI-generated responses. Many agencies use the two terms for the same work.' },
+      { q: 'Can a GEO agency guarantee that ChatGPT will mention my business?', a: 'No. Nobody controls AI answers, and they change from day to day. A trustworthy agency will measure your mentions against a baseline and improve the things you can control, but will not promise a result.' },
+      { q: 'What should a GEO agency report each month?', a: 'The same buyer questions re-run across the AI tools with the date, whether you were named and which sources were cited, plus Search Console data and enquiries from calls, WhatsApp and forms, and a list of what was changed.' },
+      { q: 'Do I need a GEO agency if I am a small local business?', a: 'Often the first priority is a complete Google Business Profile, clear service and area pages, genuine reviews and consistent business details. GEO work is most useful once those are in place, or alongside them.' },
+      { q: 'Does Static Savvy Media offer GEO and AEO services?', a: 'Yes. We offer GEO and AEO from our Madurai HQ and our Thoothukudi and Rawang offices, and we start with an AI visibility baseline. Chat with us on WhatsApp via the link on this page.' },
+    ],
+    related: [
+      { to: '/services/geo-aeo-ai-search/', label: 'GEO and AEO (AI search) service' },
+      { to: '/services/geo-aeo-ai-search/madurai/', label: 'GEO and AEO in Madurai' },
+      { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai' },
+      { to: '/blog/what-is-generative-engine-optimization/', label: 'What is GEO?' },
+      { to: '/blog/how-to-rank-in-ai-search/', label: 'How to rank in AI search' },
+    ],
+  },
 ]
 
 export function getNewBlogPost(path) {

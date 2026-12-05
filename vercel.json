@@ -2210,6 +2210,11 @@
       "statusCode": 308
     },
     {
+      "source": "/blog/geo-agency-what-it-does-how-to-choose",
+      "destination": "/blog/geo-agency-what-it-does-how-to-choose/",
+      "statusCode": 308
+    },
+    {
       "source": "/blog/local-seo-thoothukudi-businesses",
       "destination": "/blog/local-seo-thoothukudi-businesses/",
       "statusCode": 308
@@ -2683,6 +2688,10 @@
     },
     {
       "source": "/blog/agentic-ai-tools-small-business-marketing/",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/blog/geo-agency-what-it-does-how-to-choose/",
       "destination": "/index.html"
     },
     {

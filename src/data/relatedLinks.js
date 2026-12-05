@@ -8,9 +8,11 @@ export const RELATED_LINKS = {
     { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai' },
   ],
   '/services/geo-aeo-ai-search/': [
+    { to: '/blog/geo-agency-what-it-does-how-to-choose/', label: 'GEO agency: what it does and how to choose one' },
     { to: '/blog/how-to-rank-in-ai-search/', label: 'Guide: how to rank in AI search' },
   ],
   '/services/geo-aeo-ai-search/madurai/': [
+    { to: '/blog/geo-agency-what-it-does-how-to-choose/', label: 'GEO agency: what it does and how to choose one' },
     { to: '/blog/how-to-rank-in-ai-search/', label: 'Guide: how to rank in AI search' },
     { to: '/locations/madurai/', label: 'Digital marketing agency in Madurai' },
   ],
@@ -111,6 +113,15 @@ export const RELATED_LINKS = {
   '/industries/smes-malaysia-grant-eligible/': [
     { to: '/blog/small-business-marketing-company-malaysia/', label: 'Small business marketing in Malaysia: 90-day guide' },
     { to: '/blog/social-media-marketing-malaysia-smes/', label: 'Social media marketing for Malaysian SMEs' },
+  ],
+  '/blog/how-to-rank-in-ai-search/': [
+    { to: '/blog/geo-agency-what-it-does-how-to-choose/', label: 'GEO agency: what it does and how to choose one' },
+  ],
+  '/blog/what-is-answer-engine-optimization/': [
+    { to: '/blog/geo-agency-what-it-does-how-to-choose/', label: 'GEO agency: what it does and how to choose one' },
+  ],
+  '/blog/what-is-generative-engine-optimization/': [
+    { to: '/blog/geo-agency-what-it-does-how-to-choose/', label: 'GEO agency: what it does and how to choose one' },
   ],
 }
 

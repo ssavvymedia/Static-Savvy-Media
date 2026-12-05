@@ -14,9 +14,14 @@ export const MERGED_SANITY_SLUGS = [
   'how-to-choose-the-right-digital-marketing-agency-in-madurai',
 ]
 
+/* Local featured images for Sanity posts whose CMS image duplicated another post (5 Dec 2026).
+ * `cover` replaces the hero/card image and is also the og:image + schema image. 1200x630 WebP + JPG in public/og/blog/. */
+const cover = (slug, alt) => ({ src: `/og/blog/${slug}.webp`, jpg: `/og/blog/${slug}.jpg`, alt })
+
 export const sanityPostOverrides = {
   /* Meta description trimmed to <=158 chars (title/H1 unchanged from the CMS). */
   'social-media-marketing-salons-aesthetics-madurai': {
+    cover: cover('social-media-marketing-salons-aesthetics-madurai', 'Social media marketing for salons and aesthetics clinics in Madurai, Static Savvy Media'),
     title: 'Social Media Marketing Strategies for Salons & Aesthetics in Madurai',
     seoTitle: 'Social Media Marketing for Salons in Madurai | SSM',
     seoDescription: 'Social media marketing for salons and aesthetics clinics in Madurai: strategies to improve local visibility, attract customers and get more enquiries.',
@@ -37,6 +42,7 @@ export const sanityPostOverrides = {
       label: 'SEO company in Madurai',
     },
   },
+  'local-seo-guide-hardware-stores-retail-madurai': { cover: cover('local-seo-guide-hardware-stores-retail-madurai', 'Local SEO guide for hardware stores and retail shops in Madurai, Static Savvy Media') },
   /* Credited to the founder (byline + Person schema) instead of the company: E-E-A-T needs a named expert author. */
   'social-media-marketing-madurai-small-businesses': { author: 'Deepan Kanz' },
   'google-business-profile-checklist-madurai': { author: 'Deepan Kanz' },
@@ -48,5 +54,5 @@ export function applySanityOverride(post) {
   if (!post) return post
   const slug = String(post.slug || '').replace(/^\/+|\/+$/g, '')
   const o = sanityPostOverrides[slug]
-  return o ? { ...post, title: o.title || post.title, seoTitle: o.seoTitle || post.seoTitle, seoDescription: o.seoDescription || post.seoDescription, callout: o.callout || post.callout, author: o.author || post.author, publishedAt: post.publishedAt || o.publishedAt } : post
+  return o ? { ...post, title: o.title || post.title, seoTitle: o.seoTitle || post.seoTitle, seoDescription: o.seoDescription || post.seoDescription, callout: o.callout || post.callout, cover: o.cover || post.cover, author: o.author || post.author, publishedAt: post.publishedAt || o.publishedAt } : post
 }
