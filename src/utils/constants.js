@@ -30,8 +30,8 @@ export const GOOGLE_REVIEW_COUNT = "106";
 export const GOOGLE_TRUST_LINE = `${GOOGLE_RATING}★ from ${GOOGLE_REVIEW_COUNT} Google reviews · Madurai HQ`;
 
 // One phone line site-wide (owner, 24 Nov 2026): +91 99440 40345 on WhatsApp, for every market,
-// Malaysia included. No Malaysian address or number on the site (owner, 24 Nov 2026); Malaysian
-// pages are service areas served by the Madurai business (shared Madurai @id in JSON-LD).
+// Malaysia included. Offices: Madurai HQ, Thoothukudi and Rawang, Selangor (owner, 5 Dec 2026);
+// Malaysian pages use the Rawang office LocalBusiness node. No Malaysian phone number.
 export const WHATSAPP_HREF = "https://wa.me/919944040345";
 export const CALL_HREF = "tel:+919944040345";
 
@@ -92,4 +92,25 @@ export const THOOTHUKUDI_POSTAL_ADDRESS = {
   addressRegion: THOOTHUKUDI_OFFICE.addressRegion,
   postalCode: THOOTHUKUDI_OFFICE.postalCode,
   addressCountry: THOOTHUKUDI_OFFICE.addressCountry,
+};
+
+// Rawang, Selangor office (owner, 5 Dec 2026: physical offices are Madurai HQ, Thoothukudi and Rawang).
+// Same single phone line as every market: +91 99440 40345 (WhatsApp). No Malaysian number.
+export const MALAYSIA_OFFICE = {
+  name: "Static Savvy Media, Rawang (Selangor)",
+  phoneDisplay: "+91 99440 40345",
+  streetAddress: "2, 9, Jalan Anggun 2J, Taman Anggun",
+  postalCode: "48000",
+  addressLocality: "Rawang",
+  addressRegion: "Selangor",
+  addressCountry: "MY",
+};
+
+export const MALAYSIA_POSTAL_ADDRESS = {
+  "@type": "PostalAddress",
+  streetAddress: MALAYSIA_OFFICE.streetAddress,
+  addressLocality: MALAYSIA_OFFICE.addressLocality,
+  addressRegion: MALAYSIA_OFFICE.addressRegion,
+  postalCode: MALAYSIA_OFFICE.postalCode,
+  addressCountry: MALAYSIA_OFFICE.addressCountry,
 };

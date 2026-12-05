@@ -1,4 +1,4 @@
-// Content for /services/social-media-marketing/malaysia/. Served from the Madurai HQ. No Malaysian address or number (owner, 24 Nov 2026).
+// Content for /services/social-media-marketing/malaysia/. Served from the Rawang office (owner, 5 Dec 2026). One phone line.
 export const PATH = '/services/social-media-marketing/malaysia/'
 export const DESCRIPTION =
   'Social media marketing for Malaysian SMEs: Facebook, Instagram, TikTok and WhatsApp campaigns in English and Bahasa Malaysia. Free review on WhatsApp.'
@@ -56,7 +56,7 @@ export const content = {
   faqTitle: 'Social media marketing in Malaysia: common questions',
   quote: { service: 'social media marketing in Malaysia' },
   faqs: [
-    { question: 'Do you offer social media marketing in Malaysia?', answer: 'Yes. Static Savvy Media plans and runs social media for Malaysian SMEs from our Madurai head office, in English and Bahasa Malaysia. WhatsApp +91 99440 40345.' },
+    { question: 'Do you offer social media marketing in Malaysia?', answer: 'Yes. Static Savvy Media plans and runs social media for Malaysian SMEs from our Rawang, Selangor office, in English and Bahasa Malaysia. WhatsApp +91 99440 40345.' },
     { question: 'What is included in social media marketing for a Malaysian SME?', answer: 'A platform plan, approved posts, replies during agreed hours, and ads only when they are set up to track messages or leads. You keep the pages and the ad account.' },
     { question: 'Do you manage social media advertising in Malaysia?', answer: 'Yes, on Meta and, where it fits the audience, TikTok. Spend is paid to the ad platform. We do not publish package prices.' },
     { question: 'Do you have an office in Kuala Lumpur?', answer: 'No. We serve Kuala Lumpur clients from our head office in Madurai, India, over WhatsApp and video calls, and do not publish a KL street address.' },

@@ -159,7 +159,7 @@ export default function Portfolio() {
           <ul className="lp-badges pf-trust" aria-label="Why clients trust us">
             <li><a href={s.url} {...ext}><GoogleG /> <strong>{s.rating}★</strong> from {s.count} Google reviews</a></li>
             <li><Icon name="calendar" size={16} /> Founded 2021</li>
-            <li><Icon name="pin" size={16} /> 2 offices: Madurai · Thoothukudi</li>
+            <li><Icon name="pin" size={16} /> 3 offices: Madurai · Thoothukudi · Rawang</li>
           </ul>
           <div className="lp-hero__ctas pf-hero__ctas">
             <a className="lp-btn lp-btn--primary lp-btn--lg" href={wa} {...ext}><WhatsAppIcon size={20} variant="white" /> Chat on WhatsApp</a>

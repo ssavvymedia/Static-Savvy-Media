@@ -34,15 +34,15 @@ const PAGE_TITLE =
 const PAGE_DESCRIPTION =
   "Digital marketing agency for Malaysian SMEs in Kuala Lumpur and Selangor: SEO, Google Maps, AI search, Google Ads, social and websites."
 
-const HERO_EYEBROW = 'Malaysia • Served from our Madurai HQ'
+const HERO_EYEBROW = 'Malaysia • Office in Rawang, Selangor'
 
 const HERO_SUBTITLE =
   'Static Savvy Media helps Malaysian SMEs get found on google.com.my, Google Maps and AI assistants, and turn that visibility into calls, WhatsApp chats and enquiries. We work in English and Bahasa Malaysia, quote in MYR and report from your own Google accounts. Where a government digitalisation programme fits your business, we help you prepare for it, without promising approval.'
 
 const MY_ANSWER =
-  'Static Savvy Media is a digital marketing agency headquartered in Madurai, India, serving Malaysian SMEs. We run SEO, Google Maps, AI search (GEO/AEO), Google and Meta ads, social media and websites for SMEs in Kuala Lumpur, Selangor and nationwide, over WhatsApp and video calls.'
+  'Static Savvy Media is a digital marketing agency with a Malaysia office in Rawang, Selangor, and its head office in Madurai, India. We run SEO, Google Maps, AI search (GEO/AEO), Google and Meta ads, social media and websites for SMEs in Kuala Lumpur, Selangor and nationwide, over WhatsApp and video calls.'
 
-const MY_FACTS = ['HQ: Madurai, India (since 2021)', 'One line: WhatsApp', 'English & Bahasa Malaysia', 'Quotes in MYR']
+const MY_FACTS = ['Office: Rawang, Selangor', 'HQ: Madurai, India (since 2021)', 'One line: WhatsApp', 'English & Bahasa Malaysia', 'Quotes in MYR']
 
 const MY_CITIES = [
   { title: 'Kuala Lumpur', text: 'SEO, Google Maps and Google Ads for KL SMEs, planned by area: KLCC, Bangsar, Mont Kiara, Cheras, Kepong and more. Work runs on WhatsApp and video calls.', link: '/locations/kuala-lumpur/', linkLabel: 'Kuala Lumpur page' },
@@ -186,7 +186,7 @@ const FAQS = [
   {
     question: 'Is Static Savvy Media a Malaysian company?',
     answer:
-      'No. Static Savvy Media is headquartered in Madurai, India, where it was founded in 2021, and serves Malaysian clients with MYR quotes and invoicing. Our Madurai team is rated 4.9★ from 106 Google reviews (November 2026).',
+      'Static Savvy Media was founded in Madurai, India, in 2021 and has a Malaysia office in Rawang, Selangor (2, 9, Jalan Anggun 2J, Taman Anggun, 48000 Rawang). Malaysian clients get MYR quotes and invoicing. Our Madurai team is rated 4.9★ from 106 Google reviews (November 2026).',
   },
   {
     question: 'Do you guarantee first-page rankings on google.com.my?',
@@ -495,10 +495,10 @@ export default function Malaysia() {
                   <circle cx="12" cy="10" r="3" />
                 </svg>
               </div>
-              <span className="malaysia-office__label">Serving all of Malaysia</span>
+              <span className="malaysia-office__label">Rawang office · serving all of Malaysia</span>
             </div>
             <div className="malaysia-office__details">
-              <h2 className="malaysia-office__title">How to reach us from Malaysia</h2>
+              <h2 className="malaysia-office__title">Our Malaysia office in Rawang</h2>
               <div className="malaysia-office__card glass-card">
                 <h3 className="malaysia-office__name">Static Savvy Media</h3>
                 <p className="malaysia-office__address" style={{ display: 'flex', alignItems: 'flex-start', gap: '0.6rem' }}>
@@ -507,8 +507,8 @@ export default function Malaysia() {
                     <circle cx="12" cy="10" r="3" />
                   </svg>
                   <span>
-                    Served from our head office in Madurai, India,<br />
-                    over WhatsApp and video calls.
+                    2, 9, Jalan Anggun 2J, Taman Anggun,<br />
+                    48000 Rawang, Selangor, Malaysia. Meetings by appointment.
                   </span>
                 </p>
                 <div className="malaysia-office__meta">

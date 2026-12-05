@@ -22,7 +22,7 @@ import aboutHeroSm from '../../assets/images/About/About-640.webp'
 const PAGE_TITLE = 'About Static Savvy Media: Madurai Agency Since 2021'
 
 const PAGE_DESCRIPTION =
-  'Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai and Thoothukudi.'
+  'Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai, Thoothukudi and Rawang (Malaysia).'
 
 const SERVICES = [
   { number: '01', title: 'SEO', text: 'Search engine optimisation designed to improve organic visibility and long-term discoverability.', path: '/services/seo/madurai/' },
@@ -185,7 +185,7 @@ export default function About() {
             <ul className="pv2-stats" aria-label="Key facts">
               <li><b>{GOOGLE_RATING}★</b><span>from {GOOGLE_REVIEW_COUNT} Google reviews</span></li>
               <li><b>Since 2021</b><span>Founded 1 Oct 2021, Madurai</span></li>
-              <li><b>2 offices</b><span>Madurai HQ, Thoothukudi</span></li>
+              <li><b>3 offices</b><span>Madurai HQ, Thoothukudi, Rawang (Malaysia)</span></li>
               <li><b>Tamil &amp; English</b><span>One team, monthly plans</span></li>
             </ul>
             <div className="pv2-actions">

@@ -15,7 +15,7 @@ export default function MalaysiaContactBlock({ heading = 'Contact Our Team' }) {
         <div className="seo-mdu-local-card glass-card">
           <h3 className="seo-mdu-local-card__title">Static Savvy Media</h3>
           <p className="seo-mdu-local-card__text">
-            We serve businesses across Malaysia from our head office in Madurai, India, over WhatsApp and video calls.
+            Our Malaysia office is at 2, 9, Jalan Anggun 2J, Taman Anggun, 48000 Rawang, Selangor. We serve businesses across Malaysia in person by appointment, over WhatsApp and on video calls.
           </p>
           <p className="seo-mdu-local-card__text">
             <a href={buildWhatsAppLink(WHATSAPP_NUMBER, WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer">

@@ -170,7 +170,7 @@ export default function Sitemap() {
                   <ul className="sitemap-section__list">
                     {section.links.map((link) => (
                       <li key={link.path}>
-                        <Link to={link.path} className="sitemap-link">
+                        <Link to={link.path.endsWith('/') ? link.path : `${link.path}/`} className="sitemap-link">
                           {link.label}
                         </Link>
                       </li>

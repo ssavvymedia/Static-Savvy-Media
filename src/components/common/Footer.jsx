@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { FOOTER_LINKS } from '../../data/navigation.js'
-import { SITE_NAME, SOCIAL_LINKS, WHATSAPP_NUMBER, WHATSAPP_MESSAGE, CONTACT_EMAIL } from '../../utils/constants.js'
+import { SITE_NAME, SOCIAL_LINKS, WHATSAPP_NUMBER, WHATSAPP_MESSAGE, CONTACT_EMAIL, CALL_HREF } from '../../utils/constants.js'
 import { useActiveRoute } from '../../hooks/useActiveRoute.js'
 import { cx, buildWhatsAppLink } from '../../utils/helpers.js'
 import logoImg from '../../assets/images/logo/SSMLOGO-300.webp'
@@ -94,13 +94,15 @@ export default function Footer() {
                 rather than a raw number (owner, 24 Nov 2026). */}
             <ul className="site-footer__contact" aria-label="Contact Static Savvy Media">
               <li><a href={buildWhatsAppLink(WHATSAPP_NUMBER, WHATSAPP_MESSAGE)} target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></li>
+              <li><a href={CALL_HREF} data-cta="Call us">Call us</a></li>
               <li>Email: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></li>
             </ul>
 
-            {/* Offices, Madurai HQ first. No Malaysian address (owner, 24 Nov 2026). */}
+            {/* Offices, Madurai HQ first (owner, 5 Dec 2026: Madurai, Thoothukudi, Rawang). */}
             <address className="site-footer__offices">
               <p><strong>Madurai (HQ)</strong><br />2nd Floor, 4/3, Srinivasa Perumal Koil St, Kamarajar Salai, Madurai, Tamil Nadu 625009</p>
               <p><strong>Thoothukudi</strong><br />90, Peria Kadai St, Matha Koil, Thoothukudi, Tamil Nadu 628001</p>
+              <p><strong>Rawang, Malaysia</strong><br />2, 9, Jalan Anggun 2J, Taman Anggun, 48000 Rawang, Selangor</p>
             </address>
 
             <div className="site-footer__socials">

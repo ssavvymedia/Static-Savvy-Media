@@ -4,7 +4,7 @@ import { WHATSAPP_HREF } from '../../utils/constants.js'
 import '../../styles/pages/page-v2.css'
 
 /* The real offices (addresses match the GBP / LocalBusiness data in seoConfig + constants).
- * No Malaysian address or number on the site (owner, 24 Nov 2026). */
+ * Three offices (owner, 5 Dec 2026): Madurai HQ, Thoothukudi, Rawang. One phone line for all. */
 export const OFFICES = [
   {
     key: 'madurai', tag: 'Head office', name: 'Madurai HQ', to: '/locations/madurai/',
@@ -19,6 +19,13 @@ export const OFFICES = [
     phone: { label: 'Chat on WhatsApp', href: WHATSAPP_HREF },
     hours: 'By appointment',
     map: '90, Peria Kadai St, Matha Koil, Thoothukudi 628001',
+  },
+  {
+    key: 'rawang', tag: 'Malaysia office', name: 'Rawang, Selangor', to: '/locations/malaysia/',
+    lines: ['2, 9, Jalan Anggun 2J, Taman Anggun', '48000 Rawang, Selangor', 'Malaysia'],
+    phone: { label: 'Chat on WhatsApp', href: WHATSAPP_HREF },
+    hours: 'By appointment',
+    map: '2, 9, Jalan Anggun 2J, Taman Anggun, 48000 Rawang, Selangor, Malaysia',
   },
 ]
 
@@ -41,7 +48,7 @@ function MapFrame({ name, q }) {
   )
 }
 
-export default function Offices({ title = 'Two offices, one team.', eyebrow = 'Our offices', maps = false, id = 'offices' }) {
+export default function Offices({ title = 'Three offices, one team.', eyebrow = 'Our offices', maps = false, id = 'offices' }) {
   return (
     <section className="hv2 hv2-section pv2-sec" data-section="offices" aria-labelledby={`${id}-title`}>
       <div className="hv2-wrap">

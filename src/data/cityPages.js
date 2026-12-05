@@ -3,7 +3,7 @@
  * Plain data only (no JSX): also loaded by Node at build time (seoConfig, ssrRoutes, prerender).
  *
  * Honesty rules for this file:
- * - The site shows only the Madurai (HQ) and Thoothukudi offices. No Malaysian address or number
+ * - Offices: Madurai (HQ), Thoothukudi and Rawang, Selangor (owner, 5 Dec 2026). No Malaysian number
  *   (owner, 24 Nov 2026): Malaysian pages are service areas served from the Madurai HQ, and the only
  *   phone on the site is +91 99440 40345 (WhatsApp). No city below claims a local office address.
  * - No client names, results or statistics that cannot be verified. The only figures used are the
@@ -413,15 +413,15 @@ export const cityPages = [
     office: 'malaysia',
     title: 'Digital Marketing Agency in Selangor | Static Savvy Media',
     description: 'Selangor digital marketing: SEO, Google Maps, Ads and websites for businesses in Shah Alam, Petaling Jaya, Subang Jaya, Klang and Rawang.',
-    eyebrow: 'Selangor · Served from our Madurai HQ',
+    eyebrow: 'Selangor · Office in Rawang',
     h1: 'Digital Marketing Agency in Selangor: Shah Alam, Petaling Jaya, Klang and Rawang',
-    answer: 'Static Savvy Media runs SEO, Google Business Profile, Google and Meta ads, websites and AI search for businesses in Petaling Jaya, Shah Alam, Subang Jaya, Klang and the rest of the state. The work is run from our Madurai head office, over WhatsApp and video calls. For local SEO in Selangor, start with the local SEO Malaysia page and this state page together. Every plan is quoted after a free review.',
+    answer: 'Static Savvy Media runs SEO, Google Business Profile, Google and Meta ads, websites and AI search for businesses in Petaling Jaya, Shah Alam, Subang Jaya, Klang and the rest of the state. Our Malaysia office is in Rawang, Selangor, backed by the Madurai head office team, with meetings by appointment, WhatsApp and video calls. For local SEO in Selangor, start with the local SEO Malaysia page and this state page together. Every plan is quoted after a free review.',
     intro: [
       'Selangor is Malaysia’s most populous and industrialised state, and it behaves like several markets at once: manufacturing and logistics in Shah Alam and around Port Klang, dense retail and F&B in Petaling Jaya and Subang Jaya, private colleges and tech firms around Cyberjaya, and fast-growing townships in the north such as Rawang.',
       'Customers here search on google.com.my in English, Bahasa Malaysia and Chinese, check reviews, then start a WhatsApp chat. We plan pages, Google Business Profiles and ad targeting around the townships you actually serve, and language per channel rather than translating everything.',
     ],
     howWeServe: {
-      mode: 'Remote, from our Madurai head office',
+      mode: 'From our Rawang, Selangor office, with visits by appointment',
       points: [
         'Day-to-day work on WhatsApp and video calls',
         'One WhatsApp line for every enquiry: chat with us on WhatsApp',
@@ -761,16 +761,16 @@ export const cityPages = [
     office: 'malaysia',
     title: 'Digital Marketing Agency Kuala Lumpur | Static Savvy Media',
     description: 'Digital marketing and ads agency for Kuala Lumpur SMEs: SEO, Google Maps, Google Ads, social media and websites, served from our Madurai HQ.',
-    eyebrow: 'Kuala Lumpur · Served from our Madurai HQ',
+    eyebrow: 'Kuala Lumpur · From our Rawang, Selangor office',
     h1: 'Digital Marketing Agency in Kuala Lumpur for SMEs: SEO, Google Maps, Ads and Social Media',
-    answer: 'Static Savvy Media is a digital marketing agency in Kuala Lumpur for SMEs, served from our Madurai head office. We run SEO, Google Business Profile, Google Ads, social media, websites and AI search for KL businesses, in English and Bahasa Malaysia. There is no KL office. Every plan is quoted after a free review.',
+    answer: 'Static Savvy Media is a digital marketing agency in Kuala Lumpur for SMEs, served from our Malaysia office in Rawang, Selangor, about 30 km north of the city. We run SEO, Google Business Profile, Google Ads, social media, websites and AI search for KL businesses, in English and Bahasa Malaysia. There is no office inside KL itself. Every plan is quoted after a free review.',
     intro: [
       'Customers in Kuala Lumpur compare options quickly: a Google search or a "near me" search on Maps, a look at your reviews, a scroll through your Instagram, then a WhatsApp message. We help KL businesses show up and make a good impression at each of those steps.',
       'KL is also several markets in one. Bangsar, Mont Kiara, Cheras, KLCC, Bukit Bintang and nearby Petaling Jaya each have their own competition, and the same customer may search in English, read reviews in Bahasa Malaysia and chat in Chinese or Tamil. We plan pages, Google Business Profiles, ad targeting and language per channel around the areas you actually serve.',
       'Mall and office-tower outlets add their own problems: wrong map pins, missing unit numbers and shared phone lines between branches. Fixing those basics, then building a page per outlet and a steady review routine in English, Bahasa Malaysia and Chinese, is usually where KL growth starts.',
     ],
     howWeServe: {
-      mode: 'Remote, from our Madurai head office, serving all of KL',
+      mode: 'From our Rawang office, serving all of KL',
       points: [
         'Day-to-day work on WhatsApp and video calls',
         'One WhatsApp line for every enquiry: chat with us on WhatsApp',

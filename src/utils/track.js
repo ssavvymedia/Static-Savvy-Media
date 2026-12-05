@@ -1,6 +1,6 @@
 /**
  * dataLayer events for GTM/GA4. Never throws: analytics must not break the page.
- * Events: audit_form_submit, whatsapp_click, consultation_click, cta_click (plus generate_lead).
+ * Events: audit_form_submit, whatsapp_click, phone_click, consultation_click, cta_click (plus generate_lead).
  *
  * page_view and generate_lead are also sent with gtag() to G-PTL99PJMRS, because container
  * GTM-TT9MF95 has no GA4 Event tag for them. The Google tag's own config page_view is
@@ -69,7 +69,7 @@ export function track(event, params = {}) {
     window.dataLayer = window.dataLayer || []
     const hit = { event, page_path: pagePathname(), ...params }
     window.dataLayer.push(hit)
-    if (event === 'generate_lead') sendGa4Event('generate_lead', hit)
+    if (event === 'generate_lead' || event === 'phone_click') sendGa4Event(event, hit)
   } catch {
     /* ignore */
   }
@@ -103,6 +103,7 @@ export function installClickTracking() {
         if (isConsult) track('consultation_click', { link_text: text, cta_section: section, method: 'whatsapp' })
         return
       }
+      if (/^tel:/i.test(href)) return track('phone_click', { link_text: text, cta_section: section })
       if (isConsult) return track('consultation_click', { link_text: text, link_url: href, cta_section: section })
       if (el.matches('.btn, [data-cta], .site-header__cta, .hv2-btn') && el.type !== 'submit') {
         track('cta_click', { link_text: text, link_url: href, cta_section: section })

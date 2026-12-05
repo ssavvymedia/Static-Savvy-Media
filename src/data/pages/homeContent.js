@@ -37,7 +37,7 @@ export const HOME_INTRO =
 export const HOME_PROOF = [
   { value: '4.9★', label: 'from 106 Google reviews' },
   { value: '2021', label: 'Founded in Madurai' },
-  { value: '2 offices', label: 'Madurai (HQ) · Thoothukudi' },
+  { value: '3 offices', label: 'Madurai (HQ) · Thoothukudi · Rawang' },
   { value: '4 markets', label: 'India · Malaysia · Singapore · UAE' },
 ]
 
@@ -75,7 +75,7 @@ export const HOME_MARKETS = [
     country: 'Malaysia',
     path: '/locations/malaysia/',
     pathLabel: 'Digital marketing in Malaysia',
-    summary: 'Served from our Madurai HQ. SEO for google.com.my, Google Business Profile, Ads and grant-aware plans for Malaysian SMEs, quoted in MYR.',
+    summary: 'From our Rawang, Selangor office. SEO for google.com.my, Google Business Profile, Ads and grant-aware plans for Malaysian SMEs, quoted in MYR.',
     contact: 'WhatsApp us',
     cities: [
       { name: 'Kuala Lumpur', path: '/locations/kuala-lumpur/' },

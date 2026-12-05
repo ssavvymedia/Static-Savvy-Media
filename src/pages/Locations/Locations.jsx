@@ -23,13 +23,13 @@ const PAGE_TITLE =
   'Locations We Serve: India, Malaysia, Singapore & UAE'
 
 const PAGE_DESCRIPTION =
-  'Static Savvy Media offices in Madurai and Thoothukudi, serving Tamil Nadu, Malaysia, Singapore, the Philippines and Dubai. Premium digital marketing, SEO, GEO/AEO, Google Ads, and AI automation.'
+  'Static Savvy Media offices in Madurai, Thoothukudi and Rawang, serving Tamil Nadu, Malaysia, Singapore, the Philippines and Dubai. Premium digital marketing, SEO, GEO/AEO, Google Ads, and AI automation.'
 
 const HERO_SUBTITLE =
-  'We are genuinely local. Tamil-speaking team. Offices in Madurai and Thoothukudi. We understand the markets we serve from the inside.'
+  'We are genuinely local. Tamil-speaking team. Offices in Madurai, Thoothukudi and Rawang. We understand the markets we serve from the inside.'
 
 const INTRO_TEXT =
-  'Static Savvy Media works from offices in Madurai and Thoothukudi and serves clients across Tamil Nadu and Malaysia. Each location brings deep local knowledge, industry understanding, and market-specific digital marketing strategies. We do not apply a one-size-fits-all approach. We build around how each market actually works, from local search behaviour and AI visibility to paid campaigns, content, and conversion-focused websites.'
+  'Static Savvy Media works from offices in Madurai, Thoothukudi and Rawang and serves clients across Tamil Nadu and Malaysia. Each location brings deep local knowledge, industry understanding, and market-specific digital marketing strategies. We do not apply a one-size-fits-all approach. We build around how each market actually works, from local search behaviour and AI visibility to paid campaigns, content, and conversion-focused websites.'
 
 const LOCATIONS = [
   {
@@ -261,7 +261,7 @@ const FAQS = [
   {
     question: 'Where are Static Savvy Media offices located?',
     answer:
-      'We have offices in Madurai (headquarters) and Thoothukudi. Our Madurai office is our primary base, and we serve clients across Tamil Nadu and Malaysia from there.',
+      'We have offices in Madurai (headquarters), Thoothukudi and Rawang, Selangor (Malaysia). Singapore, Dubai and the Philippines are served remotely; we have no office there.',
   },
   {
     question: 'Do you serve clients outside your office locations?',

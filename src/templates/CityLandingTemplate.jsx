@@ -95,7 +95,7 @@ export default function CityLandingTemplate({ city }) {
               <li><a href={reviewsHref} target="_blank" rel="noopener noreferrer"><strong>4.9★</strong> from 106 Google reviews</a></li>
               <li><strong>Since 2021</strong> founded 1 Oct 2021</li>
               <li><a href={SORTLIST_URL} target="_blank" rel="noopener noreferrer"><strong>Sortlist</strong> verified agency profile</a></li>
-              <li><strong>2 offices</strong> Madurai · Thoothukudi</li>
+              <li><strong>3 offices</strong> Madurai · Thoothukudi · Rawang</li>
             </ul>
           </div>
           <figure className="city-hero__founder">

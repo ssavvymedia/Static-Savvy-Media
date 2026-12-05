@@ -174,7 +174,7 @@ export default function BlogPost() {
               <p className="blog-post-not-found__text">
                 This post may have been unpublished or the link is incorrect.
               </p>
-              <Link to="/blog" className="btn btn--primary btn--md">
+              <Link to="/blog/" className="btn btn--primary btn--md">
                 Back to Blog
               </Link>
             </div>
@@ -191,7 +191,7 @@ export default function BlogPost() {
 
       <section className="section" style={{ paddingBottom: 0 }}>
         <div className="container">
-          <Link to="/blog" className="blog-post-back">
+          <Link to="/blog/" className="blog-post-back">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
               <path d="M19 12H5M12 19l-7-7 7-7" />
             </svg>

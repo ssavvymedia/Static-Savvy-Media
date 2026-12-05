@@ -7,7 +7,7 @@ import { PORTFOLIO_PATH } from './portfolioLinks.js'
  * Routes whose real page component is server-rendered at build time (scripts/seo/prerender-heads.mjs)
  * so the raw HTML carries the same H1, body copy, FAQs and internal links visitors see, plus a
  * Service + LocalBusiness + FAQPage + BreadcrumbList JSON-LD graph built from that render.
- * Order: Madurai first, then Malaysia (Rawang / Kuala Lumpur). `office` picks the LocalBusiness node ('malaysia' now maps to the Madurai node: no Malaysian address, 24 Nov 2026).
+ * Order: Madurai first, then Malaysia (Rawang / Kuala Lumpur). `office` picks the LocalBusiness node ('malaysia' is the Rawang, Selangor office node, owner 5 Dec 2026).
  * Plain data only (no JSX): loaded by Node at build time.
  */
 export const ssrRoutes = [

@@ -31,6 +31,7 @@ export const FOOTER_LINKS = {
   company: [
     { label: "About", path: "/about/" },
     { label: "Case Studies", path: "/case-studies/" },
+    { label: "Free Visibility Checklist", path: "/free-visibility-checklist/" },
     { label: "Blog", path: "/blog/" },
     { label: "Contact", path: "/contact/" },
   ],

@@ -37,19 +37,19 @@ export const seoConfig = {
   ...Object.fromEntries(newBlogPosts.map((p) => [`/blog/${p.slug}`, { title: p.title, slug: `blog/${p.slug}`, seo: { title: p.title, description: p.description, canonical: `${BASE_URL}/blog/${p.slug}/`, ogTitle: p.title, ogDescription: p.description, ogImage: `${BASE_URL}/og/blog/${p.slug}.jpg`, robots: "index,follow" } }])),
   "/": {
     title:
-      "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
+      "Static Savvy Media | Digital Growth, SEO & AI Search Agency",
     slug: "",
     seo: {
       title:
-        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
+        "Static Savvy Media | Digital Growth, SEO & AI Search Agency",
       description:
-        "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
+        "Local understanding, global execution: SEO, AI search, ads and websites since 2021. Offices in Madurai (HQ), Thoothukudi and Rawang. 4.9★, 106 Google reviews.",
       canonical: `${BASE_URL}/`,
       focusKeyword: "static savvy media",
       ogTitle:
-        "Static Savvy Media | SEO, Ads & Websites from Madurai HQ",
+        "Static Savvy Media | Digital Growth, SEO & AI Search Agency",
       ogDescription:
-        "SEO, Google Ads, social and websites from our Madurai HQ, founded in 2021. 4.9★ from 106 Google reviews. Offices in Madurai and Thoothukudi.",
+        "Local understanding, global execution: SEO, AI search, ads and websites since 2021. Offices in Madurai (HQ), Thoothukudi and Rawang. 4.9★, 106 Google reviews.",
       ogImage: `${BASE_URL}/og/heroimage.jpg`,
       schema: {
         "@context": "https://schema.org",
@@ -80,12 +80,12 @@ export const seoConfig = {
     seo: {
       title: "About Static Savvy Media: Madurai Agency Since 2021",
       description:
-        "Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai and Thoothukudi.",
+        "Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai, Thoothukudi and Rawang (Malaysia).",
       canonical: `${BASE_URL}/about`,
       focusKeyword: "about static savvy media",
       ogTitle: "About Static Savvy Media: Madurai Agency Since 2021",
       ogDescription:
-        "Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai and Thoothukudi.",
+        "Meet the Madurai digital marketing agency founded by Deepan Kanz in 2021, rated 4.9★ from 106 Google reviews, with offices in Madurai, Thoothukudi and Rawang (Malaysia).",
       ogImage: `${BASE_URL}/og/about-about.jpg`,
       schema: {
         "@context": "https://schema.org",
