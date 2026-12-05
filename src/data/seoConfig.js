@@ -754,7 +754,7 @@ export const seoConfig = {
       title:
         "Digital Marketing Agency Malaysia | Static Savvy Media",
       description:
-        "Digital marketing agency for Malaysian SMEs in Kuala Lumpur and Selangor: SEO, Google Maps, AI search, Google Ads, social and websites.",
+        "Digital marketing agency for Malaysian SMEs with an office in Rawang, Selangor: SEO, Google Maps, AI search, Google Ads, social and websites.",
       canonical: `${BASE_URL}/locations/malaysia`,
       focusKeyword: "digital marketing agency Malaysia",
       ogTitle: "Digital Marketing Agency Malaysia | Static Savvy Media",

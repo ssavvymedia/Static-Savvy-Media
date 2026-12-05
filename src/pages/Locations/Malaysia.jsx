@@ -32,7 +32,7 @@ const PAGE_TITLE =
   'Digital Marketing Agency Malaysia | Static Savvy Media'
 
 const PAGE_DESCRIPTION =
-  "Digital marketing agency for Malaysian SMEs in Kuala Lumpur and Selangor: SEO, Google Maps, AI search, Google Ads, social and websites."
+  "Digital marketing agency for Malaysian SMEs with an office in Rawang, Selangor: SEO, Google Maps, AI search, Google Ads, social and websites."
 
 const HERO_EYEBROW = 'Malaysia • Office in Rawang, Selangor'
 
