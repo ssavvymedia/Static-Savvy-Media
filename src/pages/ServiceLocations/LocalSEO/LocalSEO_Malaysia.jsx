@@ -26,10 +26,10 @@ import { AuditBlock } from '../../../components/v2/V2Blocks.jsx'
    ============================================================ */
 
 const PAGE_TITLE =
-  'Local SEO Malaysia: Google Maps Ranking for SMEs'
+  'Local SEO Malaysia: Google Maps SEO Agency | Static Savvy'
 
 const PAGE_DESCRIPTION =
-  'Local SEO Malaysia for businesses targeting Selangor and Rawang. Google Business Profile, Google Maps visibility, citations, reviews, NAP consistency.'
+  'Local SEO Malaysia for SMEs: Google Business Profile, Google Maps ranking, reviews and citations. Office in Rawang, Selangor. Free local audit, MYR quotes.'
 
 const HERO_EYEBROW = 'LOCAL SEO · MALAYSIA'
 

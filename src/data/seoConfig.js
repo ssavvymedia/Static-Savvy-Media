@@ -428,15 +428,15 @@ export const seoConfig = {
     },
   },
   "/services/seo/thoothukudi": {
-    title: "SEO Services Thoothukudi | Static Savvy Media",
+    title: "SEO Company Thoothukudi (Tuticorin) | Static Savvy",
     slug: "services/seo/thoothukudi",
     seo: {
-      title: "SEO Services Thoothukudi | Static Savvy Media",
+      title: "SEO Company Thoothukudi (Tuticorin) | Static Savvy",
       description:
         "Boost search rankings and generate qualified organic leads for maritime, port, industrial, and local businesses in Thoothukudi.",
       canonical: `${BASE_URL}/services/seo/thoothukudi`,
       focusKeyword: "SEO services Thoothukudi",
-      ogTitle: "SEO Services Thoothukudi | Static Savvy Media",
+      ogTitle: "SEO Company Thoothukudi (Tuticorin) | Static Savvy",
       ogDescription:
         "Boost search rankings and generate qualified organic leads for businesses in Thoothukudi.",
       ogImage: `${BASE_URL}/og/locations-03thoothukudi.jpg`,
@@ -456,17 +456,17 @@ export const seoConfig = {
   },
   "/services/seo/malaysia": {
     title:
-      "SEO Company Malaysia: SEO Services for SMEs | Static Savvy",
+      "SEO Malaysia: SEO Services & Agency for SMEs | Static Savvy",
     slug: "services/seo/malaysia",
     seo: {
       title:
-        "SEO Company Malaysia: SEO Services for SMEs | Static Savvy",
+        "SEO Malaysia: SEO Services & Agency for SMEs | Static Savvy",
       description:
-        "Nationwide SEO company in Malaysia for SMEs, from KL and Selangor to Penang and Johor Bahru: technical, content and AI-search SEO on google.com.my.",
+        "SEO Malaysia for SMEs: technical SEO, English and Bahasa content, and AI-search visibility on google.com.my. Rawang office, MYR quotes, no lock-in. Free audit.",
       canonical: `${BASE_URL}/services/seo/malaysia`,
       focusKeyword: "SEO Malaysia",
       ogTitle:
-        "SEO Company Malaysia: SEO Services for SMEs | Static Savvy",
+        "SEO Malaysia: SEO Services & Agency for SMEs | Static Savvy",
       ogDescription:
         "SEO services in Malaysia for businesses seeking stronger Google visibility and organic search rankings.",
       ogImage: `${BASE_URL}/og/locations-02malaysia.jpg`,
@@ -556,13 +556,13 @@ export const seoConfig = {
   },
   "/services/local-seo/malaysia": {
     title:
-      "Local SEO Malaysia: Google Maps Ranking for SMEs",
+      "Local SEO Malaysia: Google Maps SEO Agency | Static Savvy",
     slug: "services/local-seo/malaysia",
     seo: {
       title:
-        "Local SEO Malaysia: Google Maps Ranking for SMEs",
+        "Local SEO Malaysia: Google Maps SEO Agency | Static Savvy",
       description:
-        "Help Malaysian SMEs capture high-intent local buyers across Kuala Lumpur, Rawang, Selangor, and major states with Local SEO.",
+        "Local SEO Malaysia for SMEs: Google Business Profile, Google Maps ranking, reviews and citations. Office in Rawang, Selangor. Free local audit, MYR quotes.",
       canonical: `${BASE_URL}/services/local-seo/malaysia`,
       focusKeyword: "local SEO Malaysia",
       ogTitle: "Local SEO Malaysia | Static Savvy Media",
@@ -687,18 +687,18 @@ export const seoConfig = {
   },
   "/locations/madurai": {
     title:
-      "Digital Marketing Agency & Company in Madurai | 4.9★ Reviews",
+      "Best Digital Marketing Company in Madurai? 4.9★ Reviews",
     slug: "locations/madurai",
     seo: {
       title:
-        "Digital Marketing Agency & Company in Madurai | 4.9★ Reviews",
+        "Best Digital Marketing Company in Madurai? 4.9★ Reviews",
       description:
-        "Digital marketing agency and company in Madurai. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
+        "Looking for the best digital marketing company in Madurai? See how Static Savvy Media (4.9★, 106 Google reviews) compares on SEO, Maps, ads and websites.",
       canonical: `${BASE_URL}/locations/madurai`,
       focusKeyword: "digital marketing agency madurai",
-      ogTitle: "Digital Marketing Agency & Company in Madurai | 4.9★ Reviews",
+      ogTitle: "Best Digital Marketing Company in Madurai? 4.9★ Reviews",
       ogDescription:
-        "Digital marketing agency and company in Madurai. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.",
+        "Looking for the best digital marketing company in Madurai? See how Static Savvy Media (4.9★, 106 Google reviews) compares on SEO, Maps, ads and websites.",
       ogImage: `${BASE_URL}/og/locations-01madurai.jpg`,
       schema: {
         "@context": "https://schema.org",
@@ -718,15 +718,15 @@ export const seoConfig = {
     },
   },
   "/locations/thoothukudi": {
-    title: "Digital Marketing Agency Thoothukudi | Static Savvy Media",
+    title: "Digital Marketing Thoothukudi (Tuticorin) | Static Savvy",
     slug: "locations/thoothukudi",
     seo: {
-      title: "Digital Marketing Agency Thoothukudi | Static Savvy Media",
+      title: "Digital Marketing Thoothukudi (Tuticorin) | Static Savvy",
       description:
-        "Digital marketing agency serving port, maritime, logistics, and retail businesses in Thoothukudi with SEO, Ads, and Web Design.",
+        "Digital marketing agency and SEO company in Thoothukudi (Tuticorin) for port, marine, chemical and local businesses. Office on Peria Kadai St. Free audit.",
       canonical: `${BASE_URL}/locations/thoothukudi`,
       focusKeyword: "digital marketing agency Thoothukudi",
-      ogTitle: "Digital Marketing Agency Thoothukudi | Static Savvy Media",
+      ogTitle: "Digital Marketing Thoothukudi (Tuticorin) | Static Savvy",
       ogDescription:
         "Digital marketing agency serving port, maritime, logistics, and retail businesses in Thoothukudi.",
       ogImage: `${BASE_URL}/og/locations-03thoothukudi.jpg`,
@@ -1465,11 +1465,11 @@ export const seoConfig = {
 
   "/blog/digital-marketing-malaysia-sme-grant-guide": {
     title:
-      "MDEC & SMECorp Grants for Digital Marketing: 2026 Guide",
+      "Malaysia SME Digital Grant 2026: MDEC & SMECorp Guide",
     slug: "blog/digital-marketing-malaysia-sme-grant-guide",
     seo: {
       title:
-        "MDEC & SMECorp Grants for Digital Marketing: 2026 Guide",
+        "Malaysia SME Digital Grant 2026: MDEC & SMECorp Guide",
       description:
         "Everything Malaysian SMEs need to know about digital grant eligibility, SEO investments, and government digitization support.",
       canonical: `${BASE_URL}/blog/digital-marketing-malaysia-sme-grant-guide`,
@@ -1515,10 +1515,10 @@ export const seoConfig = {
   // Pages below set their own SEO in the page file; these entries mirror those values so the
   // prerendered HTML (scripts/seo/prerender-heads.mjs) carries the same title and description.
   "/services/google-ads/kuala-lumpur": {
-    title: "Google Ads Agency Kuala Lumpur (PPC) | Static Savvy Media",
+    title: "Google Ads Agency Malaysia: KL PPC Management | Static Savvy",
     slug: "services/google-ads/kuala-lumpur",
     seo: {
-      title: "Google Ads Agency Kuala Lumpur (PPC) | Static Savvy Media",
+      title: "Google Ads Agency Malaysia: KL PPC Management | Static Savvy",
       description:
         "Google Ads management for KL businesses: search, Performance Max & call campaigns built around enquiries and WhatsApp leads.",
       canonical: `${BASE_URL}/services/google-ads/kuala-lumpur`,
@@ -1551,10 +1551,10 @@ export const seoConfig = {
     },
   },
   "/services/advertising-agency/madurai": {
-    title: "Google Ads & Advertising Agency in Madurai | Static Savvy",
+    title: "Advertising Agency Madurai: Google & Meta Ads | Static Savvy",
     slug: "services/advertising-agency/madurai",
     seo: {
-      title: "Google Ads & Advertising Agency in Madurai | Static Savvy",
+      title: "Advertising Agency Madurai: Google & Meta Ads | Static Savvy",
       description:
         "Google Ads agency in Madurai for Search, Maps, YouTube, Meta and pay-per-click campaigns. Custom quotes. 4.9★ from 106 Google reviews.",
       canonical: `${BASE_URL}/services/advertising-agency/madurai`,

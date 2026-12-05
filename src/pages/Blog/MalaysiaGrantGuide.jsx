@@ -14,7 +14,7 @@ import { WHATSAPP_NUMBER, WHATSAPP_MESSAGE, SITE_URL } from '../../utils/constan
    CONTENT, Approved Static Savvy Media Malaysia Grant Guide
    ============================================================ */
 
-const PAGE_TITLE = 'Using MDEC & SMECorp Grants for Digital Marketing in Malaysia, 2026 Guide'
+const PAGE_TITLE = 'Malaysia SME Digital Grant 2026: MDEC & SMECorp Guide'
 
 const PAGE_DESCRIPTION =
   'A practical guide to MDEC and SMECorp digitalisation grants for Malaysian SMEs, including eligible digital marketing services, application steps.'
@@ -264,7 +264,7 @@ export default function MalaysiaGrantGuide() {
 
   useEffect(() => {
     setSeo({
-      title: 'MDEC & SMECorp Grants for Digital Marketing: 2026 Guide',
+      title: 'Malaysia SME Digital Grant 2026: MDEC & SMECorp Guide',
       description: PAGE_DESCRIPTION,
       canonical: `${SITE_URL}/blog/digital-marketing-malaysia-sme-grant-guide/`,
       ogType: 'article',

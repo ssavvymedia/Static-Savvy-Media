@@ -28,10 +28,10 @@ import thoothukudiHeroImg from '../../assets/images/locations/03thoothukudi.webp
    ============================================================ */
 
 const PAGE_TITLE =
-  'Digital Marketing in Thoothukudi (Tuticorin) | Static Savvy Media'
+  'Digital Marketing Thoothukudi (Tuticorin) | Static Savvy'
 
 const PAGE_DESCRIPTION =
-  "Static Savvy Media serves Thoothukudi businesses with SEO, Local SEO, Google Ads, and social media marketing."
+  "Digital marketing agency and SEO company in Thoothukudi (Tuticorin) for port, marine, chemical and local businesses. Office on Peria Kadai St. Free audit."
 
 const HERO_EYEBROW = 'Thoothukudi • Tuticorin • Port City'
 
@@ -122,6 +122,11 @@ const OFFICE_NOTE =
   'Our Thoothukudi office (90, Peria Kadai St, Matha Koil) serves local businesses, backed by our Madurai head office. Meetings at the office or at your premises by appointment.'
 
 const FAQS = [
+  {
+    question: 'Do you offer SEO services in Tuticorin?',
+    answer:
+      'Yes. Tuticorin is the older name of Thoothukudi, and searchers use both. We run SEO for port, shipping, chemical, marine and local businesses here from our Thoothukudi office, covering Google Business Profile, website SEO and B2B lead generation. Start with a free audit of your current site and Google listing.',
+  },
   {
     question: 'Do you have a physical office in Thoothukudi?',
     answer:

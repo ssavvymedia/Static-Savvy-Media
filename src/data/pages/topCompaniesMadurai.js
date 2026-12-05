@@ -47,7 +47,7 @@ export const content = {
     facts: [
       { label: 'Companies compared', value: '14, listed A to Z (not ranked)' },
       { label: 'Ratings', value: 'Google Maps, dated per company (mostly 2 Nov 2026)' },
-      { label: 'Written by', value: 'Static Savvy Media (included in the list)', link: { to: '/locations/madurai/', label: 'Our Madurai HQ' } },
+      { label: 'Written by', value: 'Static Savvy Media (included in the list)', link: { to: '/locations/madurai/', label: 'Best digital marketing company in Madurai? See our Madurai page' } },
       { label: 'Last updated', value: '10 November 2026' },
     ],
   },
@@ -146,7 +146,7 @@ export const content = {
     },
   ],
   related: [
-    { name: 'Digital marketing services in Madurai (our HQ)', path: '/locations/madurai/' },
+    { name: 'Best digital marketing company in Madurai (our HQ)', path: '/locations/madurai/' },
     { name: 'SEO company in Madurai', path: '/services/seo/madurai/' },
     { name: 'How to choose an SEO agency in Madurai', path: '/blog/seo-agency-madurai-complete-guide/' },
     { name: 'Digital marketing costs in Madurai (2026)', path: '/blog/digital-marketing-service-costs-in-madurai-2026-pricing-guide/' },

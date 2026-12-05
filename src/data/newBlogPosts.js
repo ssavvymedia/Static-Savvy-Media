@@ -768,7 +768,7 @@ export const newBlogPosts = [
     slug: 'social-media-marketing-malaysia-smes',
     region: 'malaysia',
     category: 'Malaysia',
-    title: 'Social Media Marketing in Malaysia for SMEs: Platforms & Ads',
+    title: 'Social Media Marketing Malaysia for SMEs: Platforms & Ads',
     h1: 'Social Media Marketing in Malaysia: A Practical Plan for SMEs',
     description: 'How Malaysian SMEs can plan social media marketing on Facebook, Instagram, TikTok, WhatsApp and Xiaohongshu: audiences, multilingual content.',
     imageAlt: 'Social media marketing plan for Malaysian SMEs, Static Savvy Media',

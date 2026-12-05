@@ -31,10 +31,10 @@ import maduraiHeroSm from '../../assets/images/locations/01Madurai-640.webp'
    ============================================================ */
 
 const PAGE_TITLE =
-  'Digital Marketing Agency & Company in Madurai | 4.9★ Reviews'
+  'Best Digital Marketing Company in Madurai? 4.9★ Reviews'
 
 const PAGE_DESCRIPTION =
-  'Digital marketing agency and company in Madurai. SEO, Google Business Profile, social, websites and WhatsApp marketing. 4.9★ from 106 Google reviews.'
+  'Looking for the best digital marketing company in Madurai? See how Static Savvy Media (4.9★, 106 Google reviews) compares on SEO, Maps, ads and websites.'
 
 const HERO_EYEBROW = 'Madurai • Static Savvy Media HQ'
 
@@ -278,7 +278,7 @@ export default function Madurai() {
       <HeroSection
         layout="two-column"
         eyebrow={HERO_EYEBROW}
-        title="Digital Marketing Agency in Madurai — Our HQ for SEO, Ads and Websites"
+        title="Best Digital Marketing Company in Madurai? Our HQ for SEO, Ads and Websites"
         subtitle={HERO_SUBTITLE}
         actions={
           <>

@@ -47,7 +47,7 @@ export default function Header() {
       <div className="site-header__inner">
         <Link to="/" className="site-header__logo" aria-label="Static Savvy Media, home">
           <span className="site-header__logo-plate">
-            <img src={logoImg} width={480} height={320} alt="Static Savvy Media" className="site-header__logo-img" />
+            <img src={logoImg} width={480} height={320} fetchPriority="high" decoding="async" alt="Static Savvy Media" className="site-header__logo-img" />
           </span>
           <span className="site-header__brand">
             <span className="site-header__brand-name">Static Savvy Media</span>

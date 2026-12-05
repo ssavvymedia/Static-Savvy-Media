@@ -27,18 +27,18 @@ import '../../../styles/pages/seo-malaysia.css'
    ============================================================ */
 
 const PAGE_TITLE =
-  'SEO Company Malaysia: SEO Services for SMEs | Static Savvy'
+  'SEO Malaysia: SEO Services & Agency for SMEs | Static Savvy'
 
 const PAGE_DESCRIPTION =
-  'Nationwide SEO company in Malaysia for SMEs, from KL and Selangor to Penang and Johor Bahru: technical, content and AI-search SEO on google.com.my.'
+  'SEO Malaysia for SMEs: technical SEO, English and Bahasa content, and AI-search visibility on google.com.my. Rawang office, MYR quotes, no lock-in. Free audit.'
 
 const HERO_EYEBROW = 'SEO · MALAYSIA'
 
 const HERO_TITLE =
-  'SEO Company in Malaysia, Nationwide SEO Services for SMEs'
+  'SEO Malaysia: SEO Services and SEO Agency for SMEs'
 
 const SEO_MY_ANSWER =
-  'Static Savvy Media is an SEO company serving SMEs across Malaysia, from Kuala Lumpur and Selangor to Penang, Johor Bahru and Ipoh, from our head office in Madurai, India. We fix technical SEO, write English and Bahasa Malaysia pages for google.com.my, and make you citable in AI search. Quoted in MYR, no lock-in.'
+  'Static Savvy Media is an SEO company serving SMEs across Malaysia, from Kuala Lumpur and Selangor to Penang, Johor Bahru and Ipoh, with an office in Rawang, Selangor. We fix technical SEO, write English and Bahasa Malaysia pages for google.com.my, and make you citable in AI search. Quoted in MYR, no lock-in.'
 
 const HERO_PARAGRAPH =
   'Static Savvy Media is an SEO company serving SMEs nationwide, from the Klang Valley to Penang, Johor Bahru and Ipoh. (Based in Kuala Lumpur? See our dedicated SEO services in Kuala Lumpur page.) Get your Malaysian business in front of the right customers when they are actively searching for your products and services. Static Savvy Media combines technical SEO, keyword strategy, on-page optimization, content development, internal linking, schema and performance measurement to build sustainable organic search visibility.'
@@ -169,7 +169,7 @@ const MALAYSIA_LINKS = [
   { name: 'Local SEO and Google Maps in Malaysia', path: '/services/local-seo/malaysia/' },
   { name: 'How much SEO costs in Malaysia (guide)', path: '/blog/seo-cost-malaysia-price-guide/' },
   { name: 'Digital marketing in Selangor', path: '/locations/selangor/' },
-  { name: 'Our headquarters in Madurai, India', path: '/locations/madurai/' },
+  { name: 'Our Malaysia office in Rawang, Selangor', path: '/locations/malaysia/' },
 ]
 
 const PROCESS_STEPS = [
@@ -305,7 +305,7 @@ const FAQS = [
   {
     question: 'Which areas of Malaysia do you serve?',
     answer:
-      'We provide SEO services to businesses in Rawang, Kuala Lumpur, Petaling Jaya, Shah Alam and the wider Klang Valley, and work with clients elsewhere in Malaysia, all over WhatsApp and video calls from our Madurai head office. Message us on WhatsApp at +91 99440 40345.',
+      'We provide SEO services to businesses in Rawang, Kuala Lumpur, Petaling Jaya, Shah Alam and the wider Klang Valley, and work with clients elsewhere in Malaysia, all over WhatsApp and video calls from our Rawang office, backed by our Madurai head office. Message us on WhatsApp at +91 99440 40345.',
   },
   {
     question: 'Do you do SEO in Bahasa Malaysia as well as English?',
@@ -329,12 +329,12 @@ const FAQS = [
   {
     question: 'Are you based in Kuala Lumpur?',
     answer:
-      'No. We serve KL businesses from our head office in Madurai, India, over WhatsApp and video calls. If you are in KL, see our dedicated SEO agency in Kuala Lumpur page for KL-specific details.',
+      'We serve KL businesses from our Rawang, Selangor office, in person by appointment, over WhatsApp and on video calls. If you are in KL, see our dedicated SEO agency in Kuala Lumpur page for KL-specific details.',
   },
   {
     question: 'Are you an SEO agency in Malaysia?',
     answer:
-      'Yes. Static Savvy Media is an SEO agency working across Malaysia from our head office in Madurai, India. We handle technical, on-page and content SEO on google.com.my, in English and Bahasa Malaysia. WhatsApp +91 99440 40345. We do not publish SEO package prices.',
+      'Yes. Static Savvy Media is an SEO agency working across Malaysia from our Rawang, Selangor office, backed by our Madurai head office team. We handle technical, on-page and content SEO on google.com.my, in English and Bahasa Malaysia. WhatsApp +91 99440 40345. We do not publish SEO package prices.',
   },
   {
     question: 'Can I hire you as an SEO specialist in Malaysia?',
@@ -436,7 +436,7 @@ export default function SEO_Malaysia() {
         </div>
       </section>
 
-      <AnswerFirst eyebrow="SEO Malaysia · Quick answer" heading="What does an SEO company in Malaysia do for an SME?" text={SEO_MY_ANSWER} facts={['Nationwide, from our Madurai HQ', 'English & Bahasa Malaysia', 'One line: WhatsApp']} />
+      <AnswerFirst eyebrow="SEO Malaysia · Quick answer" heading="What does an SEO company in Malaysia do for an SME?" text={SEO_MY_ANSWER} facts={['Nationwide, from our Rawang office', 'English & Bahasa Malaysia', 'One line: WhatsApp']} />
 
       {/* ---- SEO for Malaysian Businesses ---- */}
       <section className="section">

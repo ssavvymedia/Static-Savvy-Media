@@ -73,6 +73,7 @@ export const cityPages = [
     answer: 'Static Savvy Media runs SEO, Google Business Profile, Google and Meta ads, websites and AI search optimisation (GEO/AEO) for Chennai businesses. We do not have a Chennai office: the work is done by our team at our Madurai head office, with video calls, WhatsApp updates and in-person meetings in Chennai by appointment. Every plan is quoted for your business after a free review of your current setup.',
     intro: [
       'Chennai is the most crowded digital market in Tamil Nadu. A broad phrase like “best clinic in Chennai” is contested by hundreds of businesses and by national aggregators, so a Chennai campaign is won locality by locality and service by service, not with one generic city page.',
+      'Chennai searchers often add a locality and an urgency, such as a service plus “near Velachery”, so a Google Maps listing with fresh reviews and a clear service list usually decides who gets the call. Many mobile searches are typed in English or Tanglish, which is why we check the keywords people really use before writing any page.',
       'That is how we plan Chennai work: one real Google Business Profile per staffed branch, pages that speak to the specific localities you actually serve, and search ads held to tight geo-targets so OMR budgets are not spent on Ambattur clicks.',
     ],
     howWeServe: {
@@ -130,6 +131,7 @@ export const cityPages = [
     answer: 'Static Savvy Media helps Coimbatore businesses get enquiries from Google, Google Maps, LinkedIn and AI assistants, with a special focus on manufacturers who sell B2B and export. We have no Coimbatore office: our Madurai team runs the work remotely, with meetings and factory or product shoots in Coimbatore by appointment. Every plan is quoted for your business after a free review.',
     intro: [
       'Coimbatore is an engineering city. Pumps and motors, wet grinders, textile machinery, foundries and precision job shops sell mostly through dealers and referrals, yet purchase managers in India and abroad now shortlist suppliers online before they ever call.',
+      'On generic product terms, marketplaces and directories often fill the top of the results, so the realistic route for a Coimbatore manufacturer is the specific query: a model, a rating, a material or an application. Those searches are smaller but come from people ready to ask for a quote.',
       'For those businesses a website is a catalogue and a salesperson. We build product-range pages with real specifications, datasheets and application notes, then use SEO, LinkedIn and tightly targeted Google Ads to put them in front of buyers who search by model, rating and use case.',
     ],
     howWeServe: {
@@ -759,8 +761,8 @@ export const cityPages = [
     containedIn: 'Malaysia',
     whatsapp: MY_WA,
     office: 'malaysia',
-    title: 'Digital Marketing Agency Kuala Lumpur | Static Savvy Media',
-    description: 'Digital marketing and ads agency for Kuala Lumpur SMEs: SEO, Google Maps, Google Ads, social media and websites, served from our Madurai HQ.',
+    title: 'Digital Marketing Agency Kuala Lumpur (KL) | Static Savvy',
+    description: 'Digital marketing agency for Kuala Lumpur SMEs: SEO, Google Maps, Google Ads, social and websites. Office in Rawang, Selangor. Free review, MYR quotes.',
     eyebrow: 'Kuala Lumpur · From our Rawang, Selangor office',
     h1: 'Digital Marketing Agency in Kuala Lumpur for SMEs: SEO, Google Maps, Ads and Social Media',
     answer: 'Static Savvy Media is a digital marketing agency in Kuala Lumpur for SMEs, served from our Malaysia office in Rawang, Selangor, about 30 km north of the city. We run SEO, Google Business Profile, Google Ads, social media, websites and AI search for KL businesses, in English and Bahasa Malaysia. There is no office inside KL itself. Every plan is quoted after a free review.',

@@ -106,7 +106,7 @@ export const HOME_MARKETS = [
 
 /* Madurai HQ services (keeps the home page's Madurai relevance and passes it to the Madurai pages). */
 export const HOME_MADURAI_LINKS = [
-  { name: 'Digital marketing agency in Madurai', path: '/locations/madurai/' },
+  { name: 'Best digital marketing company in Madurai', path: '/locations/madurai/' },
   { name: 'SEO company in Madurai', path: '/services/seo/madurai/' },
   { name: 'Local SEO in Madurai', path: '/services/local-seo/madurai/' },
   { name: 'Advertising agency in Madurai', path: '/services/advertising-agency/madurai/' },
