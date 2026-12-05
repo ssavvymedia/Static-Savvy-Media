@@ -1655,6 +1655,11 @@
       "statusCode": 301
     },
     {
+      "source": "/services/advertising-agency{/}?",
+      "destination": "/services/google-ads/",
+      "statusCode": 301
+    },
+    {
       "source": "/p/india-9xajei",
       "destination": "/p/india-9xajei/",
       "statusCode": 308
