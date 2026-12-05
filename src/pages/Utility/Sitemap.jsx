@@ -76,7 +76,10 @@ const SITEMAP_SECTIONS = [
   {
     title: 'Case Studies',
     links: [
-      { label: 'Case Studies', path: '/case-studies' },
+      { label: 'Case Studies', path: '/case-studies/' },
+      { label: 'CARE to CURE Clinic', path: '/case-studies/care-to-cure-clinic/' },
+      { label: 'Aaganyan Hardwares', path: '/case-studies/aaganyan-hardwares/' },
+      { label: "Dhee Eve’s Beauty Care", path: '/case-studies/dhee-eves-beauty-care/' },
     ],
   },
   {

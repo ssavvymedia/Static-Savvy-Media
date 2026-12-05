@@ -1660,6 +1660,26 @@
       "statusCode": 301
     },
     {
+      "source": "/case-studies/client-1{/}?",
+      "destination": "/case-studies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/case-studies/client-2{/}?",
+      "destination": "/case-studies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/case-studies/client-3{/}?",
+      "destination": "/case-studies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/case-studies/client-4{/}?",
+      "destination": "/case-studies/",
+      "statusCode": 301
+    },
+    {
       "source": "/p/india-9xajei",
       "destination": "/p/india-9xajei/",
       "statusCode": 308
@@ -2035,23 +2055,18 @@
       "statusCode": 308
     },
     {
-      "source": "/case-studies/client-1",
-      "destination": "/case-studies/client-1/",
+      "source": "/case-studies/care-to-cure-clinic",
+      "destination": "/case-studies/care-to-cure-clinic/",
       "statusCode": 308
     },
     {
-      "source": "/case-studies/client-2",
-      "destination": "/case-studies/client-2/",
+      "source": "/case-studies/aaganyan-hardwares",
+      "destination": "/case-studies/aaganyan-hardwares/",
       "statusCode": 308
     },
     {
-      "source": "/case-studies/client-3",
-      "destination": "/case-studies/client-3/",
-      "statusCode": 308
-    },
-    {
-      "source": "/case-studies/client-4",
-      "destination": "/case-studies/client-4/",
+      "source": "/case-studies/dhee-eves-beauty-care",
+      "destination": "/case-studies/dhee-eves-beauty-care/",
       "statusCode": 308
     },
     {
@@ -2547,19 +2562,15 @@
       "destination": "/index.html"
     },
     {
-      "source": "/case-studies/client-1/",
+      "source": "/case-studies/care-to-cure-clinic/",
       "destination": "/index.html"
     },
     {
-      "source": "/case-studies/client-2/",
+      "source": "/case-studies/aaganyan-hardwares/",
       "destination": "/index.html"
     },
     {
-      "source": "/case-studies/client-3/",
-      "destination": "/index.html"
-    },
-    {
-      "source": "/case-studies/client-4/",
+      "source": "/case-studies/dhee-eves-beauty-care/",
       "destination": "/index.html"
     },
     {

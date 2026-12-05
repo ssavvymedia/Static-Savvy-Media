@@ -1,4 +1,6 @@
 import { GBP_CLIENTS, MORE_BRANDS, INDUSTRIES } from '../../pages/Portfolio/portfolioData.js'
+import { caseStudies } from '../../data/caseStudies.js'
+import { Link } from 'react-router-dom'
 import '../../styles/pages/home-v2.css'
 
 /*
@@ -15,6 +17,7 @@ const ALSO_BRANDS = ['Krishna Eye Care', 'NAS Catering College', '32 Sparkles De
 const byKey = (k) => GBP_CLIENTS.find((c) => c.key === k)
 const indLabel = (k) => INDUSTRIES.find((i) => i.key === k)?.label || ''
 const services = (c) => (c.scope === 'Full SEO' ? ['SEO', 'Google Business Profile'] : ['Google Business Profile'])
+const casePath = (c) => caseStudies.find((s) => s.portfolioKey === c.key)?.path
 
 function Rating({ c }) {
   if (!c.rating) return null
@@ -59,7 +62,7 @@ export default function ClientWork({ id = 'client-work', title = 'Businesses we 
               <Rating c={f} />
               <p className="cw-wd">What we did</p>
               <ul className="cw-list">{f.work.map((w) => <li key={w}>{w}</li>)}</ul>
-              <Visit c={f} />
+              <div className="cw-actions">{casePath(f) ? <Link className="cw-visit" to={casePath(f)}>Read the case study</Link> : null}<Visit c={f} /></div>
             </div>
           </article>
           <ul className="cw-side">
@@ -69,7 +72,7 @@ export default function ClientWork({ id = 'client-work', title = 'Businesses we 
                 <div>
                   <h3>{c.name}</h3>
                   <p className="cw-meta" title={`${c.type} · ${c.city}`}>{c.type} · {c.city}</p>
-                  <div className="cw-row"><ul className="cw-chips">{services(c).map((s) => <li key={s}>{s}</li>)}</ul><Visit c={c} /></div>
+                  <div className="cw-row"><ul className="cw-chips">{services(c).map((s) => <li key={s}>{s}</li>)}</ul>{casePath(c) ? <Link className="cw-visit" to={casePath(c)}>Read the case study</Link> : <Visit c={c} />}</div>
                   <Rating c={c} />
                 </div>
               </li>

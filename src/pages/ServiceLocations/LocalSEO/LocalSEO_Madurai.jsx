@@ -217,6 +217,9 @@ const WHY_US = [
 const RELATED_SERVICES = [
   { name: 'Digital Marketing in Madurai', path: '/locations/madurai/' },
   { name: 'Contact', path: '/contact/' },
+  { name: 'CARE to CURE Clinic case study', path: '/case-studies/care-to-cure-clinic/' },
+  { name: 'Aaganyan Hardwares case study', path: '/case-studies/aaganyan-hardwares/' },
+  { name: "Dhee Eve’s Beauty Care case study", path: '/case-studies/dhee-eves-beauty-care/' },
   { name: 'SEO Company in Madurai', path: '/services/seo/madurai/' },
   { name: 'Google Ads', path: '/services/google-ads/' },
   { name: 'GEO & AEO', path: '/services/geo-aeo-ai-search/' },

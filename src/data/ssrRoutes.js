@@ -2,6 +2,7 @@ import { cityPages } from './cityPages.js'
 import { serviceLandings } from './serviceLandings.js'
 import { pricingServiceNodes, PRICING_COUNTRIES, UNLISTED_PRICING_PATHS } from './masterPricing.js'
 import { PORTFOLIO_PATH } from './portfolioLinks.js'
+import { caseStudies, caseStudySchemaNode } from './caseStudies.js'
 
 /**
  * Routes whose real page component is server-rendered at build time (scripts/seo/prerender-heads.mjs)
@@ -80,10 +81,7 @@ export const ssrRoutes = [
   {'route': '/industries/port-marine-industrial-thoothukudi/', 'module': '/src/pages/Industries/PortMarineIndustrialThoothukudi.jsx', 'kind': 'page', 'pageType': 'WebPage'},
   {'route': '/industries/real-estate-builders/', 'module': '/src/pages/Industries/RealEstateBuilders.jsx', 'kind': 'page', 'pageType': 'WebPage'},
   {'route': '/case-studies/', 'module': '/src/pages/CaseStudies/CaseStudies.jsx', 'kind': 'page', 'pageType': 'CollectionPage'},
-  {'route': '/case-studies/client-1/', 'module': '/src/pages/CaseStudies/Client1.jsx', 'kind': 'page', 'pageType': 'WebPage'},
-  {'route': '/case-studies/client-2/', 'module': '/src/pages/CaseStudies/Client2.jsx', 'kind': 'page', 'pageType': 'WebPage'},
-  {'route': '/case-studies/client-3/', 'module': '/src/pages/CaseStudies/Client3.jsx', 'kind': 'page', 'pageType': 'WebPage'},
-  {'route': '/case-studies/client-4/', 'module': '/src/pages/CaseStudies/Client4.jsx', 'kind': 'page', 'pageType': 'WebPage'},
+  ...caseStudies.map((c) => ({ route: c.path, module: '/src/pages/CaseStudies/CaseStudyPage.jsx', props: { slug: c.slug }, kind: 'page', pageType: 'Article', office: 'org', extraNodes: [caseStudySchemaNode(c, 'https://www.staticsavvymedia.com')] })),
   {'route': '/contact/', 'module': '/src/pages/Utility/Contact.jsx', 'kind': 'page', 'pageType': 'ContactPage'},
   {'route': '/faq/', 'module': '/src/pages/Utility/FAQ.jsx', 'kind': 'page', 'pageType': 'WebPage'},
   {'route': '/privacy-policy/', 'module': '/src/pages/Utility/PrivacyPolicy.jsx', 'kind': 'page', 'pageType': 'WebPage'},

@@ -1079,96 +1079,67 @@ export const seoConfig = {
       robots: "index,follow",
     },
   },
-  "/case-studies/client-1": {
-    title:
-      "Case Study 1: B2B Industrial Growth & Lead Generation | Static Savvy Media",
-    slug: "case-studies/client-1",
+  "/case-studies/care-to-cure-clinic": {
+    title: "CARE to CURE Clinic, Madurai: SEO Case Study | Static Savvy",
+    slug: "case-studies/care-to-cure-clinic",
     seo: {
-      title:
-        "Case Study 1: B2B Industrial Growth & Lead Generation | Static Savvy Media",
+      title: "CARE to CURE Clinic, Madurai: SEO Case Study | Static Savvy",
       description:
-        "How targeted SEO and technical optimization scaled qualified inbound B2B inquiries for an industrial enterprise.",
-      canonical: `${BASE_URL}/case-studies/client-1`,
-      focusKeyword: "B2B industrial SEO case study",
-      ogTitle:
-        "Case Study 1: B2B Industrial Growth & Lead Generation | Static Savvy Media",
+        "CARE to CURE Clinic in Ellis Nagar, Madurai: physiotherapy SEO and Google Business Profile work, 5.0★ from 774 reviews (31 Oct 2026), and dated GBP figures.",
+      canonical: `${BASE_URL}/case-studies/care-to-cure-clinic/`,
+      focusKeyword: "CARE to CURE Clinic SEO case study",
+      ogTitle: "CARE to CURE Clinic, Madurai: SEO Case Study | Static Savvy",
       ogDescription:
-        "How targeted SEO scaled qualified inbound B2B inquiries for an industrial enterprise.",
-      ogImage: `${BASE_URL}/og/casestudies-01client.jpg`,
+        "Physiotherapy SEO and Google Business Profile work in Ellis Nagar, Madurai, with dated GBP figures and a 5.0★ rating (31 Oct 2026).",
+      ogImage: `${BASE_URL}/og/casestudies-care-to-cure.jpg`,
       schema: {
         "@context": "https://schema.org",
-        "@type": "Article",
-        headline: "Case Study 1: B2B Industrial Growth",
+        "@type": ["Article", "CaseStudy"],
+        headline: "CARE to CURE Clinic, Madurai: SEO and Google Business Profile case study",
       },
-      robots: "noindex,follow" /* placeholder until a real, approved case study is published */,
+      robots: "index,follow",
     },
   },
-  "/case-studies/client-2": {
-    title: "Case Study 2: GEO/AEO + SEO Approach | Static Savvy Media",
-    slug: "case-studies/client-2",
+  "/case-studies/aaganyan-hardwares": {
+    title: "Aaganyan Hardwares, Madurai: SEO Case Study | Static Savvy",
+    slug: "case-studies/aaganyan-hardwares",
     seo: {
-      title: "Case Study 2: GEO/AEO + SEO Approach | Static Savvy Media",
+      title: "Aaganyan Hardwares, Madurai: SEO Case Study | Static Savvy",
       description:
-        "How we approach GEO/AEO and SEO together: structure, content and measurement for AI and organic search visibility.",
-      canonical: `${BASE_URL}/case-studies/client-2`,
-      focusKeyword: "local SEO case study",
-      ogTitle: "Case Study 2: GEO/AEO + SEO Approach | Static Savvy Media",
+        "Aaganyan Hardwares in Madurai: SEO and Google Business Profile work, 5.0★ from 59 reviews (31 Oct 2026), and dated Search Console and Maps figures.",
+      canonical: `${BASE_URL}/case-studies/aaganyan-hardwares/`,
+      focusKeyword: "Aaganyan Hardwares SEO case study",
+      ogTitle: "Aaganyan Hardwares, Madurai: SEO Case Study | Static Savvy",
       ogDescription:
-        "How we approach GEO/AEO and SEO together for AI and organic search visibility.",
-      ogImage: `${BASE_URL}/og/casestudies-02client.jpg`,
+        "Architectural hardware SEO in Madurai, with dated Search Console windows, GBP figures and Maps checks.",
+      ogImage: `${BASE_URL}/og/casestudies-aaganyan-hardwares.jpg`,
       schema: {
         "@context": "https://schema.org",
-        "@type": "Article",
-        headline: "Case Study 2: GEO/AEO + SEO Approach",
+        "@type": ["Article", "CaseStudy"],
+        headline: "Aaganyan Hardwares, Madurai: SEO and Google Business Profile case study",
       },
-      robots: "noindex,follow" /* placeholder until a real, approved case study is published */,
+      robots: "index,follow",
     },
   },
-  "/case-studies/client-3": {
-    title:
-      "Case Study 3: E-Commerce & Retail Sales Scaling | Static Savvy Media",
-    slug: "case-studies/client-3",
+  "/case-studies/dhee-eves-beauty-care": {
+    title: "Dhee Eve’s Beauty Care, Madurai Case Study | Static Savvy",
+    slug: "case-studies/dhee-eves-beauty-care",
     seo: {
-      title:
-        "Case Study 3: E-Commerce & Retail Sales Scaling | Static Savvy Media",
+      title: "Dhee Eve’s Beauty Care, Madurai Case Study | Static Savvy",
       description:
-        "Scaling e-commerce revenue with combined Google Shopping ads, high-intent SEO, and conversion optimization.",
-      canonical: `${BASE_URL}/case-studies/client-3`,
-      focusKeyword: "ecommerce SEO case study",
-      ogTitle:
-        "Case Study 3: E-Commerce & Retail Sales Scaling | Static Savvy Media",
+        "Dhee Eve’s Beauty Care in Shenoy Nagar, Madurai: Google Business Profile work, 4.9★ from 1,270 reviews (31 Oct 2026), and dated Search Console figures.",
+      canonical: `${BASE_URL}/case-studies/dhee-eves-beauty-care/`,
+      focusKeyword: "Dhee Eve's Beauty Care case study",
+      ogTitle: "Dhee Eve’s Beauty Care, Madurai Case Study | Static Savvy",
       ogDescription:
-        "Scaling e-commerce revenue with combined Google Shopping ads and high-intent SEO.",
-      ogImage: `${BASE_URL}/og/casestudies-03client.jpg`,
+        "Beauty parlour Google Business Profile work in Shenoy Nagar, Madurai, with dated Search Console figures and a 4.9★ rating (31 Oct 2026).",
+      ogImage: `${BASE_URL}/og/casestudies-dhee-eves.jpg`,
       schema: {
         "@context": "https://schema.org",
-        "@type": "Article",
-        headline: "Case Study 3: E-Commerce Sales Scaling",
+        "@type": ["Article", "CaseStudy"],
+        headline: "Dhee Eve’s Beauty Care, Madurai: Google Business Profile and SEO case study",
       },
-      robots: "noindex,follow" /* placeholder until a real, approved case study is published */,
-    },
-  },
-  "/case-studies/client-4": {
-    title: "Case Study 4: AI Search & GEO Citation Growth | Static Savvy Media",
-    slug: "case-studies/client-4",
-    seo: {
-      title:
-        "Case Study 4: AI Search & GEO Citation Growth | Static Savvy Media",
-      description:
-        "Getting cited by ChatGPT and Google AI Overviews to capture early-stage buyer intent for a tech SME.",
-      canonical: `${BASE_URL}/case-studies/client-4`,
-      focusKeyword: "GEO AI search case study",
-      ogTitle:
-        "Case Study 4: AI Search & GEO Citation Growth | Static Savvy Media",
-      ogDescription:
-        "Getting cited by ChatGPT and Google AI Overviews to capture buyer intent.",
-      ogImage: `${BASE_URL}/og/casestudies-04client.jpg`,
-      schema: {
-        "@context": "https://schema.org",
-        "@type": "Article",
-        headline: "Case Study 4: AI Search Citation Growth",
-      },
-      robots: "noindex,follow" /* placeholder until a real, approved case study is published */,
+      robots: "index,follow",
     },
   },
 

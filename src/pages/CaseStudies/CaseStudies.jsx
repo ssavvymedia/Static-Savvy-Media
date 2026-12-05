@@ -14,10 +14,12 @@ import { buildWhatsAppLink } from '../../utils/helpers.js'
 import { WHATSAPP_NUMBER, WHATSAPP_MESSAGE, SITE_URL } from '../../utils/constants.js'
 import '../../styles/pages/case-studies.css'
 import casestudiesMain from '../../assets/images/CaseStudies/casestudiesMain.webp'
+import { caseStudies } from '../../data/caseStudies.js'
+import { Link } from 'react-router-dom'
 
 const PAGE_TITLE = 'Client Work & Case Studies | Static Savvy Media'
 const PAGE_DESCRIPTION = 'Client work by Static Savvy Media: real SEO and Google Business Profile clients in Madurai and Coimbatore, the work we did and their Google ratings.'
-const HERO_SUBTITLE = 'Real businesses we work with on SEO and Google Business Profile, with the work we did and their Google ratings. Full case studies are published only with verified data and client permission.'
+const HERO_SUBTITLE = 'Three published case studies with client names, dated Google ratings, and Search Console or Google Business Profile figures from our 1 December 2026 records. We do not guarantee that another business will see the same numbers.'
 
 const METHODOLOGY = [
   { num: '01', title: 'Challenge', desc: 'Understand the actual business problem before selecting the digital strategy.' },
@@ -68,6 +70,25 @@ export default function CaseStudies() {
       </HeroSection>
 
       <ClientWork title="Businesses we work with." />
+
+      <section className="section">
+        <div className="container">
+          <SectionHeading eyebrow="PUBLISHED CASE STUDIES" title="Client work with dated figures" subtitle="Each page uses only recorded Google ratings, the work logged in our reports, and Search Console or Google Business Profile numbers with dates. V Smart Associates is not included." />
+          <ul className="cs-published">
+            {caseStudies.map((c) => (
+              <li key={c.slug}>
+                <Link to={c.path} className="cs-published__card">
+                  <img src={c.image640} width="640" height="400" alt={`${c.name} website homepage`} loading="lazy" decoding="async" />
+                  <h2>{c.name}</h2>
+                  <p>{c.type} · {c.city}</p>
+                  <p>{c.scope}</p>
+                  {c.rating ? <p>{c.rating.toFixed(1)}★ from {c.reviews.toLocaleString('en-IN')} Google reviews (as of {c.ratingsAsOf})</p> : null}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
       <section className="section cs-methodology section--alt">
         <div className="container">

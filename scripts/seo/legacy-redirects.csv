@@ -490,3 +490,7 @@ legacy_path,seen_as,hosts,gsc_clicks_90d,gsc_impressions_90d,action,target,confi
 /blog/digital-marketing-trichy-businesses,/blog/digital-marketing-trichy-businesses,www.ssm,,,redirect,/locations/trichy/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
 /blog/digital-marketing-tirunelveli-businesses,/blog/digital-marketing-tirunelveli-businesses,www.ssm,,,redirect,/locations/tirunelveli/,high,Merged 1 Dec 2026 (duplicate/cannibalising page) -> stronger page on the same intent
 /services/advertising-agency,/services/advertising-agency/,www.ssm,0,0,redirect,/services/google-ads/,high,breadcrumb parent of /services/advertising-agency/madurai/ had no page (404); Phase Zero 5 Dec 2026
+/case-studies/client-1,/case-studies/client-1,www.ssm,0,0,redirect,/case-studies/,high,Placeholder case study URL retired after real client pages were published
+/case-studies/client-2,/case-studies/client-2,www.ssm,0,0,redirect,/case-studies/,high,Placeholder case study URL retired after real client pages were published
+/case-studies/client-3,/case-studies/client-3,www.ssm,0,0,redirect,/case-studies/,high,Placeholder case study URL retired after real client pages were published
+/case-studies/client-4,/case-studies/client-4,www.ssm,0,0,redirect,/case-studies/,high,Placeholder case study URL retired after real client pages were published

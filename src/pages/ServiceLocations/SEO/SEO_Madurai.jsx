@@ -287,6 +287,9 @@ const RELATED_SERVICES = [
   { name: 'Social Media Marketing Madurai', path: '/services/social-media-marketing/madurai/' },
   { name: 'AI Business Automation', path: '/services/ai-business-automation/' },
   { name: 'Guide: GBP not showing on Google Maps', path: '/blog/gbp-not-showing-on-google-maps-causes-fixes/' },
+  { name: 'CARE to CURE Clinic case study', path: '/case-studies/care-to-cure-clinic/' },
+  { name: 'Aaganyan Hardwares case study', path: '/case-studies/aaganyan-hardwares/' },
+  { name: "Dhee Eve’s Beauty Care case study", path: '/case-studies/dhee-eves-beauty-care/' },
   { name: 'Guide: How long SEO takes in Madurai', path: '/blog/how-long-does-seo-take-madurai/' },
   { name: 'Guide: Hiring for SEO in Madurai', path: '/blog/seo-agency-madurai-complete-guide/' },
   { name: 'SEO agency in Madurai: the first 90 days', path: '/blog/seo-agency-in-madurai-first-90-days/' },
@@ -1084,7 +1087,7 @@ export default function SEO_Madurai() {
               <span className="seo-mdu-measurement-item__check" aria-hidden="true">✓</span>
               <p className="seo-mdu-measurement-item__text">
                 Client results are shown only with the client’s permission. On a call we share anonymised Search Console
-                and Google Business Profile reports; see the <Link to="/case-studies/">case studies</Link> for the format.
+                and Google Business Profile reports; see the published <Link to="/case-studies/">case studies</Link>, including <Link to="/case-studies/care-to-cure-clinic/">CARE to CURE Clinic</Link> and <Link to="/case-studies/aaganyan-hardwares/">Aaganyan Hardwares</Link>.
               </p>
             </div>
           </div>

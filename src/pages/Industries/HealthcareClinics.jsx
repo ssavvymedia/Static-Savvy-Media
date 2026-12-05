@@ -1071,6 +1071,9 @@ export default function HealthcareClinics() {
             <Link to="/services/" className="related-content__link">
               All Services
             </Link>
+            <Link to="/case-studies/care-to-cure-clinic/" className="related-content__link">
+              CARE to CURE Clinic case study
+            </Link>
             <Link to="/contact/" className="related-content__link">
               Contact
             </Link>

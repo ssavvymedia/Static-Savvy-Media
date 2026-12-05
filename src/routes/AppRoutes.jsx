@@ -68,10 +68,7 @@ import PortfolioRoute from '../pages/Portfolio/PortfolioRoute.jsx'
 const Diwali2026 = lazyPage('src/pages/Diwali/Diwali2026.jsx', () => import('../pages/Diwali/Diwali2026.jsx'))
 
 const CaseStudies = lazyPage('src/pages/CaseStudies/CaseStudies.jsx', () => import('../pages/CaseStudies/CaseStudies.jsx'))
-const Client1 = lazyPage('src/pages/CaseStudies/Client1.jsx', () => import('../pages/CaseStudies/Client1.jsx'))
-const Client2 = lazyPage('src/pages/CaseStudies/Client2.jsx', () => import('../pages/CaseStudies/Client2.jsx'))
-const Client3 = lazyPage('src/pages/CaseStudies/Client3.jsx', () => import('../pages/CaseStudies/Client3.jsx'))
-const Client4 = lazyPage('src/pages/CaseStudies/Client4.jsx', () => import('../pages/CaseStudies/Client4.jsx'))
+const CaseStudyPage = lazyPage('src/pages/CaseStudies/CaseStudyPage.jsx', () => import('../pages/CaseStudies/CaseStudyPage.jsx'))
 
 const Blog = lazyPage('src/pages/Blog/Blog.jsx', () => import('../pages/Blog/Blog.jsx'))
 const BlogPost = lazyPage('src/pages/Blog/BlogPost.jsx', () => import('../pages/Blog/BlogPost.jsx'))
@@ -261,10 +258,9 @@ export default function AppRoutes() {
         {/* The /p/ routes sit in FunnelLayout (above), outside the site chrome. */}
 
         <Route path="/case-studies" element={<CaseStudies />} />
-        <Route path="/case-studies/client-1" element={<Client1 />} />
-        <Route path="/case-studies/client-2" element={<Client2 />} />
-        <Route path="/case-studies/client-3" element={<Client3 />} />
-        <Route path="/case-studies/client-4" element={<Client4 />} />
+        <Route path="/case-studies/care-to-cure-clinic" element={<CaseStudyPage slug="care-to-cure-clinic" />} />
+        <Route path="/case-studies/aaganyan-hardwares" element={<CaseStudyPage slug="aaganyan-hardwares" />} />
+        <Route path="/case-studies/dhee-eves-beauty-care" element={<CaseStudyPage slug="dhee-eves-beauty-care" />} />
 
         <Route path="/contact" element={<Contact />} />
         <Route path="/faq" element={<FAQ />} />
